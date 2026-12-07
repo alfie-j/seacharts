@@ -9,7 +9,7 @@ Zhihu Hackathon S3 · 湾区共创季 · Track: AI × 出海 · Team ACE
 | | |
 |---|---|
 | Live demo (no sign-in, no keys) | https://seacharts.netlify.app/ |
-| Repository | https://github.com/alfie-j/sea-chart |
+| Repository | https://github.com/alfie-j/seacharts |
 | Product plan book | [English](docs/planbook/planbook-en.pdf) · [中文](docs/planbook/planbook-zh.pdf) |
 | Demo video plan (Chinese voiceover, bilingual subtitles) | [docs/video/PLAN.md](docs/video/PLAN.md) |
 
