@@ -1,0 +1,49 @@
+{
+ "request": {
+  "kind": "question_answers",
+  "url": "https://www.zhihu.com/question/22546102",
+  "offset": 0
+ },
+ "fetchedAt": 1794800439,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "Items": [
+    {
+     "ContentType": "answer",
+     "ContentToken": "1963611842581619340",
+     "Url": "https://www.zhihu.com/question/22546102/answer/1963611842581619340",
+     "Summary": "刚入行外贸，第一次碰到客户说要“ D/P at sight”，你可能会觉得—— 哦，D开头，是DHL的D？那估计跟收钱也差不多靠谱吧？结果一查： 好家伙，银行、汇票、单据、提单…看完一堆英文名词头都大。 别慌，我们今天不讲书上那套，而是讲讲 现实里，D/P at sight意味着什么风险、谁该担心、怎么避坑。一、D/P是啥？ 简单说，就是“你先寄货，他再掏钱”。“D/P”全称是 Documents Against Payment，中文叫“付款交单”。什么意思…"
+    },
+    {
+     "ContentType": "answer",
+     "ContentToken": "21727580",
+     "Url": "https://www.zhihu.com/question/22546102/answer/21727580",
+     "Summary": "D/P at sight是以进口商的付款为条件的，即出口商发货后，取得装运单据，开具即期汇票连同商业单据，委托出口地银行办理托收，通过它在进口地的分行或代理行向进口商提示，进口商见票后立即付款，并指示银行只有在进口商付清货款后，才能把商业单据交给进口商。 他的一般操作流程是（其实是很简单的）： 1）出口商按照合同规定装运货物后，填写托收申请书，开立即期汇票，连同货运单据，或仅是货运单据，而不开立汇票交给托收行…"
+    },
+    {
+     "ContentType": "answer",
+     "ContentToken": "50420989",
+     "Url": "https://www.zhihu.com/question/22546102/answer/50420989",
+     "Summary": "什么是D/P？ D/P = Document against Payment = 付款交单 买方要拿货，就要有D/O，要有D/O，就要拿B/L换，要拿B/L，买方就要交钱。B/L由银行保管。 付款交单的意思，就是买方要拿到B/L，就要先到银行里交钱。 D/P的分类 即期交单（D/P Sight）——看到汇票就要立即给钱 远期交单（D/P after sight or after date)——看到汇票就要在约定的日期前给钱 *汇票 - 为了证明银行确实有向买方要钱的权力，卖方给银行开的见票如见人的证…"
+    },
+    {
+     "ContentType": "answer",
+     "ContentToken": "50637453",
+     "Url": "https://www.zhihu.com/question/22546102/answer/50637453",
+     "Summary": "首先D/P是客户信用，银行只是帮忙催收货款和转交单据。如果客户不想付款，你也没办法。当然如果领导拍板的话，你就做。 建议做信用证，信用证属于银行信用。只要单据没问题，哪怕客户耍赖不付款，开证行也必须给你付款。当然审证的时候要留心软条款。"
+    },
+    {
+     "ContentType": "answer",
+     "ContentToken": "1628646826",
+     "Url": "https://www.zhihu.com/question/22546102/answer/1628646826",
+     "Summary": "让客户老老实实做TT吧"
+    }
+   ],
+   "Paging": {
+    "IsEnd": true
+   }
+  }
+ }
+}

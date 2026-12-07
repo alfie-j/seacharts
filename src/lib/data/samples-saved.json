@@ -1,0 +1,1105 @@
+[
+ {
+  "sample": "dubai",
+  "model": "deepseek-flash",
+  "savedAt": "2026-12-06",
+  "analysis": {
+   "deal": {
+    "product": "Bluetooth speaker model BT-20",
+    "industry": "electronics",
+    "quantity": "5,000 pcs",
+    "market": "AE",
+    "incoterm": "FOB",
+    "payment": "30% deposit by T/T, balance against copy of B/L; deposit paid by partner company in Hong Kong",
+    "depositPct": 30,
+    "hasBattery": true,
+    "stage": "terms",
+    "signals": [
+     {
+      "id": "big_order_bait",
+      "evidence": "First order 5,000 pcs model BT-20",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.8
+     },
+     {
+      "id": "first_order",
+      "evidence": "新客户，第一次合作",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "third_party_payer",
+      "evidence": "The deposit will be paid by our partner company in Hong Kong, same money, do not worry.",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "balance_against_copy",
+      "evidence": "balance against copy of B/L",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "no_contract",
+      "evidence": "还没签合同，先发了PI",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "nominated_forwarder",
+      "evidence": "Our own forwarder in Shenzhen will contact you to pick up the cargo",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "house_bl",
+      "evidence": "they will issue the house B/L",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "telex_early",
+      "evidence": "When the cargo arrives please arrange telex release so we can clear fast, we will pay the balance immediately after.",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "discount_demand",
+      "evidence": "rading company based in Dubai and want long-term cooperation. Your price is OK for us, no need to discount. First order 5,000 pcs model BT-20, FOB Shenzhen, destination Jebel Ali.",
+      "quoted": true,
+      "by": "rules",
+      "confidence": 0.45
+     },
+     {
+      "id": "deposit_30",
+      "evidence": "30% deposit by T/T",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 1
+     },
+     {
+      "id": "cert_not_mentioned",
+      "evidence": "UAE requires ECAS/EQM; TDRA approval for radio devices",
+      "quoted": false,
+      "by": "derived",
+      "confidence": 0.6
+     },
+     {
+      "id": "battery_no_docs",
+      "evidence": "Product contains a lithium battery; no UN38.3 or MSDS mentioned",
+      "quoted": false,
+      "by": "derived",
+      "confidence": 0.7
+     },
+     {
+      "id": "balance_after_arrival",
+      "evidence": "we will pay the balance immediately after",
+      "quoted": true,
+      "confidence": 0.6,
+      "by": "llm"
+     }
+    ],
+    "missing": [],
+    "extractor": "llm+rules"
+   },
+   "reefs": [
+    {
+     "reef": "release_without_payment",
+     "evidence": 0.984625612193283,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-1923053338250941590",
+       "score": 0.8833206135296213,
+       "coverage": 0.9784233645653758,
+       "shared": [
+        "telex_early",
+        "house_bl"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2066266743799134091",
+       "score": 0.5736791429988731,
+       "coverage": 0.6360079190674868,
+       "shared": [
+        "nominated_forwarder",
+        "telex_early"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-656842531",
+       "score": 0.5454745538180662,
+       "coverage": 0.6047389731907608,
+       "shared": [
+        "nominated_forwarder",
+        "house_bl",
+        "balance_against_copy",
+        "telex_early"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2083140162738040959",
+       "score": 0.5260006413297219,
+       "coverage": 0.5572512938911369,
+       "shared": [
+        "telex_early"
+       ],
+       "sameMarket": true,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-498921548",
+       "score": 0.5255910681014447,
+       "coverage": 0.5752967032634028,
+       "shared": [
+        "nominated_forwarder",
+        "house_bl"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2099055772000859837",
+       "score": 0.4573918620258452,
+       "coverage": 0.5572512938911369,
+       "shared": [
+        "telex_early"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "telex_early",
+      "house_bl",
+      "nominated_forwarder",
+      "balance_against_copy"
+     ],
+     "defusers": [],
+     "pastSteerPoint": false,
+     "raisedBy": [
+      "model",
+      "precedents"
+     ]
+    },
+    {
+     "reef": "tainted_funds",
+     "evidence": 0.8520110217210897,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-1933822615664985416",
+       "score": 0.4491851517955944,
+       "coverage": 0.49732634166917,
+       "shared": [
+        "third_party_payer"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-343698585",
+       "score": 0.42383371077625975,
+       "coverage": 0.4647299460266006,
+       "shared": [
+        "third_party_payer"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-442131235",
+       "score": 0.31424816956240814,
+       "coverage": 0.3359936805688223,
+       "shared": [
+        "third_party_payer"
+       ],
+       "sameMarket": false,
+       "sameRegion": true,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-574766808",
+       "score": 0.2773336565064743,
+       "coverage": 0.2951614053921608,
+       "shared": [
+        "third_party_payer"
+       ],
+       "sameMarket": false,
+       "sameRegion": true,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "third_party_payer"
+     ],
+     "defusers": [],
+     "pastSteerPoint": false,
+     "raisedBy": [
+      "model",
+      "precedents"
+     ]
+    },
+    {
+     "reef": "compliance_docs",
+     "evidence": 0.9254471524892672,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-2091820559189405890",
+       "score": 0.6822144,
+       "coverage": 0.7,
+       "shared": [
+        "battery_no_docs"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": true
+      },
+      {
+       "caseId": "zh-18747029214",
+       "score": 0.6549984000000001,
+       "coverage": 0.7,
+       "shared": [
+        "battery_no_docs"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": true
+      }
+     ],
+     "signals": [
+      "battery_no_docs"
+     ],
+     "defusers": [],
+     "pastSteerPoint": false,
+     "raisedBy": [
+      "precedents"
+     ]
+    },
+    {
+     "reef": "fake_buyer",
+     "evidence": 0.8788840465127373,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-2082768293526496386",
+       "score": 0.8788840465127373,
+       "coverage": 0.882502305967203,
+       "shared": [
+        "big_order_bait",
+        "first_order"
+       ],
+       "sameMarket": true,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "big_order_bait",
+      "first_order"
+     ],
+     "defusers": [],
+     "pastSteerPoint": true,
+     "raisedBy": [
+      "precedents"
+     ]
+    },
+    {
+     "reef": "balance_withheld",
+     "evidence": 0.8001700263750122,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-2028493299535626744",
+       "score": 0.39523946714779346,
+       "coverage": 0.4454265695974808,
+       "shared": [
+        "balance_after_arrival",
+        "discount_demand",
+        "first_order"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": true
+      },
+      {
+       "caseId": "zh-2070815352234234896",
+       "score": 0.3661990906710723,
+       "coverage": 0.42266746384011117,
+       "shared": [
+        "balance_after_arrival",
+        "no_contract"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2045833379082409315",
+       "score": 0.23331773116802051,
+       "coverage": 0.2585524503191717,
+       "shared": [
+        "balance_after_arrival",
+        "discount_demand"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "balance_after_arrival",
+      "discount_demand",
+      "first_order",
+      "no_contract"
+     ],
+     "defusers": [],
+     "pastSteerPoint": false,
+     "raisedBy": [
+      "precedents"
+     ]
+    },
+    {
+     "reef": "abandon_squeeze",
+     "evidence": 0.3589022944873591,
+     "level": "watch",
+     "matches": [
+      {
+       "caseId": "zh-2081290516021375746",
+       "score": 0.3589022944873591,
+       "coverage": 0.39736746511000787,
+       "shared": [
+        "balance_against_copy",
+        "first_order"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "balance_against_copy",
+      "first_order"
+     ],
+     "defusers": [],
+     "pastSteerPoint": false,
+     "raisedBy": [
+      "precedents"
+     ]
+    }
+   ],
+   "safePassages": [
+    {
+     "caseId": "zh-2083140162738040959",
+     "score": 0.5260006413297219,
+     "coverage": 0.5572512938911369,
+     "shared": [
+      "telex_early"
+     ],
+     "sameMarket": true,
+     "sameRegion": false,
+     "sameIndustry": false
+    },
+    {
+     "caseId": "zh-2070815352234234896",
+     "score": 0.3661990906710723,
+     "coverage": 0.42266746384011117,
+     "shared": [
+      "balance_after_arrival",
+      "no_contract"
+     ],
+     "sameMarket": false,
+     "sameRegion": false,
+     "sameIndustry": false
+    },
+    {
+     "caseId": "zh-2052402194360561703",
+     "score": 0.32997555367499815,
+     "coverage": 0.3656643990192799,
+     "shared": [
+      "balance_against_copy",
+      "telex_early"
+     ],
+     "sameMarket": false,
+     "sameRegion": false,
+     "sameIndustry": false
+    }
+   ],
+   "overall": 0.999995894619428,
+   "threshold": 0.3
+  },
+  "reply": "Dear Khalid,\n\nThank you for the 5,000 pcs BT-20 order, FOB Shenzhen to Jebel Ali. We are pleased to work with Gulf Star and confirm the price.\n\nBefore we finalise, please send your trade licence and company landline for our standard new-account credit check. We will issue the contract for signature; please confirm the consignee and loading window.\n\nFor banking compliance, payment must come from your company account, in the contract currency, to our company account; we cannot accept third-party or personal transfers. The 30% deposit secures the order; the balance is payable before loading. We will send loading photos and the draft bill for confirmation. If your forwarder is used, we can accept on condition that the shipping line’s own bill of lading is issued, consigned to order, with release only against originals confirmed in writing. Telex release follows bank confirmation of the balance.\n\nOur price includes UN38.3 and MSDS; destination conformity certification is arranged by the importer unless agreed in writing. SGS pre-shipment inspection against the sealed sample is final, with written claims and evidence within 7 days of receipt.\n\nPlease confirm.\n\nWarm regards,\nLily"
+ },
+ {
+  "sample": "brazil",
+  "model": "deepseek-flash",
+  "savedAt": "2026-12-06",
+  "analysis": {
+   "deal": {
+    "product": "办公家具",
+    "industry": "furniture",
+    "quantity": "两个40HQ",
+    "market": "BR",
+    "incoterm": "FOB",
+    "payment": "D/P at sight",
+    "depositPct": 0,
+    "hasBattery": false,
+    "stage": "arrival",
+    "signals": [
+     {
+      "id": "dp_da",
+      "evidence": "付款方式 D/P at sight",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "nominated_forwarder",
+      "evidence": "客户指定货代",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.9
+     },
+     {
+      "id": "house_bl",
+      "evidence": "出的是货代单",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.9
+     },
+     {
+      "id": "goods_at_port_unpaid",
+      "evidence": "货代说港口堆存费每天在涨",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "discount_demand",
+      "evidence": "要求降价30%，否则不提货",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "market_excuse",
+      "evidence": "最近市场行情不好，雷亚尔贬值",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "originals_held",
+      "evidence": "正本提单还在我们手上",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.9
+     },
+     {
+      "id": "no_obl_destination",
+      "evidence": "Destination: Brazil",
+      "quoted": false,
+      "by": "derived",
+      "confidence": 0.9
+     },
+     {
+      "id": "return_consent_destination",
+      "evidence": "Destination: Brazil",
+      "quoted": false,
+      "by": "derived",
+      "confidence": 0.9
+     },
+     {
+      "id": "low_deposit",
+      "evidence": "没有定金",
+      "quoted": true,
+      "confidence": 0.9,
+      "by": "llm"
+     },
+     {
+      "id": "balance_overdue",
+      "evidence": "货物已经到港两周，客户一直没有去银行赎单",
+      "quoted": true,
+      "confidence": 0.75,
+      "by": "llm"
+     }
+    ],
+    "missing": [
+     {
+      "en": "Quantity",
+      "zh": "数量"
+     }
+    ],
+    "extractor": "llm+rules"
+   },
+   "reefs": [
+    {
+     "reef": "abandon_squeeze",
+     "evidence": 0.984587556545619,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-2075329998202976151-a",
+       "score": 0.8227000000000001,
+       "coverage": 0.9500000000000002,
+       "shared": [
+        "dp_da",
+        "goods_at_port_unpaid",
+        "discount_demand"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2081290516021375746",
+       "score": 0.47784750497278483,
+       "coverage": 0.5290605679503818,
+       "shared": [
+        "low_deposit",
+        "market_excuse",
+        "balance_overdue"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-683010856",
+       "score": 0.4705332829743603,
+       "coverage": 0.5216555243618185,
+       "shared": [
+        "return_consent_destination",
+        "goods_at_port_unpaid",
+        "balance_overdue"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-1947260657050297266",
+       "score": 0.4054842839333055,
+       "coverage": 0.4487431207761238,
+       "shared": [
+        "market_excuse",
+        "discount_demand"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "dp_da",
+      "goods_at_port_unpaid",
+      "discount_demand",
+      "low_deposit",
+      "market_excuse",
+      "balance_overdue",
+      "return_consent_destination"
+     ],
+     "defusers": [],
+     "pastSteerPoint": true,
+     "raisedBy": [
+      "model",
+      "precedents"
+     ]
+    },
+    {
+     "reef": "release_without_payment",
+     "evidence": 0.9990160241621437,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-3498537158",
+       "score": 0.911642155496889,
+       "coverage": 0.9153952761290179,
+       "shared": [
+        "dp_da",
+        "no_obl_destination",
+        "house_bl"
+       ],
+       "sameMarket": true,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-660104490",
+       "score": 0.8781285639643758,
+       "coverage": 0.8465521680944528,
+       "shared": [
+        "no_obl_destination",
+        "balance_overdue"
+       ],
+       "sameMarket": true,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-498921548",
+       "score": 0.865621904936438,
+       "coverage": 0.8773005295862907,
+       "shared": [
+        "nominated_forwarder",
+        "house_bl",
+        "balance_overdue",
+        "no_obl_destination"
+       ],
+       "sameMarket": false,
+       "sameRegion": true,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2092188790035051743",
+       "score": 0.7990775225077158,
+       "coverage": 0.8465521680944528,
+       "shared": [
+        "no_obl_destination",
+        "balance_overdue"
+       ],
+       "sameMarket": true,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2066266743799134091",
+       "score": 0.6767585949148457,
+       "coverage": 0.6524232092112655,
+       "shared": [
+        "nominated_forwarder",
+        "no_obl_destination"
+       ],
+       "sameMarket": true,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-656842531",
+       "score": 0.3745623632065826,
+       "coverage": 0.3844977859967383,
+       "shared": [
+        "nominated_forwarder",
+        "house_bl",
+        "balance_overdue"
+       ],
+       "sameMarket": false,
+       "sameRegion": true,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "dp_da",
+      "no_obl_destination",
+      "house_bl",
+      "balance_overdue",
+      "nominated_forwarder"
+     ],
+     "defusers": [],
+     "pastSteerPoint": true,
+     "raisedBy": [
+      "model",
+      "precedents"
+     ]
+    },
+    {
+     "reef": "open_account_default",
+     "evidence": 0.6397087973835389,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-2101624813274058957",
+       "score": 0.4530313357923519,
+       "coverage": 0.5110544091946789,
+       "shared": [
+        "low_deposit",
+        "market_excuse",
+        "balance_overdue"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": true
+      },
+      {
+       "caseId": "zh-2074596750762034498",
+       "score": 0.34129461851642334,
+       "coverage": 0.4158072837675723,
+       "shared": [
+        "goods_at_port_unpaid",
+        "market_excuse",
+        "balance_overdue"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "low_deposit",
+      "market_excuse",
+      "balance_overdue",
+      "goods_at_port_unpaid"
+     ],
+     "defusers": [],
+     "pastSteerPoint": true,
+     "raisedBy": [
+      "precedents"
+     ]
+    }
+   ],
+   "safePassages": [
+    {
+     "caseId": "zh-2074596750762034498",
+     "score": 0.34129461851642334,
+     "coverage": 0.4158072837675723,
+     "shared": [
+      "goods_at_port_unpaid",
+      "market_excuse",
+      "balance_overdue"
+     ],
+     "sameMarket": false,
+     "sameRegion": false,
+     "sameIndustry": false
+    },
+    {
+     "caseId": "zh-2052402194360561703",
+     "score": 0.23640294462135206,
+     "coverage": 0.26197134820628554,
+     "shared": [
+      "market_excuse",
+      "balance_overdue"
+     ],
+     "sameMarket": false,
+     "sameRegion": false,
+     "sameIndustry": false
+    }
+   ],
+   "overall": 0.9999945360138688,
+   "threshold": 0.3
+  },
+  "reply": "Prezado cliente, entendemos o momento do mercado e a pressão cambial. Nosso preço FOB já foi fechado e os custos de produção e frete estão incorridos; para esta remessa, não é possível aplicar 30% de desconto. Podemos, como gesto de parceria, avaliar um ajuste comercial pontual após a retirada dos documentos e a confirmação do pagamento, mas não como condição para liberar a carga. Solicitamos que instruam seu banco a retirar os documentos o quanto antes, pois a armazenagem portuária aumenta diariamente. Para este destino, trabalhamos com depósito mínimo de 40% e saldo antes do embarque. A titularidade permanece conosco até o pagamento integral; se os documentos não forem retirados em 10 dias da chegada, podemos revender ou retornar a carga. Aceitamos o agente indicado desde que seja emitido BL da companhia marítima, consignado à ordem, com liberação somente contra originais confirmados por escrito. Telex release será arranged no mesmo dia em que nosso banco confirmar o saldo. Confirme, por favor, a quantidade em peças e os dados completos de consignatário/notify para seguirmos."
+ },
+ {
+  "sample": "email",
+  "model": "deepseek-flash",
+  "savedAt": "2026-12-06",
+  "analysis": {
+   "deal": {
+    "product": null,
+    "industry": null,
+    "quantity": null,
+    "market": null,
+    "incoterm": null,
+    "payment": "balance payment of USD 42,000 on PO-2405",
+    "depositPct": null,
+    "hasBattery": false,
+    "stage": "payment",
+    "signals": [
+     {
+      "id": "old_customer",
+      "evidence": "这是合作两年的老客户Jane发来的",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "lookalike_email",
+      "evidence": "邮箱后缀好像和以前差了一个字母",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "account_change",
+      "evidence": "Please note our company bank account has been changed due to the annual audit. Kindly use the new account below",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "email_anomaly",
+      "evidence": "之前的邮件有一封被退回。",
+      "quoted": true,
+      "confidence": 0.9,
+      "by": "llm"
+     },
+     {
+      "id": "slip_before_funds",
+      "evidence": "send us the bank slip today",
+      "quoted": true,
+      "confidence": 0.6,
+      "by": "llm"
+     }
+    ],
+    "missing": [
+     {
+      "en": "Destination country",
+      "zh": "目的国"
+     },
+     {
+      "en": "Payment terms",
+      "zh": "付款方式"
+     },
+     {
+      "en": "Delivery term (FOB, CIF…)",
+      "zh": "贸易术语（FOB、CIF等）"
+     },
+     {
+      "en": "Quantity",
+      "zh": "数量"
+     }
+    ],
+    "extractor": "llm+rules"
+   },
+   "reefs": [
+    {
+     "reef": "payment_diversion",
+     "evidence": 0.9971543925962608,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-1953057556101587899",
+       "score": 0.8387972054616734,
+       "coverage": 0.9299303829952033,
+       "shared": [
+        "account_change",
+        "email_anomaly",
+        "old_customer"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2241536970",
+       "score": 0.8081069646932609,
+       "coverage": 0.9331489199691235,
+       "shared": [
+        "lookalike_email",
+        "account_change",
+        "email_anomaly"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-19839455668",
+       "score": 0.8010585046506037,
+       "coverage": 0.9245827616004197,
+       "shared": [
+        "account_change",
+        "email_anomaly"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2100877160504468502",
+       "score": 0.7797599999999999,
+       "coverage": 0.9499999999999998,
+       "shared": [
+        "lookalike_email",
+        "account_change"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-1955762000287213114",
+       "score": 0.32626812162320123,
+       "coverage": 0.3564992587666097,
+       "shared": [
+        "lookalike_email"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "account_change",
+      "email_anomaly",
+      "old_customer",
+      "lookalike_email"
+     ],
+     "defusers": [],
+     "pastSteerPoint": true,
+     "raisedBy": [
+      "model",
+      "precedents"
+     ]
+    },
+    {
+     "reef": "fake_payment",
+     "evidence": 0.7998990535437441,
+     "level": "wreck",
+     "matches": [
+      {
+       "caseId": "zh-1914638865135826099",
+       "score": 0.48741196538983067,
+       "coverage": 0.5328071331327401,
+       "shared": [
+        "slip_before_funds",
+        "old_customer"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2059762210780582325",
+       "score": 0.27885738741264376,
+       "coverage": 0.32170903024070574,
+       "shared": [
+        "slip_before_funds"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      },
+      {
+       "caseId": "zh-2103515134589145848",
+       "score": 0.2039311929569203,
+       "coverage": 0.22588745343035035,
+       "shared": [
+        "slip_before_funds"
+       ],
+       "sameMarket": false,
+       "sameRegion": false,
+       "sameIndustry": false
+      }
+     ],
+     "signals": [
+      "slip_before_funds",
+      "old_customer"
+     ],
+     "defusers": [],
+     "pastSteerPoint": false,
+     "raisedBy": [
+      "precedents"
+     ]
+    }
+   ],
+   "safePassages": [],
+   "overall": 0.9994305912652689,
+   "threshold": 0.3
+  },
+  "reply": "Dear Jane,\n\nThank you for your message and for the update on PO-2405. We are glad to be moving forward with the balance of USD 42,000 and want everything to run smoothly.\n\nAs routine company policy, our bank details are fixed in the contract and do not change by email. If we ever receive different details, we confirm them by phone on the number already in the contract before any payment is made — and we ask the same of our partners. So that we can protect us both, could you please call us on the number in the contract, or confirm through a second channel, so we can verify the new account and record it formally? We also noticed a couple of messages from your side were returned, so a quick call would clear up any mailbox issue.\n\nFor the file: we release documents once our bank confirms cleared funds in our account — a transfer slip alone is not sufficient — and any excess payment is credited against future orders or returned by our bank after clearance.\n\nTo complete the paperwork, please confirm quantity, destination country, delivery term (FOB/CIF) and payment terms. Then we will prepare everything on our side.\n\nWarm regards,\nWang"
+ },
+ {
+  "sample": "safe",
+  "model": "deepseek-flash",
+  "savedAt": "2026-12-06",
+  "analysis": {
+   "deal": {
+    "product": "LED panel lights",
+    "industry": "electronics",
+    "quantity": "2,000 pcs",
+    "market": "DE",
+    "incoterm": "CIF Hamburg",
+    "payment": "30% deposit received by T/T, balance before shipment",
+    "depositPct": 30,
+    "hasBattery": false,
+    "stage": "production",
+    "signals": [
+     {
+      "id": "nominated_forwarder",
+      "evidence": "d RoHS reports attached. SGS pre-shipment inspection booked. We arrange the shipment with our own forwarder",
+      "quoted": true,
+      "by": "rules",
+      "confidence": 0.45
+     },
+     {
+      "id": "deposit_30",
+      "evidence": "30% deposit received by T/T",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "full_before_shipment",
+      "evidence": "balance before shipment",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.95
+     },
+     {
+      "id": "to_order_bl",
+      "evidence": "carrier's bill of lading, consigned to order",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.9
+     },
+     {
+      "id": "carrier_bl",
+      "evidence": "carrier's bill of lading",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.9
+     },
+     {
+      "id": "third_party_inspection",
+      "evidence": "SGS pre-shipment inspection booked",
+      "quoted": true,
+      "by": "llm",
+      "confidence": 0.9
+     },
+     {
+      "id": "cert_not_mentioned",
+      "evidence": "Germany requires CE",
+      "quoted": false,
+      "by": "derived",
+      "confidence": 0.6
+     },
+     {
+      "id": "old_customer",
+      "evidence": "Repeat order from our German customer",
+      "quoted": true,
+      "confidence": 0.9,
+      "by": "llm"
+     },
+     {
+      "id": "cert_ready",
+      "evidence": "CE and RoHS reports attached",
+      "quoted": true,
+      "confidence": 0.7,
+      "by": "llm"
+     }
+    ],
+    "missing": [],
+    "extractor": "llm+rules"
+   },
+   "reefs": [],
+   "safePassages": [],
+   "overall": 0,
+   "threshold": 0.3
+  },
+  "reply": null
+ }
+]

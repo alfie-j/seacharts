@@ -1,0 +1,2404 @@
+{
+ "zh-656842531": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "AR",
+   "incoterm": "FOB",
+   "payment": "30%定金，尾款见提单复印件付款，然后目的港电放提单",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "balance_against_copy",
+     "evidence": "尾款见提单复印件付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "客户指定货代",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "house_bl",
+     "evidence": "我们出的是货代单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "telex_early",
+     "evidence": "客户是阿根廷的，一直做的FOB条款，客户指定货代，30%定金，尾款见提单复印件付款，然后目的港电放提单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "carrier_bl",
+     "evidence": "我们出的是货代单，代理到目的港后换成船东单提货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Argentina",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Argentina",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-660104490": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "油漆",
+   "industry": null,
+   "quantity": "一个小柜",
+   "market": "BR",
+   "incoterm": null,
+   "payment": "部分预付款",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "只付了一部分预付款",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2020238060302902034": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "苹果",
+   "industry": "agri",
+   "quantity": "4柜",
+   "market": "RU",
+   "incoterm": "CIF",
+   "payment": "T/T",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "bait_small_orders",
+     "evidence": "第一柜CIF+T/T，很丝滑。续订4柜",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "续订4柜，要求第二柜定金30%，说是资金周转，好，",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "要求第二柜定金30%",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "sanctions_destination",
+     "evidence": "Destination: Russia",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "第一柜CIF+T/T，很丝滑。续订4柜",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2074596750762034498": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "尾款30天账期",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "这次量大了，尾款能不能给30天账期",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "这次量大了，尾款能不能给30天账期",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1965903402375544936": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "T/T",
+   "depositPct": 50,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "这个客户也是去年年初开始就把以往30% T/T预付款、尾款装柜前付清的交易条款，改成要求30%T/T预付款、货到港后1个月内付清尾款，继而改成20%T/T预付款、货到港2个月内付清尾款，最后一次订单要求30%T/T预付款、尾款货到港后3个月内付清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "最后一次订单要求30%T/T预付款、尾款货到港后3个月内付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "这个客户也是去年年初开始就把以往30% T/T预付款、尾款装柜前付清的交易条款，改成要求30%T/T预付款、货到港后1个月内付清尾款，继而改成20%T/T预付款、货到港2个月内付清尾款，最后一次订单要求30%T/T预付款、尾款货到港后3个月内付清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到港后3个月内付清尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "提高预付款到50%T/T",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "这个客户也是去年年初开始就把以往30% T/T预付款、尾款装柜前付清的交易条款，改成要求30%T/T预付款、货到港后1个月内付清尾款，继而改成20%T/T预付款、货到港2个月内付清尾款，最后一次订单要求30%T/T预付款、尾款货到港后3个月内付清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "给这笔订单买了保险",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "old_customer",
+     "evidence": "以往30% T/T预付款、尾款装柜前付清的交易条款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1933822615664985416": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "collect_and_forward",
+     "evidence": "能不能让他把货款打你公司账户，你再帮忙转一下？",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "third_party_payer",
+     "evidence": "我们还有一个中国供应商没有美金账户",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "等你发了PI",
+     "quoted": true,
+     "confidence": 0.5,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-498921548": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": "二个货值为10万美金的高柜",
+   "market": "LATAM",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "nominated_forwarder",
+     "evidence": "通过深圳一家指定货代出口二个货值为10万美金的高柜到中南美国家",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "house_bl",
+     "evidence": "指定货代签发了货代单给客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-368249181": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "collect_and_forward",
+     "evidence": "客户是叫我帮忙转下给他的同学，供应商",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-19839455668": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "email_anomaly",
+     "evidence": "邮件被退回",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "rmb_private_account",
+     "evidence": "我们同意了付对私的账号",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "account_change",
+     "evidence": "我们同意了付对私的账号",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "no_contract",
+     "evidence": "客户给到盖章的PI",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2032855664419190696": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "customs_seizure"
+  ],
+  "deal": {
+   "product": "家居摆件",
+   "industry": "home",
+   "quantity": "10个集装箱",
+   "market": "US",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "今年年初，我跟一个老客户谈成了一笔大订单，10个集装箱的家居摆件，发往美国洛杉矶",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "前两年行情好，靠着薄利多销，攒下了一点家底，开了个小工厂，雇了十几个工人",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "under_invoice",
+     "evidence": "实际货值50万美金，要是走“灰清”，报10万美金就行",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "old_customer",
+     "evidence": "我跟一个老客户谈成了一笔大订单",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1919083826937848353": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "洗碗机",
+   "industry": null,
+   "quantity": null,
+   "market": "US",
+   "incoterm": null,
+   "payment": "OA120天",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "约定支付条件为OA120天",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "签订销售合同",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2081290516021375746": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "设备",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "定金10% + 见提单付尾款",
+   "depositPct": 10,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "之前虽然认识他，但是从来没成交过",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "定金10%",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "见提单付尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1955762000287213114": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds",
+   "fake_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "T/T",
+   "depositPct": 0,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "overpay_refund",
+     "evidence": "客户说付错了，叫我不用退回去。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "collect_and_forward",
+     "evidence": "叫我帮他的一个供应商付9W货款，并给了一个中国供应商的账户。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "客户说还要11万在我这，不需要给我打定金。",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-574766808": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": "服装",
+   "industry": "garments",
+   "quantity": null,
+   "market": "EG",
+   "incoterm": null,
+   "payment": "转账",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "third_party_payer",
+     "evidence": "A老板换了一个李四的账户名转给我8万",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "multiple_payers",
+     "evidence": "A老板换了一个李四的账户名转给我8万，到9月10日，A老板又用回张三的账户把剩余的10万元给我了",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "account_change",
+     "evidence": "9月4号，A老板换了一个李四的账户名转给我8万，到9月10日，A老板又用回张三的账户把剩余的10万元给我了，货款付清以后，我就赶快把服装交给物流公司装柜清关送往埃及",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Egypt",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Egypt",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "货款付清以后，我就赶快把服装交给物流公司装柜清关送往埃及",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "rmb_private_account",
+     "evidence": "A老板换了一个李四的账户名转给我8万，到9月10日，A老板又用回张三的账户把剩余的10万元给我了",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2020436987694327293": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "lc_refusal"
+  ],
+  "deal": {
+   "product": "客车",
+   "industry": null,
+   "quantity": "12台",
+   "market": "TH",
+   "incoterm": null,
+   "payment": "信用证",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "lc_soft_clause",
+     "evidence": "信用证规定议付时须提交由B公司出具的收货证明及挂牌手续确认函",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2070815352234234896": {
+  "model": "deepseek-v4-pro",
+  "plain": [],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": "2个40尺高柜的货",
+   "market": "AU",
+   "incoterm": null,
+   "payment": "电汇结算（三七开）",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "production",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "也是跟进了大半年，首单下了一个小柜，试单一下公司现有标准化的产品，同样是电汇结算（三七开）",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "也是跟进了大半年，首单下了一个小柜，试单一下公司现有标准化的产品，同样是电汇结算（三七开）。初次测试，很完美。后续又下了2个40尺高柜的货，公司决定量大从优，薄利多销，货值将近20万美元",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "同样是电汇结算（三七开）",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "首单下了一个小柜，试单一下公司现有标准化的产品，同样是电汇结算（三七开）。初次测试，很完美。后续又下了2个40尺高柜的货",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2099055772000859837": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "机电产品",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "业务员为了“配合客户提货速度”，在尾款还没到账的情况下让货代做了电放。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "业务员为了“配合客户提货速度”，在尾款还没到账的情况下让货代做了电放",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2071350698613150247": {
+  "model": "deepseek-v4-pro",
+  "plain": [],
+  "deal": {
+   "product": "电解铜",
+   "industry": "metals",
+   "quantity": null,
+   "market": null,
+   "incoterm": "CIF",
+   "payment": "90天远期信用证",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "一单电解铜出口，合同签CIF，结算走90天远期信用证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_usance",
+     "evidence": "90天远期信用证",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "合同签CIF",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2083140162738040959": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "其中一票我按他要求做了电放",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "to_order_bl",
+     "evidence": "我把提单做成TO ORDER",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1906406331134501316": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_buyer"
+  ],
+  "deal": {
+   "product": "封口机",
+   "industry": "machinery",
+   "quantity": "几十台",
+   "market": "GB",
+   "incoterm": null,
+   "payment": "T/T",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "vetting",
+   "signals": [
+    {
+     "id": "visit_staging",
+     "evidence": "要来中国考察工厂。她提前发了行程单、机场视频、自拍照——一切都很“真实”。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-3498537158": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "纺织产品",
+   "industry": "textiles",
+   "quantity": null,
+   "market": "BR",
+   "incoterm": "FOB",
+   "payment": "D/P at sight",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "dp_da",
+     "evidence": "付款方式为D/P at sight",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "house_bl",
+     "evidence": "深圳货代公司签发了3份无船承运人提单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "straight_bl",
+     "evidence": "收货人、通知方为巴西买家",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2101624813274058957": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "sanctions_funds"
+  ],
+  "deal": {
+   "product": "家具",
+   "industry": "furniture",
+   "quantity": null,
+   "market": "IR",
+   "incoterm": null,
+   "payment": "预付20%，尾款货抵港之后30天结清",
+   "depositPct": 20,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "浙江家具企业和伊朗贸易商初次合作，第一单5个柜子虽然付款慢，但是最终收齐货款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "预付20%，尾款货抵港之后30天结清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "预付20%",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "尾款货抵港之后30天结清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "sanctions_destination",
+     "evidence": "Destination: Iran",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "第一单5个柜子虽然付款慢，但是最终收齐货款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2100877160504468502": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "合作了两年的老客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "lookalike_email",
+     "evidence": "只有邮箱后缀差了一个字母",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "account_change",
+     "evidence": "对方说收款账户变更，要求把一笔尾款打到新账户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1947260657050297266": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "30%预付款，尾款",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "老客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "custom_goods",
+     "evidence": "要求独家开模定制",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "只收了30%预付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2045833379082409315": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "钢材",
+   "industry": "metals",
+   "quantity": null,
+   "market": "EC",
+   "incoterm": null,
+   "payment": "货到付20%",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "和厄瓜多尔客户合作两年多",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到付20%",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2028493299535626744": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "智能穿戴设备",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "PH",
+   "incoterm": null,
+   "payment": "30%预付款作为定金，70%提货验收后30天内支付",
+   "depositPct": 30,
+   "hasBattery": true,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "balance_after_arrival",
+     "evidence": "70%提货验收后30天内支付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "交易方式约定为30%预付款作为定金，70%提货验收后30天内支付，并标明检验标准以双方封样的样品为准，菲律宾公司应在提货后7日内完成检验并书面提出异议，逾期未提出异议的视为产品合格",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付款作为定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "交易方式约定为30%预付款作为定金，70%提货验收后30天内支付，并标明检验标准以双方封样的样品为准，菲律宾公司应在提货后7日内完成检验并书面提出异议，逾期未提出异议的视为产品合格",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "battery_no_docs",
+     "evidence": "Product contains a lithium battery; no UN38.3 or MSDS mentioned",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.7
+    },
+    {
+     "id": "open_account",
+     "evidence": "70%提货验收后30天内支付",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2103515134589145848": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_payment"
+  ],
+  "deal": {
+   "product": "家具",
+   "industry": "furniture",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "银行转账",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "一名陌生用户在沈先生视频的评论区留言，咨询家具采购事宜",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "overpay_refund",
+     "evidence": "打算多打一笔资金给沈先生，希望沈先生收到后，帮忙将多出的部分转回给他本人",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "对方发来了一张大额转账成功的截图，告知沈先生款项已汇出。沈先生信以为真，没有向银行核实资金真实到账状态",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "collect_and_forward",
+     "evidence": "沈先生未多加防备，便同意了帮忙转款的请求",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_contract",
+     "evidence": "经过详细沟通规格与报价，双方很快敲定了采购订单",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-442131235": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "sanctions_funds"
+  ],
+  "deal": {
+   "product": "材料",
+   "industry": null,
+   "quantity": null,
+   "market": "IR",
+   "incoterm": null,
+   "payment": "确认订单收款后",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "sanctions_destination",
+     "evidence": "Destination: Iran",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "在确认订单收款后，L先生将全部货物由大连海关清关，经港口运输至买家",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-683010856": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "水暖阀门",
+   "industry": "hardware",
+   "quantity": "1票",
+   "market": "TR",
+   "incoterm": null,
+   "payment": "买方支付30%预付款作为定金,剩余70%货款见提单copy支付",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "balance_against_copy",
+     "evidence": "剩余70%货款见提单copy支付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "买方支付30%预付款作为定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "双方签订了合同",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Turkey",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-397789534": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "third_party_payer",
+     "evidence": "客户B请求外贸人A帮忙代收几笔货款 ，并结汇成人民币代付给国内的供应商，同时许诺A高额佣金",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "collect_and_forward",
+     "evidence": "客户B请求外贸人A帮忙代收几笔货款 ，并结汇成人民币代付给国内的供应商，同时许诺A高额佣金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "old_customer",
+     "evidence": "因为此前和客户B有过生意往来",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2070798965604344189": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_payment"
+  ],
+  "deal": {
+   "product": "AI鼠标",
+   "industry": "electronics",
+   "quantity": "几个样品",
+   "market": null,
+   "incoterm": null,
+   "payment": "PayPal或阿里国际站信保订单",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "sample",
+   "signals": [
+    {
+     "id": "delivery_address_mismatch",
+     "evidence": "直接把鼠标寄到他们在中国的货代仓库",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "PI发过去以后，对方提出，可以通过PayPal付款，也可以通过阿里国际站的信保订单付款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "first_order",
+     "evidence": "一家国外公司发邮件给我，说对我们的AI鼠标感兴趣。",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "让我做一份样品PI",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "在中国有合作货代，要求不同供应商集中发货",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "收到样品费以后，直接把鼠标寄到他们在中国的货代仓库",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1923053338250941590": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "付清全款后工厂才交提单",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "full_before_shipment",
+     "evidence": "付清全款后工厂才交提单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1914638865135826099": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "balance_overdue",
+     "evidence": "付款开始越来越不准时",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "old_customer",
+     "evidence": "老客户",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "买家扔过来一张水单",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2082768293526496386": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_buyer"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "vetting",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "First order will be around USD 180,000. If everything goes well, we can place monthly orders.",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "first_order",
+     "evidence": "客户第一次发邮件的时候",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "fee_upfront",
+     "evidence": "Supplier registration fee is USD 2,800.",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1933840529545750226": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "LATAM",
+   "incoterm": null,
+   "payment": "D/P 120 days after sight",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "某年2月，我国甲公司与南美洲乙公司签订了价值18万美元的出口合同，支付方式为D/P 120 days after sight",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "dp_da",
+     "evidence": "D/P 120 days after sight",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "lc_usance",
+     "evidence": "某年2月，我国甲公司与南美洲乙公司签订了价值18万美元的出口合同，支付方式为D/P 120 days after sight",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Latin America",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "签订了价值18万美元的出口合同",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2066266743799134091": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": "一个柜",
+   "market": "BR",
+   "incoterm": "FOB",
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "advance_for_visitor",
+     "evidence": "信保公司提前给工厂垫付了大部分货款，约定等巴西客户付了钱再还给信保公司",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "工厂为了周转资金，通过一家信保公司做了出口信用融资",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "borrowed_exporter",
+     "evidence": "工厂通过外贸公司出口一个柜的货到巴西",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "货代是客户指定的",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-1965405430290313339": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "compliance_docs"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "cert_ready",
+     "evidence": "2015年那会儿接了个欧洲客户的小订单，对方说：“需要CE认证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2052402194360561703": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "T/T",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "terms_loosened",
+     "evidence": "我这边资金周转出了点问题，能不能先放货，两周之内付清尾款？",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "telex_early",
+     "evidence": "能不能先放货，两周之内付清尾款？",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "他照常付了30%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "old_customer",
+     "evidence": "前几年我有个中东客户，合作过两三次，每次都痛快打款。",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2091820559189405890": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "compliance_docs"
+  ],
+  "deal": {
+   "product": "电动自行车套件",
+   "industry": null,
+   "quantity": "1 x 20尺柜",
+   "market": "FR",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-684090932": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_buyer"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "fee_upfront",
+     "evidence": "签合同的前置条件是供应商需交纳律师费并在政府登记，交付注册费。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.97
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2095903004205508489": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "lc_refusal"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "信用证",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "第一次做出口",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "zh-2073055391794123676": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "compliance_docs"
+  ],
+  "deal": {
+   "product": "带蓝牙功能的数码产品",
+   "industry": "electronics",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": true,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "battery_no_docs",
+     "evidence": "Product contains a lithium battery; no UN38.3 or MSDS mentioned",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.7
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ }
+}

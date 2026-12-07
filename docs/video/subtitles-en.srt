@@ -1,0 +1,187 @@
+1
+00:00:00,300 --> 00:00:04,299
+11 p.m. in Shenzhen. Lily, a sales rep at a speaker factory,
+
+2
+00:00:04,349 --> 00:00:06,527
+gets an inquiry from Dubai:
+
+3
+00:00:06,577 --> 00:00:10,576
+5,000 Bluetooth speakers, no haggling, confirm today.
+
+4
+00:00:10,626 --> 00:00:12,398
+She thinks she has landed a big order.
+
+5
+00:00:12,448 --> 00:00:16,650
+But a seasoned exporter would see several reefs in this email.
+
+6
+00:00:17,300 --> 00:00:20,759
+Small exporters have translation tools and templates.
+
+7
+00:00:20,809 --> 00:00:21,997
+What they lack is experience.
+
+8
+00:00:22,047 --> 00:00:24,267
+The traps that wipe out a whole shipment,
+
+9
+00:00:24,317 --> 00:00:28,395
+like cargo released without the bill, third-party payment, or the buyer's own forwarder,
+
+10
+00:00:28,445 --> 00:00:30,046
+rarely make it into textbooks.
+
+11
+00:00:30,096 --> 00:00:33,348
+But thousands of exporters have already written on Zhihu
+
+12
+00:00:33,398 --> 00:00:36,650
+about the traps they fell into, step by step.
+
+13
+00:00:37,300 --> 00:00:42,123
+Sea Chart turns these real Zhihu stories into a library of precedents.
+
+14
+00:00:42,173 --> 00:00:45,777
+Before you set sail, it checks the route for you:
+
+15
+00:00:45,827 --> 00:00:50,650
+where the reefs are and where to take care, at a glance.
+
+16
+00:00:51,300 --> 00:00:55,843
+Paste in the buyer's email, chat or proforma invoice,
+
+17
+00:00:55,893 --> 00:00:58,467
+and click "Chart this deal".
+
+18
+00:00:58,517 --> 00:01:01,966
+The whole route, from inquiry to payment, at a glance.
+
+19
+00:01:02,016 --> 00:01:04,590
+The ship is at the Terms stage:
+
+20
+00:01:04,640 --> 00:01:06,558
+the cheapest moment to change anything.
+
+21
+00:01:06,608 --> 00:01:11,370
+Each circle is a reef, placed where the loss would land.
+
+22
+00:01:11,420 --> 00:01:14,650
+Below it: how many Zhihu posts back it up.
+
+23
+00:01:15,300 --> 00:01:17,494
+Open "Cargo released without payment".
+
+24
+00:01:17,544 --> 00:01:22,978
+On the left, the lines in the buyer's email that set off the warning:
+
+25
+00:01:23,028 --> 00:01:28,961
+balance against a copy of the B/L, the buyer's own forwarder, a telex release on arrival.
+
+26
+00:01:29,011 --> 00:01:31,704
+On the right, what really happened to others:
+
+27
+00:01:31,754 --> 00:01:34,196
+a forwarder quietly arranged a telex release,
+
+28
+00:01:34,246 --> 00:01:37,687
+and three containers worth about 470,000 yuan
+
+29
+00:01:37,737 --> 00:01:41,426
+were collected without the original bill of lading.
+
+30
+00:01:41,476 --> 00:01:43,420
+The factory had to go to court.
+
+31
+00:01:43,470 --> 00:01:48,157
+Every precedent gives the loss, the lesson and what to do,
+
+32
+00:01:48,207 --> 00:01:50,650
+with a link to the original Zhihu post.
+
+33
+00:01:51,300 --> 00:01:55,094
+Knowing the risk is not enough; you also need the words.
+
+34
+00:01:55,144 --> 00:01:58,681
+Sea Chart lists the terms that answer each reef,
+
+35
+00:01:58,731 --> 00:02:01,756
+then drafts a reply in the buyer's language,
+
+36
+00:02:01,806 --> 00:02:05,344
+with the protections written as ordinary business terms,
+
+37
+00:02:05,394 --> 00:02:07,650
+so the deal stays friendly.
+
+38
+00:02:08,300 --> 00:02:11,618
+Before you send it, you can rehearse:
+
+39
+00:02:11,668 --> 00:02:15,245
+see how buyers in the precedents pushed back
+
+40
+00:02:15,295 --> 00:02:19,650
+and how to hold your line, with the captain's notes.
+
+41
+00:02:20,300 --> 00:02:24,600
+We tested it on real stories from sites other than Zhihu,
+
+42
+00:02:24,650 --> 00:02:27,644
+each cut off just before the loss is revealed.
+
+43
+00:02:27,694 --> 00:02:31,341
+A general AI model alone already spots most of the risks.
+
+44
+00:02:31,391 --> 00:02:37,213
+With Zhihu precedents, Sea Chart found the reef in 22 of 24 stories,
+
+45
+00:02:37,263 --> 00:02:42,650
+and about nine in ten of the risks the model gets right are backed by a Zhihu post.
+
+46
+00:02:43,300 --> 00:02:49,285
+Sea Chart: before you sail, see the reefs others hit.
+
+47
+00:02:49,335 --> 00:02:54,650
+A route charted from exporters' real experience.

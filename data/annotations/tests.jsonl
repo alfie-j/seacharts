@@ -1,0 +1,71 @@
+{"id": "https://www.52by.com/faq/80868", "truth": ["release_without_payment"], "kind": "story", "cutAt": "当某客户把空运提单COPY件发给客户时"}
+{"id": "https://m.163.com/dy/article/L939B6RQ0553TEV3.html", "truth": ["release_without_payment"], "kind": "story", "cutAt": "第七天,没到账", "drop": ["柜子提走,尾款消失"]}
+{"id": "https://k.sina.cn/article_2056346650_7a915c1a02000djkz.html", "truth": ["payment_diversion"], "kind": "report"}
+{"id": "https://www.toutiao.com/article/7694859677302063679/", "truth": ["balance_withheld"], "kind": "report"}
+{"id": "https://gaj.huizhou.gov.cn/wsfb/hzjx/content/post_5799350.html", "truth": ["payment_diversion"], "kind": "report"}
+{"id": "https://www.52by.com/article/196901", "truth": ["fake_buyer", "abandon_squeeze"], "kind": "story", "cutAt": "可货物到港前3天"}
+{"id": "https://m.by56.com/news/5190.html", "truth": ["release_without_payment"], "kind": "story", "startAt": "青岛一家家具出口公司", "cutAt": "但直到货到目的港也未见收货人付款"}
+{"id": "https://www.gladcc.com/article/2072491472427667457", "truth": ["balance_withheld"], "kind": "report"}
+{"id": "https://www.sohu.com/a/902947375_121286085", "truth": ["payment_diversion", "release_without_payment"], "kind": "story", "startAt": "2023年9月,某科技股份有限公司", "cutAt": "9月中旬,西班牙S公司根据邮件所附银行账户"}
+{"id": "https://global.lianlianpay.com/article/MTU0OTg1LGM2NQ.html", "truth": ["abandon_squeeze"], "kind": "report"}
+{"id": "https://www.sohu.com/a/793472590_121218495", "truth": ["payment_diversion"], "kind": "report"}
+{"id": "https://www.sohu.com/a/1096417754_122692513", "truth": ["abandon_squeeze"], "kind": "explainer"}
+{"id": "http://paper.dzwww.com/dzrb/content/20110601/ArticelA13005MT.htm", "truth": ["open_account_default"], "kind": "report"}
+{"id": "https://cqcb.com/wealth/2021-12-17/4678562_pc.html", "truth": ["open_account_default"], "kind": "report"}
+{"id": "https://app.dahecube.com/nweb/news/20251209/255685n793723e6ae3.htm", "truth": ["open_account_default"], "kind": "report"}
+{"id": "https://www.163.com/dy/article/L3VN4VRH0519L38V_pdya11y.html", "truth": ["payment_diversion"], "kind": "report"}
+{"id": "https://www.sohu.com/a/980907007_444604", "truth": ["open_account_default"], "kind": "story", "startAt": "这个约旦", "cutAt": "结果,货一发出,人就消失了"}
+{"id": "https://www.163.com/dy/article/JJRHBND30514R9NK.html", "truth": ["fake_payment"], "kind": "report"}
+{"id": "https://www.10100.com/article/147555242", "truth": ["fake_payment"], "kind": "explainer"}
+{"id": "http://www.110.com/panli/panli_14936076.html", "truth": ["release_without_payment"], "kind": "report"}
+{"id": "https://www.lawpa.cn/changshi/795811.html", "truth": ["release_without_payment"], "kind": "report"}
+{"id": "https://www.10100.com/article/145935552", "truth": ["compliance_docs"], "kind": "explainer"}
+{"id": "https://www.eservicesgroup.com.cn/ask/159581", "truth": ["open_account_default"], "kind": "explainer"}
+{"id": "https://www.cnabke.com/blogs/soft-clause-identification-response-strategies-letter-of-credit.html", "truth": ["lc_refusal"], "kind": "explainer"}
+{"id": "https://www.cnabke.com/blogs/why-are-your-letters-of-credit-always-rejected-a-comprehensive-analysis-of-common-fraudulent-document-types-and-prevention-strategies.html", "truth": ["lc_refusal"], "kind": "explainer"}
+{"id": "http://m.by56.com/news/60813.html", "truth": ["release_without_payment"], "kind": "explainer"}
+{"id": "https://www.sohu.com/a/1093031706_121119389", "truth": ["release_without_payment"], "kind": "explainer"}
+{"id": "https://www.ontaskd2d.com/articles/asdzdw1252.html", "truth": ["compliance_docs"], "kind": "explainer"}
+{"id": "https://www.sohu.com/a/916678019_121627717", "truth": ["customs_seizure"], "kind": "report"}
+{"id": "https://www.hpfgroup.cn/show-492.html", "truth": ["fake_buyer", "fake_payment", "lc_refusal"], "kind": "explainer"}
+{"id": "https://www.huxiu.com/article/4875193.html", "truth": ["sanctions_funds"], "kind": "explainer"}
+{"id": "https://12335.mofcom.gov.cn/article/alpx/202607/1944360.html", "truth": ["open_account_default", "release_without_payment"], "kind": "story", "startAt": "事件经过", "cutAt": "第三批货物运抵目的港后"}
+{"id": "https://www.52by.com/article/214113", "truth": ["open_account_default"], "kind": "story", "startAt": "这家厦门企业在", "cutAt": "可当约定的60天账期到期"}
+{"id": "https://www.52by.com/article/220859", "truth": ["release_without_payment"], "kind": "story", "startAt": "广东一家建材公司", "cutAt": "结果呢?"}
+{"id": "https://www.52by.com/article/224622", "truth": ["release_without_payment", "balance_withheld"], "kind": "story", "startAt": "塞浦路斯公司向江苏公司", "cutAt": "货物提走满30天"}
+{"id": "https://www.52by.com/article/223043", "truth": ["open_account_default", "balance_withheld"], "kind": "story", "startAt": "双方有超过两年的合作历史", "cutAt": "然而,当D/A90天到期后"}
+{"id": "https://www.52by.com/article/218566", "truth": ["release_without_payment"], "kind": "story", "startAt": "浙江公司按照", "cutAt": "结果可想而知"}
+{"id": "https://www.52by.com/article/221122", "truth": ["balance_withheld"], "kind": "story", "startAt": "格鲁吉亚公司采购小型挖掘机", "cutAt": "结果呢?"}
+{"id": "https://www.52by.com/article/194141", "truth": ["open_account_default"], "kind": "story", "startAt": "为获得后续更多的订单,临沂公司", "cutAt": "但直到约定截止日期"}
+{"id": "https://www.52by.com/article/191862", "truth": ["open_account_default"], "kind": "story", "startAt": "阿联酋公司是浙江公司合作多年的", "cutAt": "直到2023年2月的一笔交易"}
+{"id": "https://www.52by.com/article/235591", "truth": ["release_without_payment"], "kind": "story", "startAt": "东莞公司跟马来西亚客户合作好多年", "cutAt": "然后呢?"}
+{"id": "https://www.52by.com/article/218883", "truth": ["abandon_squeeze"], "kind": "story", "startAt": "南非公司向山东公司采购", "cutAt": "不料当山东公司"}
+{"id": "https://www.52by.com/article/227994", "truth": ["open_account_default"], "kind": "story", "startAt": "浙江公司向印度公司出口了多批", "cutAt": "直至印度公司不再下单"}
+{"id": "https://www.52by.com/article/239453", "truth": ["open_account_default", "balance_withheld"], "kind": "story", "startAt": "安徽企业向印度公司供应", "cutAt": "客户多次出具付款承诺"}
+{"id": "https://www.52by.com/article/240584", "truth": ["fake_buyer"], "kind": "story", "startAt": "义乌小家电出口商王女士", "cutAt": "资金转出之后"}
+{"id": "https://www.52by.com/article/238914", "truth": ["open_account_default"], "kind": "story", "startAt": "本案交易双方为", "cutAt": "无约束的付款松动"}
+{"id": "https://www.bilibili.com/read/cv40356626", "truth": ["tainted_funds"], "kind": "story", "startAt": "2024年7月,黄先生", "cutAt": "这时,警察却找上了门"}
+{"id": "https://www.sohu.com/a/948115181_121124407", "truth": ["payment_diversion"], "kind": "story", "startAt": "该受害者向长期合作的老客户", "cutAt": "由于是合作多年的伙伴"}
+{"id": "https://moment.rednet.cn/rednetcms/news/localNews/20150603/144453.html", "truth": ["payment_diversion"], "kind": "story", "startAt": "今年3月初,印尼MTJ公司", "cutAt": "经过比对"}
+{"id": "https://www.52by.com/article/240709", "truth": ["abandon_squeeze"], "kind": "report"}
+{"id": "https://huacheng.gz-cmc.com/pages/2024/07/11/ac011c3f13bb420e84e9c025559c5f62.html", "truth": ["tainted_funds"], "kind": "report"}
+{"id": "https://m.21jingji.com/article/20210417/herald/6e6c01dbfb882b268fcb84667e39ef8a.html", "truth": ["tainted_funds"], "kind": "report"}
+{"id": "https://www.toutiao.com/article/7639250200531321387/", "truth": ["payment_diversion"], "kind": "report"}
+{"id": "https://www.52by.com/article/219027", "truth": ["release_without_payment", "lc_refusal"], "kind": "story", "startAt": "浙江公司向乌干达公司出口了价值28万美元", "cutAt": "结果浙江公司履约后"}
+{"id": "https://www.52by.com/article/219682", "truth": ["abandon_squeeze"], "kind": "story", "startAt": "青岛公司与乌干达公司签订了", "cutAt": "货物抵达蒙巴萨港"}
+{"id": "https://www.52by.com/article/226379", "truth": ["open_account_default"], "kind": "story", "startAt": "国内出口商Y公司经", "cutAt": "货物到港后"}
+{"id": "https://www.52by.com/article/239924", "truth": ["open_account_default"], "kind": "story", "startAt": "国内一家光伏组件出口商收到", "cutAt": "业务团队意识到风险"}
+{"id": "https://www.52by.com/article/222158", "truth": ["open_account_default"], "kind": "story", "startAt": "广东某食品出口企业通过线上", "cutAt": "面对诱人的大额订单"}
+{"id": "https://www.52by.com/article/225731", "truth": ["release_without_payment"], "kind": "story", "startAt": "国内一家食品出口企业今年", "cutAt": "多次沟通无果"}
+{"id": "https://www.52by.com/article/214605", "truth": ["open_account_default"], "kind": "story", "startAt": "国内某化工出口企业与新加坡", "cutAt": "可谁料"}
+{"id": "https://www.52by.com/article/235385", "truth": ["open_account_default"], "kind": "story", "startAt": "浙江这家汽配公司", "cutAt": "结果2024年6月开始"}
+{"id": "https://www.52by.com/article/241516", "truth": ["open_account_default", "release_without_payment"], "kind": "story", "startAt": "交易背景", "cutAt": "账期到期后买方违约拖欠"}
+{"id": "https://www.52by.com/article/145637", "truth": ["release_without_payment"], "kind": "story", "startAt": "2023年1月,绍兴公司向德国公司出运", "cutAt": "但是事实却是"}
+{"id": "https://www.52by.com/article/225932", "truth": ["release_without_payment"], "kind": "story", "startAt": "浙江公司通过展会结识了摩洛哥公司", "cutAt": "就在这看似平静的等待中"}
+{"id": "https://www.52by.com/article/137295", "truth": ["release_without_payment"], "kind": "story", "startAt": "2020年6月,湖北某机械", "cutAt": "2020年10月,货物抵达维多利亚港"}
+{"id": "https://www.52by.com/article/232582", "truth": ["release_without_payment"], "kind": "story", "startAt": "广州公司接到利雅得买家", "cutAt": "对方提货后"}
+{"id": "https://www.52by.com/article/240708", "truth": ["balance_withheld"], "kind": "story", "startAt": "双方签订瓷砖", "cutAt": "中方企业履约发货后"}
+{"id": "https://www.52by.com/article/227996", "truth": ["release_without_payment", "balance_withheld"], "kind": "story", "startAt": "双方合作两年", "cutAt": "不料,到了约定的时间"}
+{"id": "https://www.52by.com/article/191260", "truth": ["balance_withheld"], "kind": "story", "startAt": "2024年3月青岛公司向荷兰公司出售", "cutAt": "但是荷兰公司却"}
+{"id": "https://www.52by.com/article/231478", "truth": ["open_account_default"], "kind": "story", "startAt": "浙江公司的负责人老张", "cutAt": "然而到了应支付尾款的日期"}
+{"id": "https://www.52by.com/article/235844", "truth": ["open_account_default"], "kind": "story", "startAt": "国内某化工原料出口企业", "cutAt": "等到全部货物清关提货"}

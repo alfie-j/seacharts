@@ -1,0 +1,71 @@
+{
+ "title": "海图 Sea Chart: demo video",
+ "note": "Source of truth for the voiceover and subtitles. Chinese voiceover reviewed by DeepSeek (deepseek-v4-pro) on 2026-12-06 for naturalness and TTS reading; facts unchanged. Regenerate the SRT and TTS files with: python3 scripts/video-subtitles.py",
+ "scenes": [
+  {"id": 1, "name": "开场 Hook", "start": "0:00", "end": "0:17", "lines": [
+   ["深夜十一点，深圳一家音箱工厂的业务员莉莉", "11 p.m. in Shenzhen. Lily, a sales rep at a speaker factory,"],
+   ["收到一封迪拜来的询盘：", "gets an inquiry from Dubai:"],
+   ["五千台蓝牙音箱，价格不还，今天就要确认。", "5,000 Bluetooth speakers, no haggling, confirm today."],
+   ["她以为接到了大单，", "She thinks she has landed a big order."],
+   ["可在老外贸眼里，这封邮件里藏着好几块暗礁。", "But a seasoned exporter would see several reefs in this email."]
+  ]},
+  {"id": 2, "name": "问题 The problem", "start": "0:17", "end": "0:37", "lines": [
+   ["中小外贸企业不缺翻译，也不缺模板，", "Small exporters have translation tools and templates."],
+   ["缺的是经验。", "What they lack is experience."],
+   ["那些让人血本无归的坑，", "The traps that wipe out a whole shipment,"],
+   ["比如无单放货、第三方付款、客户指定货代，", "like cargo released without the bill, third-party payment, or the buyer's own forwarder,"],
+   ["很少写进教科书。", "rarely make it into textbooks."],
+   ["但成千上万的外贸人，早已在知乎上", "But thousands of exporters have already written on Zhihu"],
+   ["把自己踩过的坑，一步步写了下来。", "about the traps they fell into, step by step."]
+  ]},
+  {"id": 3, "name": "刘看山登场 The guide", "start": "0:37", "end": "0:51", "lines": [
+   ["海图把这些知乎上的真实经历整理成先例库。", "Sea Chart turns these real Zhihu stories into a library of precedents."],
+   ["出海之前，先替你把航线看一遍：", "Before you set sail, it checks the route for you:"],
+   ["哪里有暗礁、哪里要小心，一眼就能看明白。", "where the reefs are and where to take care, at a glance."]
+  ]},
+  {"id": 4, "name": "绘制海图 Chart the deal", "start": "0:51", "end": "1:15", "lines": [
+   ["把客户的邮件、聊天记录或形式发票粘贴进来，", "Paste in the buyer's email, chat or proforma invoice,"],
+   ["点一下“绘制本单海图”。", "and click \"Chart this deal\"."],
+   ["从询盘到收款，整条航线一目了然。", "The whole route, from inquiry to payment, at a glance."],
+   ["小船停在“条款”这一站：", "The ship is at the Terms stage:"],
+   ["现在改，成本最低。", "the cheapest moment to change anything."],
+   ["每个圆圈代表一块暗礁，标在损失会发生的位置。", "Each circle is a reef, placed where the loss would land."],
+   ["下面写着，有几篇知乎帖子作证。", "Below it: how many Zhihu posts back it up."]
+  ]},
+  {"id": 5, "name": "证据 The proof", "start": "1:15", "end": "1:51", "lines": [
+   ["点开“无单放货”。", "Open \"Cargo released without payment\"."],
+   ["左边高亮的，是客户邮件里触发预警的那几句话：", "On the left, the lines in the buyer's email that set off the warning:"],
+   ["尾款见提单副本、客户指定货代、货一到港就要电放。", "balance against a copy of the B/L, the buyer's own forwarder, a telex release on arrival."],
+   ["右边是别人的真实经历：", "On the right, what really happened to others:"],
+   ["货代私下安排了电放，", "a forwarder quietly arranged a telex release,"],
+   ["价值约四十七万元的三个柜子，", "and three containers worth about 470,000 yuan"],
+   ["在没有正本提单的情况下被提走，", "were collected without the original bill of lading."],
+   ["工厂只能打官司。", "The factory had to go to court."],
+   ["每个先例都写明了损失、教训和应对办法，", "Every precedent gives the loss, the lesson and what to do,"],
+   ["并附上知乎原帖链接。", "with a link to the original Zhihu post."]
+  ]},
+  {"id": 6, "name": "怎么回复 What to send", "start": "1:51", "end": "2:08", "lines": [
+   ["知道了风险，还得知道怎么开口。", "Knowing the risk is not enough; you also need the words."],
+   ["海图列出针对每块暗礁的条款，", "Sea Chart lists the terms that answer each reef,"],
+   ["再用客户的语言起草回复，", "then drafts a reply in the buyer's language,"],
+   ["把保护措施写成正常商务条款，", "with the protections written as ordinary business terms,"],
+   ["生意照样谈得和气。", "so the deal stays friendly."]
+  ]},
+  {"id": 7, "name": "谈判演练 Rehearse", "start": "2:08", "end": "2:20", "lines": [
+   ["发出去之前，还能先练一练：", "Before you send it, you can rehearse:"],
+   ["看看先例里的客户会怎么反驳，", "see how buyers in the precedents pushed back"],
+   ["你又该怎么守住底线，还有船长点评。", "and how to hold your line, with the captain's notes."]
+  ]},
+  {"id": 8, "name": "效果验证 Evidence", "start": "2:20", "end": "2:43", "lines": [
+   ["我们用知乎以外网站上的真实故事做了测试，", "We tested it on real stories from sites other than Zhihu,"],
+   ["每篇都截在损失结果揭晓之前。", "each cut off just before the loss is revealed."],
+   ["通用大模型本身就能发现大部分风险；", "A general AI model alone already spots most of the risks."],
+   ["结合知乎先例后，海图在二十四篇中找出了二十二篇的暗礁，", "With Zhihu precedents, Sea Chart found the reef in 22 of 24 stories,"],
+   ["而在模型判断正确的风险中，约九成都有知乎帖子作证。", "and about nine in ten of the risks the model gets right are backed by a Zhihu post."]
+  ]},
+  {"id": 9, "name": "收尾 Close", "start": "2:43", "end": "2:55", "lines": [
+   ["海图：出海之前，先看清别人触过的礁。", "Sea Chart: before you sail, see the reefs others hit."],
+   ["这是外贸人用真实经历绘成的航线。", "A route charted from exporters' real experience."]
+  ]}
+ ]
+}

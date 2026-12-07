@@ -1,0 +1,260 @@
+% 海图（Sea Chart）产品说明计划书，中文版。
+% 使用 XeLaTeX 编译（需要 Noto Sans 与 Noto Sans CJK SC 字体）：xelatex planbook-zh.tex
+\documentclass[11pt,a4paper,fontset=none]{ctexart}
+
+\setCJKmainfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]
+\setCJKsansfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]
+\setmainfont{Noto Sans}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,backgrounds}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{quiet}{HTML}{59636E}
+\definecolor{rule}{HTML}{C9CFD6}
+\definecolor{accent}{HTML}{1F6FD1}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\linespread{1.25}
+\emergencystretch=2em
+\ctexset{section={format=\large\bfseries\raggedright, beforeskip=1.4em, afterskip=0.5em}}
+\setlist{itemsep=0.25em,topsep=0.3em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\todo}{\item[$\square$]}
+\newcommand{\done}{\item[\rlap{$\square$}\hspace{0.12em}\raisebox{0.1ex}{\footnotesize$\checkmark$}]}
+
+\begin{document}
+
+{\LARGE\bfseries 海图（Sea Chart）}\par
+\vspace{0.2em}
+{\large 以知乎真实经验为凭据的外贸风险海图}\par
+\vspace{0.4em}
+{\color{quiet}产品说明计划书 · 知乎黑客松 S3 · AI × 出海赛道 · ACE 团队 · 2026 年 12 月}\par
+\vspace{0.8em}
+
+海图读取外贸业务员手中的交易材料，在“询盘—打样—谈条款—生产—出运—到港—收款”这条航线上，标出其他出口商曾在相同条款下吃亏的位置，并为每一条预警附上亲历者在知乎上写下的帖子。
+
+\section*{一、项目概况}
+
+\begin{tabularx}{\linewidth}{@{}P{2.6cm}L@{}}
+\toprule
+项目名称 & 海图（Sea Chart） \\
+参赛活动 & 知乎黑客松 S3 · 湾区共创季 \\
+参赛赛道 & AI × 出海 \\
+团队 & ACE · Alfie John、Chou Jui-ting \\
+联系方式 & \href{mailto:alfiejessonj@gmail.com}{alfiejessonj@gmail.com} \\
+在线体验 & \href{https://seacharts.netlify.app/}{seacharts.netlify.app}（公开访问，无需登录） \\
+代码仓库 & \href{https://github.com/alfie-j/sea-chart}{github.com/alfie-j/sea-chart} \\
+作品形态 & 网页应用，中英双语，支持电脑与手机访问 \\
+当前状态 & 可运行的演示版本，非商业用途，不设收费 \\
+\bottomrule
+\end{tabularx}
+
+一句话概括：通用大模型能告诉出口商“这单有风险”；海图则把签过同样条款的真实出口商摆在他面前——他们亏了多少，事后又会怎么做。
+
+\section*{二、要解决的问题}
+
+中小出口商亏钱，很少是因为看不懂外语，更多是栽在几周前就已接受的条款上：买家指定自己的货代、要求电放、尾款“到港后再付”，或者由第三国的第三方代为付款。这些要求在当时看起来都无伤大雅。
+
+\textbf{目标用户。}中小型出口企业的业务员和老板，其中不少在粤港澳大湾区。他们通过邮件和 WhatsApp 对接海外询盘，背后没有专门的贸易融资或风控部门。
+
+\textbf{痛点就写在他们自己的文字里。}知乎上有数以百计的出口商亲历记录。我们通过知乎开放平台收集了 1,404 条知乎及全网内容，从中挑出 63 篇知乎帖子标注为案例，归纳出 13 类反复出现的“暗礁”。其中最常见的几类：
+
+\begin{tabularx}{\linewidth}{@{}Lr@{}}
+\toprule
+暗礁类型 & 知乎案例数 \\
+\midrule
+无单放货（经买家货代或电放提走货物） & 11 \\
+货物被扣或遭海关处罚 & 8 \\
+账期违约，尾款收不回 & 7 \\
+收到涉案资金，导致账户被冻结 & 6 \\
+\bottomrule
+\end{tabularx}
+
+\textbf{为什么至今仍难避免。}经验确实存在，但埋在长帖里，都是事后复盘，而且只有本来就知道该搜什么的人才找得到。第一次做外贸的人，并不知道“提单交给我们的货代处理就好”恰恰是最该警惕的那句话。
+
+\section*{三、产品功能与使用流程}
+
+用户把手头的交易材料粘贴进来，就能得到一张标明风险位置的海图、每条预警背后的依据，以及一封补上漏洞的回复。全程无需注册账号。
+
+\begin{enumerate}
+\item \textbf{粘贴交易材料。}买家的邮件或 WhatsApp 聊天记录、形式发票（PI），或业务员自己的备注，中英文均可。系统内置四个示例交易，均标明为人工编写：一单深圳蓝牙音箱发往迪拜、一单用中文描述的巴西家具订单、一封要求更改收款账户的邮件，以及一张条款稳妥的德国返单。
+\item \textbf{查看海图。}航线从询盘出发，经过打样、谈条款、生产、出运、到港，直到收款。每处暗礁标在损失可能发生的位置，并用连线指向最后一个还能低成本规避的环节；小船表示这单目前走到了哪一步。
+\item \textbf{查看依据。}触发每条预警的原句会在用户自己的材料中高亮显示。无法追溯到用户原话的预警不会出现。
+\item \textbf{阅读先例。}每处暗礁下列出匹配的知乎帖子：作者、赞同数、知乎权威等级、事情经过、损失多少、得到的教训，以及原帖链接。
+\item \textbf{看老手们的分歧。}对于三个存在争议的问题（例如要不要接受买家指定的货代），海图并列展示两派观点及链接，而不是把某一条规则当成定论。
+\item \textbf{发出更稳妥的回复。}应对措施会转化为普通的商务条款写进回复草稿，并使用买家来信所用的语言。
+\item \textbf{谈判演练。}用户可以练习如何守住新条款：AI 扮演讨价还价的买家，旁边的教练解释对方每一步通常意味着什么。
+\item \textbf{问知乎直答。}用户可以在这个标签页里把追问发给知乎直答，查看附带来源的回答。
+\end{enumerate}
+
+条款稳妥的交易会得到一张空白海图，提示“没有匹配的帖子”，而不是“安全”——系统并不是一个一直在响的警报器。
+
+\needspace{14cm}
+\section*{四、工作原理}
+
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw=quiet!70, rounded corners=3pt, minimum width=4.9cm, minimum height=1.65cm, text width=4.6cm, align=flush center, font=\small},
+  main/.style={box, draw=accent, line width=1pt, fill=accent!10},
+  arr/.style={-latex, draw=quiet!80, line width=0.6pt},
+  lane/.style={draw=rule, rounded corners=4pt, inner sep=8pt},
+  lanelabel/.style={font=\footnotesize\bfseries, text=quiet, anchor=north west},
+  node distance=0.7cm and 0.75cm]
+\node[box] (platform) {{\bfseries 知乎开放平台}\\[1pt]{\color{quiet}知乎搜索、全网搜索、\newline 问题回答}};
+\node[box, right=of platform] (saved) {{\bfseries 保存的接口返回}\\[1pt]{\color{quiet}共 1,404 条，正文固定为\newline 首次抓取当天的版本}};
+\node[box, right=of saved] (cases) {{\bfseries 案例库}\\[1pt]{\color{quiet}63 篇帖子，拆解为\newline 信号、损失、教训与链接}};
+\node[box, below=1.6cm of platform] (papers) {{\bfseries 交易材料}\\[1pt]{\color{quiet}买家邮件、形式发票、\newline 业务员备注}};
+\node[box, right=of papers] (readers) {{\bfseries 两个识别器}\\[1pt]{\color{quiet}规则 + DeepSeek；\newline 引文须与原文逐字一致}};
+\node[box, right=of readers] (matcher) {{\bfseries 先例匹配器}\\[1pt]{\color{quiet}比对交易信号与案例，\newline 按稀有度加权}};
+\node[box, below=of readers] (model) {{\bfseries DeepSeek}\\[1pt]{\color{quiet}指出它在这单中看到的暗礁}};
+\node[main, below=of matcher] (chart) {{\bfseries 海图}\\[1pt]暗礁、知乎帖子、应对措施};
+\node[box, below=of model] (ask) {{\bfseries 问知乎直答}\\[1pt]{\color{quiet}实时调用，\newline 仅在用户提问时触发}};
+\node[box, below=of chart] (reply) {{\bfseries 回复与谈判演练}\\[1pt]{\color{quiet}用买家的语言\newline 起草更稳妥的条款}};
+\begin{scope}[on background layer]
+\node[lane, fit=(platform)(cases), inner ysep=14pt, yshift=6pt] (lane1) {};
+\node[lane, fit=(papers)(matcher)(reply), inner ysep=14pt, yshift=6pt] (lane2) {};
+\end{scope}
+\node[lanelabel] at ([xshift=4pt,yshift=-3pt]lane1.north west) {事先构建（离线）};
+\node[lanelabel] at ([xshift=4pt,yshift=-3pt]lane2.north west) {每单交易（实时）};
+\draw[arr] (platform) -- (saved);
+\draw[arr] (saved) -- (cases);
+\draw[arr] (cases) -- node[right, font=\footnotesize, text=quiet] {案例} (matcher);
+\draw[arr] (papers) -- (readers);
+\draw[arr] (readers) -- (matcher);
+\draw[arr] (papers.south) |- (model.west);
+\draw[arr] (model) -- (chart);
+\draw[arr] (matcher) -- (chart);
+\draw[arr] (chart) -- (reply);
+\draw[arr] ([xshift=-1.2cm]chart.south) |- ++(0,-0.35) -| (ask.north);
+\end{tikzpicture}
+\end{center}
+
+{\small\color{quiet}每一条预警都能追溯到用户的原话和一篇已保存的知乎案例。}
+
+案例库事先根据保存下来的知乎接口返回结果建好，因此核心流程不消耗实时额度；每单交易由模型指出暗礁，匹配器再附上能为之作证的知乎案例。
+
+\section*{五、使用的知乎开放能力}
+
+知乎内容是这个产品的证据层，全部通过知乎开放平台 API 获取，没有任何爬取。
+
+\begin{tabularx}{\linewidth}{@{}P{2.6cm}LP{3.1cm}@{}}
+\toprule
+能力 & 在海图中的作用 & 调用时机 \\
+\midrule
+知乎搜索 & 查找出口商的亲历记录，是 63 个案例的来源 & 离线调用，每次返回均已保存 \\
+全网搜索 & 查找其他网站上的外贸损失故事，仅用作独立测试集，确保与案例库互不重叠 & 离线调用 \\
+问题回答 & 读取同一问题下的多个回答，呈现资深出口商之间的分歧 & 离线调用，已保存 \\
+知乎直答 & “问知乎直答”标签页：为用户的追问给出附带来源的回答 & 仅在用户提问时 \\
+知乎登录（OAuth） & 可选登录，方便用户保存自己的交易；不登录也能完整使用 & 计划中（见“交付进度”） \\
+\bottomrule
+\end{tabularx}
+
+\textbf{额度。}目前账号的免费额度为两类搜索各每天 10 次、知乎直答每天 2 次；超出部分按次付费，知乎搜索和知乎直答每千次 20 元，全网搜索每千次 5 元。核心流程不需要任何实时调用：案例库根据保存的返回结果预先构建，无论多少评委同时使用都不会消耗额度。唯一的实时调用是用户主动提问时的知乎直答；额度用完时，应用会明确提示，并照常展示四条已保存的直答回复。
+
+\section*{六、效果验证}
+
+在损失揭晓之前截断的真实故事上，海图结合 DeepSeek 在 92\% 的故事中标出了真正的暗礁；模型判断正确的暗礁中，95\% 附有匹配的知乎帖子。
+
+\textbf{测试方法。}进行中的交易还没有结局，测试也不能让系统看到结局。我们从知乎以外的网站选取了 24 篇外贸损失故事（均不在案例库中），逐篇人工截断在揭晓损失的那一句之前。每种方法都只能读到业务员当时掌握的信息。
+
+\begin{tabularx}{\linewidth}{@{}LP{2.6cm}P{3.1cm}@{}}
+\toprule
+方法（24 篇截断故事） & 标出真实暗礁 & 每篇多出的误报数 \\
+\midrule
+与帖子做纯文本相似度匹配（基线） & 21\% & 0.38 \\
+海图，仅用规则识别（不调用 AI 模型） & 67\% & 0.33 \\
+仅用 DeepSeek，只提供暗礁类型列表 & 83\%–88\% & 0.21–0.29 \\
+\textbf{DeepSeek 结合知乎先例（应用的实际做法）} & \textbf{92\%} & 0.54–0.58 \\
+\bottomrule
+\end{tabularx}
+
+\textbf{这说明了什么。}通用模型本身已经能发现大多数这类风险，这一点我们如实承认。它做不到的，是证明这些风险确实落在过真实出口商身上。海图补上的正是这份证据：模型判断正确的预警中，95\% 至少有一篇匹配的知乎帖子作证。让 DeepSeek 按固定评分标准给展示的帖子打分时，36 条预警的第一篇帖子全部被判为相关；我们自己抽查，大约每 10 条中有 6 条属于高度吻合。5 个条款稳妥的普通交易没有触发任何预警。
+
+\textbf{新增测试。}随后测试集扩充到 42 篇截断故事。在最新加入的 18 篇上（2026 年 12 月 6 日一次性运行，期间未做任何调整），基线命中 17\%，规则识别 56\%，仅用 DeepSeek 为 67\%（Pro）和 78\%（Flash），DeepSeek 结合知乎先例为 83\% 和 89\%，代价是每篇约多出一条误报。在这批新故事上，模型判断正确的预警中有 81\%–92\% 附有知乎帖子作证；缺口集中在案例库仍较单薄的暗礁类型。
+
+\textbf{如实说明局限。}标签和截断点由同一个 AI 标注，尚未经过人工核对；这些故事都是公开内容，模型可能在训练中见过，从而高估其表现；样本量较小，且多数故事来自同一家催收公司的案例文章。完整的方法和每一次运行记录都保存在代码仓库中。
+
+\section*{七、技术实现}
+
+\textbf{技术栈。}应用及服务端接口使用 Next.js 16、React 19 和 TypeScript；知乎数据的收集与标注使用 Python 脚本；引擎测试使用 Vitest。语言模型为 DeepSeek（应用中使用 V4 Flash）；不接入模型时应用仍可运行，只是能力较弱。
+
+\textbf{以信号而非文本为单位。}每个案例和每单交易都用约 60 个可观察的信号来描述，也就是业务员在出事之前就能看到的事实，比如谁指定货代、尾款什么时候付、由谁付款。这套信号体系是在通读帖子之后用中英文写成的。正因为两边都用信号描述，一单还没有结局的交易才能和已有结局的故事相互比对。
+
+\textbf{两个识别器。}规则识别器结果确定、不产生费用，并会引用每个信号所在的原句。模型识别器可以补充信号，但每个信号都必须附上一段与用户材料逐字一致的引文，否则会被丢弃。模型无法凭空捏造材料中并不存在的风险。
+
+\textbf{先例匹配器。}当交易与案例共享两个风险信号，或共享一个属于该类暗礁“标志性信号”的信号时，即视为匹配。越稀有、越专属于某类暗礁的信号权重越高；同一市场或行业会略微提高得分；帖子的可信度（知乎权威等级、赞同数）会对得分加权；出口信用保险等安全信号会降低得分。权重由案例库计算得出，而非人工设定；阈值在案例库上选定后即固定不变。
+
+\textbf{组合模式。}模型指出它看到的暗礁，匹配器为每处暗礁附上知乎先例；先例强烈匹配而模型遗漏的暗礁会被补充进来，较弱的则标为“留意”。每条预警都会注明由谁提出：模型、先例，或两者皆有。
+
+\textbf{内置评估。}应用中有一个回测页面，展示上述结果、基线和局限，评委可以看到这些数字是怎么得出的。
+
+\section*{八、边界}
+
+海图是第二双眼睛，而不是权威。以下是它不做的承诺：
+
+\begin{itemize}
+\item \textbf{不是资信调查。}它不给具体的买家或工厂打分，也无法判断某个买家是否诚信；它识别的是曾让其他出口商吃过亏的交易结构。
+\item \textbf{不是概率。}每处暗礁上的百分比是匹配得分，界面上标为“证据强度”，并非亏损的概率。
+\item \textbf{不保证故事属实。}帖子是出口商自己写的内容。海图展示作者、认证标识、赞同数和知乎权威等级，只引用 API 返回的摘录，并附上原文链接。
+\item \textbf{不是法律意见。}国别提示来自帖子中的说法；回复只是草稿，需要人工审阅后再发送。
+\item \textbf{并不比通用模型更会“发现”风险。}我们自己的测试表明，通用模型能发现大多数暗礁。产品的价值在于证据和应对措施，而不只是发现本身。
+\item \textbf{不把编造的数据当作真实数据展示。}示例交易和对照交易均为人工编写，并已明确标注；每个案例都链接到真实的知乎帖子。
+\end{itemize}
+
+\section*{九、与赛道和社区的契合及价值}
+
+\textbf{赛道契合。}AI × 出海赛道面向湾区外贸，列举的方向包括询盘解析、客商沟通、贸易资料与单证辅助以及市场情报。海图在一个流程里同时覆盖这四项：读取买家询盘和形式发票条款，找出其中的付款与单证陷阱，展示其他出口商在该市场的遭遇，并用买家的语言起草回复。主演示案例是一家深圳工厂向迪拜出货；经香港的第三方付款和转口案例中也涉及香港航线。
+
+\textbf{社区契合。}海图把知乎回答当作它们本来的样子——从业者用真金白银换来的经验。它把这些经验带到做决定的那一刻，注明作者，并把读者引回原帖。用户无需知乎账号就能受益，也不需要发布任何内容；但每一条预警，都是去阅读、关注和赞同那些写下经验的出口商的理由。
+
+\textbf{对用户的价值。}第一次做外贸的人，大约半分钟就能得到通常要赔掉一柜货才学得会的东西：哪些条款危险、谁吃过这个亏、该改什么，以及怎么措辞。应对措施都是普通的商务条款（定金比例、提单由谁控制、先付款后放货），执行起来成本很低。
+
+\textbf{对知乎的价值。}它把多年积累的外贸问答变成一个用得上的工具，证明知乎拥有通用模型无法引用的证据，也为开放平台提供了一种每次调用都以回到知乎原帖为终点的用法。
+
+\section*{十、交付进度}
+
+产品现已可用并公开上线。作品提交截止时间为 2026 年 12 月 7 日 10:00。
+
+\textbf{已完成并测试。}交易台（海图、高亮依据、先例、应对措施、分歧观点、回复起草、谈判演练和“问知乎直答”）；中英双语；电脑与手机布局；案例库、测试集和回测页面；9 项针对数据和引擎的自动化检查。
+
+\textbf{两个版本。}公开演示版是部署在 Netlify 上的静态网站，不需要任何密钥，也不发起任何实时调用，因此评审期间不会出现额度或余额耗尽的情况：四个示例交易展示的是 2026 年 12 月 6 日保存的 DeepSeek 结果，并标明为已保存结果；用户粘贴的交易则由规则识别器在浏览器中直接分析。完整版使用同一套代码，可部署在任意 Node 服务器上，支持 DeepSeek 实时识别、回复起草、谈判演练和知乎直答，API 密钥只保存在服务端。
+
+\textbf{提交前已完成：}
+\begin{itemize}
+\done 公开演示链接和开源代码仓库，包含方法说明和每一次评估的运行记录
+\done 完成模型在最新 18 篇测试故事上的运行，并与最初 24 篇分开报告（见“效果验证”）
+\done 演示视频
+\end{itemize}
+
+\textbf{下一步：}
+\begin{itemize}
+\todo 先即时展示先例，再以流式方式补充模型给出的暗礁（目前一次分析约需 22 秒）
+\todo 按问题缓存知乎直答的实时回复
+\todo 请人工核对一部分标签和截断点，并报告一致率
+\todo 增加可选的知乎登录（OAuth）
+\todo 将完整版部署到在中国大陆能稳定访问的服务器上
+\end{itemize}
+
+\textbf{时间允许时：}加入官方素材包中的刘看山作为引导角色（仅限比赛期间使用）；以及一个“导出我的教训”按钮，把一单结束后的经验整理成匿名笔记，由用户自行决定是否发到知乎。海图绝不会代替用户在知乎上发布内容。
+
+\section*{十一、原创声明与参考资料}
+
+海图为本次比赛构思并开发，此前未在其他场合发布或参赛。项目使用开源框架（Next.js、React、zod、Vitest）、DeepSeek API 和知乎数据开放平台。知乎内容仅通过官方 API 获取，只引用 API 返回的摘录，并始终附上原帖链接。代码仓库保存了提交历史、接口原始返回和标注文件；AI 交互记录另行保存，可应要求提供。
+
+\begin{itemize}
+\item \href{https://pcnsiq9mmnww.feishu.cn/wiki/W1DVwHiJSigXq1k6ys7cHTuOnBe}{知乎黑客松 S3 开发者手册}（赛事规则、赛程、评审标准）
+\item \href{https://developer.zhihu.com/docs}{知乎数据开放平台文档}（接口、额度、价格）
+\item \href{https://github.com/alfie-j/sea-chart}{代码仓库}，包含方法说明和每一次评估的运行记录
+\end{itemize}
+
+\end{document}

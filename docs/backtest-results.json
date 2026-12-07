@@ -1,0 +1,2502 @@
+{
+ "caseBase": {
+  "cases": 63,
+  "byReef": {
+   "release_without_payment": 11,
+   "payment_diversion": 5,
+   "open_account_default": 7,
+   "balance_withheld": 3,
+   "tainted_funds": 6,
+   "fake_buyer": 4,
+   "sanctions_funds": 1,
+   "customs_seizure": 8,
+   "lc_refusal": 5,
+   "abandon_squeeze": 4,
+   "fake_payment": 4,
+   "sample_harvest": 1,
+   "compliance_docs": 4
+  }
+ },
+ "extractor": {
+  "precision": 0.4583333333333333,
+  "recall": 0.7810650887573964,
+  "missed": [
+   [
+    "balance_overdue",
+    5
+   ],
+   [
+    "old_customer",
+    5
+   ],
+   [
+    "first_order",
+    3
+   ],
+   [
+    "third_party_payer",
+    2
+   ],
+   [
+    "rmb_private_account",
+    2
+   ],
+   [
+    "bait_small_orders",
+    2
+   ],
+   [
+    "big_order_bait",
+    2
+   ],
+   [
+    "battery_no_docs",
+    2
+   ]
+  ],
+  "spurious": [
+   [
+    "open_account",
+    9
+   ],
+   [
+    "balance_overdue",
+    8
+   ],
+   [
+    "return_consent_destination",
+    7
+   ],
+   [
+    "balance_after_arrival",
+    7
+   ],
+   [
+    "dp_da",
+    7
+   ],
+   [
+    "goods_at_port_unpaid",
+    6
+   ],
+   [
+    "third_party_payer",
+    6
+   ],
+   [
+    "discount_demand",
+    5
+   ]
+  ]
+ },
+ "tuned": {
+  "threshold": 0.3,
+  "baselineTau": 0.08
+ },
+ "leaveOneOut": {
+  "Sea Chart (full)": {
+   "n": 63,
+   "hit": 0.8571428571428571,
+   "top1": 0.7301587301587301,
+   "extras": 0.5079365079365079
+  },
+  "without signal weighting": {
+   "n": 63,
+   "hit": 0.8571428571428571,
+   "top1": 0.7142857142857143,
+   "extras": 0.5873015873015873
+  },
+  "without market context": {
+   "n": 63,
+   "hit": 0.8571428571428571,
+   "top1": 0.7301587301587301,
+   "extras": 0.5079365079365079
+  },
+  "precedents only (no hallmark rules)": {
+   "n": 63,
+   "hit": 0.746031746031746,
+   "top1": 0.6507936507936508,
+   "extras": 0.47619047619047616
+  },
+  "text similarity baseline": {
+   "n": 63,
+   "hit": 0.5396825396825397,
+   "top1": 0.4603174603174603,
+   "extras": 0.6507936507936508
+  }
+ },
+ "heldOut": {
+  "Sea Chart (full)": {
+   "n": 71,
+   "hit": 0.7746478873239436,
+   "top1": 0.6056338028169014,
+   "extras": 1.323943661971831
+  },
+  "without signal weighting": {
+   "n": 71,
+   "hit": 0.7887323943661971,
+   "top1": 0.6197183098591549,
+   "extras": 1.380281690140845
+  },
+  "without market context": {
+   "n": 71,
+   "hit": 0.7746478873239436,
+   "top1": 0.6056338028169014,
+   "extras": 1.323943661971831
+  },
+  "precedents only (no hallmark rules)": {
+   "n": 71,
+   "hit": 0.7464788732394366,
+   "top1": 0.5774647887323944,
+   "extras": 1.1267605633802817
+  },
+  "text similarity baseline": {
+   "n": 71,
+   "hit": 0.5352112676056338,
+   "top1": 0.43661971830985913,
+   "extras": 0.7183098591549296
+  }
+ },
+ "heldOutRows": [
+  {
+   "id": "web-a0946711",
+   "title": "【社区】聊聊外贸的那些坑 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/faq/80868",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "abandon_squeeze",
+    "balance_withheld"
+   ],
+   "top": "abandon_squeeze",
+   "baseline": [
+    "fake_buyer",
+    "abandon_squeeze",
+    "fake_payment"
+   ],
+   "signals": [
+    "free_samples",
+    "low_deposit",
+    "balance_against_copy",
+    "balance_after_arrival",
+    "straight_bl",
+    "buyer_silent",
+    "goods_at_port_unpaid",
+    "discount_demand",
+    "no_obl_destination",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-1bf08e4a",
+   "title": "尾款没到货代放货,余姚老板人财两空亏23万|余姚市|定金|提单|放货|无单|货代|货款_手机网易网",
+   "host": "m.163.com",
+   "url": "https://m.163.com/dy/article/L939B6RQ0553TEV3.html",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default",
+    "balance_withheld",
+    "abandon_squeeze",
+    "fake_buyer"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "signals": [
+    "fee_upfront",
+    "balance_against_copy",
+    "balance_after_arrival",
+    "nominated_forwarder",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-250a55a6",
+   "title": "“黑客”入侵篡改商业邮件 民警连夜奔赴广西追回6万美金",
+   "host": "k.sina.cn",
+   "url": "https://k.sina.cn/article_2056346650_7a915c1a02000djkz.html",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [
+    "payment_diversion"
+   ],
+   "top": "payment_diversion",
+   "baseline": [],
+   "signals": [
+    "email_anomaly",
+    "account_change",
+    "cert_not_mentioned"
+   ]
+  },
+  {
+   "id": "web-70a3663c",
+   "title": "马来西亚客商订购8吨桂圆干收货后恶意压价62万内地货主一句回应 - 今日头条",
+   "host": "www.toutiao.com",
+   "url": "https://www.toutiao.com/article/7694859677302063679/",
+   "truth": [
+    "balance_withheld"
+   ],
+   "flagged": [
+    "balance_withheld",
+    "open_account_default",
+    "abandon_squeeze",
+    "fake_payment"
+   ],
+   "top": "balance_withheld",
+   "baseline": [],
+   "signals": [
+    "first_order",
+    "old_customer",
+    "terms_loosened",
+    "low_deposit",
+    "balance_after_arrival",
+    "balance_overdue",
+    "quality_claim",
+    "discount_demand",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-b578322f",
+   "title": "惠州警讯-惠州市公安局网站",
+   "host": "gaj.huizhou.gov.cn",
+   "url": "https://gaj.huizhou.gov.cn/wsfb/hzjx/content/post_5799350.html",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [
+    "payment_diversion",
+    "customs_seizure",
+    "compliance_docs",
+    "fake_payment"
+   ],
+   "top": "payment_diversion",
+   "baseline": [],
+   "signals": [
+    "lookalike_email",
+    "overpay_refund",
+    "account_change",
+    "brand_logo",
+    "battery_no_docs"
+   ]
+  },
+  {
+   "id": "web-8b4f1324",
+   "title": "尼日利亚大单陷阱:湖南公司凭信用报告化解危机 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/196901",
+   "truth": [
+    "fake_buyer",
+    "abandon_squeeze"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default",
+    "abandon_squeeze",
+    "balance_withheld",
+    "fake_buyer"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "abandon_squeeze",
+    "fake_buyer",
+    "balance_withheld"
+   ],
+   "signals": [
+    "big_order_bait",
+    "first_order",
+    "fee_upfront",
+    "terms_loosened",
+    "low_deposit",
+    "balance_after_arrival",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent",
+    "goods_at_port_unpaid",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-dd465f0f",
+   "title": "国际物流FOB客户一定要指定货代!如何避免损失?",
+   "host": "m.by56.com",
+   "url": "https://m.by56.com/news/5190.html",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "tainted_funds",
+    "fake_buyer"
+   ],
+   "top": "tainted_funds",
+   "baseline": [
+    "release_without_payment"
+   ],
+   "signals": [
+    "fee_upfront",
+    "collect_and_forward",
+    "balance_against_copy",
+    "nominated_forwarder",
+    "house_bl",
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-0ab2747d",
+   "title": "出口企业警惕!客户用\"质量异议\"拖货款,无切实证据就不要认怂_文章_GladCC",
+   "host": "www.gladcc.com",
+   "url": "https://www.gladcc.com/article/2072491472427667457",
+   "truth": [
+    "balance_withheld"
+   ],
+   "flagged": [],
+   "top": null,
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "balance_overdue",
+    "quality_claim"
+   ]
+  },
+  {
+   "id": "web-75523ca3",
+   "title": "警惕跨境邮箱欺诈!黑客改账户骗货款,承运人竟无单放货,法院判了_涉案_公司_货物",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/902947375_121286085?scm=1019.20001.0.0.0&spm=smpc.csrpage.news-list.6.1757197047180eChFbbC",
+   "truth": [
+    "payment_diversion",
+    "release_without_payment"
+   ],
+   "flagged": [
+    "payment_diversion",
+    "release_without_payment"
+   ],
+   "top": "payment_diversion",
+   "baseline": [
+    "release_without_payment"
+   ],
+   "signals": [
+    "email_anomaly",
+    "account_change",
+    "telex_early",
+    "cert_not_mentioned"
+   ]
+  },
+  {
+   "id": "web-c3c87ee3",
+   "title": "D/P托收印度客户拒赎单据的处理办法 - 连连(LianLian Global)",
+   "host": "global.lianlianpay.com",
+   "url": "https://global.lianlianpay.com/article/MTU0OTg1LGM2NQ.html",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "flagged": [
+    "tainted_funds",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "top": "tainted_funds",
+   "baseline": [
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "collect_and_forward",
+    "terms_loosened",
+    "dp_da",
+    "lc_discrepancy_risk",
+    "goods_at_port_unpaid",
+    "discount_demand",
+    "market_excuse",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-cde369fd",
+   "title": "72小时,追回9000美元!德州警方破获“网络黑客”诈骗案_王先生_公司账户_邮件",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/793472590_121218495",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [
+    "payment_diversion"
+   ],
+   "top": "payment_diversion",
+   "baseline": [
+    "fake_payment"
+   ],
+   "signals": [
+    "email_anomaly",
+    "account_change",
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-93b306de",
+   "title": "做印度外贸必看!印度客户避坑全指南,避开钱货两空大坑_买家_提单_风险",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/1096417754_122692513",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "flagged": [
+    "customs_seizure",
+    "abandon_squeeze",
+    "open_account_default",
+    "fake_payment",
+    "fake_buyer"
+   ],
+   "top": "customs_seizure",
+   "baseline": [
+    "open_account_default",
+    "fake_buyer",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "big_order_bait",
+    "first_order",
+    "old_customer",
+    "open_account",
+    "terms_loosened",
+    "balance_against_copy",
+    "balance_after_arrival",
+    "dp_da",
+    "lc_soft_clause",
+    "lc_weak_bank",
+    "nominated_forwarder",
+    "straight_bl",
+    "balance_overdue",
+    "goods_at_port_unpaid",
+    "quality_claim",
+    "discount_demand",
+    "market_excuse",
+    "under_invoice",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-bff8fa76",
+   "title": "出口风险增大,别忘投信用保单 -大众日报数字报",
+   "host": "paper.dzwww.com",
+   "url": "http://paper.dzwww.com/dzrb/content/20110601/ArticelA13005MT.htm",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "fake_buyer",
+    "release_without_payment",
+    "open_account_default",
+    "abandon_squeeze"
+   ],
+   "top": "fake_buyer",
+   "baseline": [
+    "open_account_default"
+   ],
+   "signals": [
+    "big_order_bait",
+    "first_order",
+    "open_account",
+    "balance_overdue",
+    "market_excuse",
+    "no_obl_destination",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-a7e5ec78",
+   "title": "重庆财经|渝企海外遇“老买家”拖帐 上千万元货款险“打水漂”-上游新闻 汇聚向上的力量",
+   "host": "cqcb.com",
+   "url": "https://cqcb.com/wealth/2021-12-17/4678562_pc.html",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "fake_payment"
+   ],
+   "top": "fake_payment",
+   "baseline": [
+    "open_account_default"
+   ],
+   "signals": [
+    "old_customer",
+    "balance_overdue",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-3d2e69d3",
+   "title": "一场10万美元欠款危机的背后:安华玻璃与中国信保的双向奔赴 | 稳外贸⑦",
+   "host": "app.dahecube.com",
+   "url": "https://app.dahecube.com/nweb/news/20251209/255685n793723e6ae3.htm",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "big_order_bait",
+    "open_account",
+    "custom_goods",
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-0a9f9ad0",
+   "title": "厦门国际银行福州分行警银联动跨境止付,38.29万美元全额挽损_网易订阅",
+   "host": "www.163.com",
+   "url": "https://www.163.com/dy/article/L3VN4VRH0519L38V_pdya11y.html",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [],
+   "top": null,
+   "baseline": [],
+   "signals": [
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-99089837",
+   "title": "外贸大地震!!义乌老板被国外团队骗了1000多万_商户_客户_骗子",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/980907007_444604",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "big_order_bait",
+    "low_deposit",
+    "balance_after_arrival",
+    "balance_overdue",
+    "buyer_silent"
+   ]
+  },
+  {
+   "id": "web-232378b6",
+   "title": "最新骗局!这种转账可撤回!合肥一男子损失上百万幸被追回|支票|银行卡_网易订阅",
+   "host": "www.163.com",
+   "url": "https://www.163.com/dy/article/JJRHBND30514R9NK.html",
+   "truth": [
+    "fake_payment"
+   ],
+   "flagged": [
+    "fake_payment",
+    "tainted_funds",
+    "fake_buyer",
+    "open_account_default"
+   ],
+   "top": "fake_payment",
+   "baseline": [
+    "fake_payment",
+    "tainted_funds"
+   ],
+   "signals": [
+    "fee_upfront",
+    "slip_before_funds",
+    "cheque_payment",
+    "third_party_payer",
+    "buyer_silent"
+   ]
+  },
+  {
+   "id": "web-66cbbad6",
+   "title": "外贸人最容易被骗的10个套路- 大数跨境",
+   "host": "www.10100.com",
+   "url": "https://www.10100.com/article/147555242",
+   "truth": [
+    "fake_payment"
+   ],
+   "flagged": [
+    "fake_buyer",
+    "fake_payment",
+    "lc_refusal",
+    "payment_diversion"
+   ],
+   "top": "fake_buyer",
+   "baseline": [
+    "fake_buyer"
+   ],
+   "signals": [
+    "big_order_bait",
+    "first_order",
+    "lookalike_email",
+    "email_anomaly",
+    "fee_upfront",
+    "advance_for_visitor",
+    "slip_before_funds",
+    "cheque_payment",
+    "account_change",
+    "open_account",
+    "low_deposit",
+    "lc_soft_clause",
+    "lc_weak_bank",
+    "nominated_forwarder",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent",
+    "discount_demand"
+   ]
+  },
+  {
+   "id": "web-e39cebaf",
+   "title": "上海敬海货运有限公司诉江苏国泰国际集团上海进出口有限公司等海上货物运输合同无单放货损害赔偿案 - 判裁案例 - 110网",
+   "host": "www.110.com",
+   "url": "http://www.110.com/panli/panli_14936076.html",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "abandon_squeeze"
+   ],
+   "top": "abandon_squeeze",
+   "baseline": [
+    "release_without_payment",
+    "customs_seizure"
+   ],
+   "signals": [
+    "dp_da",
+    "balance_overdue",
+    "cert_not_mentioned"
+   ]
+  },
+  {
+   "id": "web-59b6b48c",
+   "title": "海运中指定货代无单放货的违约责任-法律常识_在线法律知识查询 - 律霸网",
+   "host": "www.lawpa.cn",
+   "url": "https://www.lawpa.cn/changshi/795811.html",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "release_without_payment",
+    "lc_refusal"
+   ],
+   "signals": [
+    "nominated_forwarder",
+    "house_bl"
+   ]
+  },
+  {
+   "id": "web-4612ed64",
+   "title": "出口商最容易踩的 10 个单证坑,第 5 个每年亏几十万- 大数跨境",
+   "host": "www.10100.com",
+   "url": "https://www.10100.com/article/145935552",
+   "truth": [
+    "compliance_docs"
+   ],
+   "flagged": [
+    "lc_refusal",
+    "abandon_squeeze",
+    "fake_payment"
+   ],
+   "top": "lc_refusal",
+   "baseline": [
+    "lc_refusal",
+    "release_without_payment",
+    "customs_seizure"
+   ],
+   "signals": [
+    "overpay_refund",
+    "lc_soft_clause",
+    "goods_at_port_unpaid",
+    "discount_demand"
+   ]
+  },
+  {
+   "id": "web-ba0141bd",
+   "title": "复盘:客户破产货款两空,没买出口信用保险的代价 - ESG跨境",
+   "host": "www.eservicesgroup.com.cn",
+   "url": "https://www.eservicesgroup.com.cn/ask/159581",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "fake_payment",
+    "open_account_default"
+   ],
+   "top": "fake_payment",
+   "baseline": [
+    "open_account_default"
+   ],
+   "signals": [
+    "first_order",
+    "slip_before_funds",
+    "open_account"
+   ]
+  },
+  {
+   "id": "web-0f75fd98",
+   "title": "软条款识别与应对策略:出口贸易如何规避信用证陷阱(附真实案例)",
+   "host": "www.cnabke.com",
+   "url": "https://www.cnabke.com/blogs/soft-clause-identification-response-strategies-letter-of-credit.html",
+   "truth": [
+    "lc_refusal"
+   ],
+   "flagged": [
+    "lc_refusal"
+   ],
+   "top": "lc_refusal",
+   "baseline": [
+    "lc_refusal"
+   ],
+   "signals": [
+    "lc_soft_clause"
+   ]
+  },
+  {
+   "id": "web-a44c884a",
+   "title": "你的信用证为何总是被拒?常见欺诈性文件类型及防范策略详解",
+   "host": "www.cnabke.com",
+   "url": "https://www.cnabke.com/blogs/why-are-your-letters-of-credit-always-rejected-a-comprehensive-analysis-of-common-fraudulent-document-types-and-prevention-strategies.html",
+   "truth": [
+    "lc_refusal"
+   ],
+   "flagged": [
+    "lc_refusal"
+   ],
+   "top": "lc_refusal",
+   "baseline": [
+    "lc_refusal"
+   ],
+   "signals": [
+    "lc_soft_clause"
+   ]
+  },
+  {
+   "id": "web-6a3a2a92",
+   "title": "国际海运无单放货风险防范,外贸收款安全操作要点(外贸人必看篇)-百运网",
+   "host": "m.by56.com",
+   "url": "http://m.by56.com/news/60813.html",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "signals": [
+    "first_order",
+    "open_account",
+    "nominated_forwarder",
+    "telex_early",
+    "no_obl_destination"
+   ]
+  },
+  {
+   "id": "web-2c54ba94",
+   "title": "什么是无单放货?“货财两空”陷阱如何规避?_提单_货物_承运人",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/1093031706_121119389",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "release_without_payment"
+   ],
+   "signals": [
+    "nominated_forwarder",
+    "telex_early",
+    "balance_overdue",
+    "discount_demand",
+    "no_obl_destination",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-aacd4096",
+   "title": "安时达中东物流DDP,沙特 SABER 和阿联酋 ECAS 认证能通用吗?",
+   "host": "www.ontaskd2d.com",
+   "url": "https://www.ontaskd2d.com/articles/asdzdw1252.html",
+   "truth": [
+    "compliance_docs"
+   ],
+   "flagged": [],
+   "top": null,
+   "baseline": [],
+   "signals": []
+  },
+  {
+   "id": "web-76d91c98",
+   "title": "上半年杭州海关查扣侵犯自主知识产权货物超70万件_侵权_保护_商标",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/916678019_121627717",
+   "truth": [
+    "customs_seizure"
+   ],
+   "flagged": [],
+   "top": null,
+   "baseline": [
+    "customs_seizure"
+   ],
+   "signals": []
+  },
+  {
+   "id": "web-0cbff8a1",
+   "title": "做外贸的注意了!这个国家的客户,比印度还难搞_行业新闻_资讯中心_宏鹏发",
+   "host": "www.hpfgroup.cn",
+   "url": "https://www.hpfgroup.cn/show-492.html",
+   "truth": [
+    "fake_buyer",
+    "fake_payment",
+    "lc_refusal"
+   ],
+   "flagged": [
+    "fake_payment"
+   ],
+   "top": "fake_payment",
+   "baseline": [],
+   "signals": [
+    "slip_before_funds",
+    "lc_discrepancy_risk",
+    "buyer_silent",
+    "goods_at_port_unpaid",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-90ba1bca",
+   "title": "商务部《产业链供应链安全调查工作办法》视角下的反制与出口管制-虎嗅网",
+   "host": "www.huxiu.com",
+   "url": "https://www.huxiu.com/article/4875193.html",
+   "truth": [
+    "sanctions_funds"
+   ],
+   "flagged": [
+    "compliance_docs",
+    "sanctions_funds"
+   ],
+   "top": "compliance_docs",
+   "baseline": [],
+   "signals": [
+    "sanctions_destination",
+    "battery_no_docs"
+   ]
+  },
+  {
+   "id": "web-e159d395",
+   "title": "中国外经贸企业服务网——商务部中国企业境外商务投诉服务中心",
+   "host": "12335.mofcom.gov.cn",
+   "url": "https://12335.mofcom.gov.cn/article/alpx/202607/1944360.html",
+   "truth": [
+    "open_account_default",
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "fake_buyer"
+   ],
+   "signals": [
+    "telex_early",
+    "balance_overdue",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-49cfff63",
+   "title": "别再轻信线上“优质买家”!厦门出口企业的惨痛教训,阿联酋诈骗套路曝光 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/214113",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "fake_payment"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "slip_before_funds",
+    "open_account",
+    "buyer_silent"
+   ]
+  },
+  {
+   "id": "web-c24ebdf3",
+   "title": "基于信任妥协放货,致18.5万美元货款险打水漂,尼日利亚客户拖了两年半才还 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/220859",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment"
+   ],
+   "top": "release_without_payment",
+   "baseline": [],
+   "signals": [
+    "telex_early",
+    "balance_overdue",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-9e1aec7e",
+   "title": "塞浦路斯贸易纠纷实战:7.2万欧元欠款,从抵赖到全额到账全过程 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/224622",
+   "truth": [
+    "release_without_payment",
+    "balance_withheld"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "open_account",
+    "telex_early",
+    "balance_overdue",
+    "quality_claim"
+   ]
+  },
+  {
+   "id": "web-eec68318",
+   "title": "老客户、大订单、改付款方式——三大陷阱叠加,浙江纺企险亏33.6万美元 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/223043",
+   "truth": [
+    "open_account_default",
+    "balance_withheld"
+   ],
+   "flagged": [
+    "open_account_default",
+    "abandon_squeeze",
+    "release_without_payment",
+    "fake_payment"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "signals": [
+    "big_order_bait",
+    "cheque_payment",
+    "open_account",
+    "terms_loosened",
+    "balance_against_copy",
+    "dp_da",
+    "balance_overdue",
+    "quality_claim"
+   ]
+  },
+  {
+   "id": "web-e4cb757f",
+   "title": "19.95万美元货款,被拖欠了5个月:一个\"先放货后付款\"踩出的坑 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/218566",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "telex_early",
+    "balance_overdue",
+    "market_excuse",
+    "return_consent_destination",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-e0515df4",
+   "title": "格鲁吉亚进口商拿\"质量瑕疵\"当挡箭牌拖延拒付货款,一招让他主动求和解 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/221122",
+   "truth": [
+    "balance_withheld"
+   ],
+   "flagged": [
+    "balance_withheld",
+    "fake_payment"
+   ],
+   "top": "balance_withheld",
+   "baseline": [
+    "balance_withheld",
+    "open_account_default"
+   ],
+   "signals": [
+    "overpay_refund",
+    "balance_overdue",
+    "quality_claim",
+    "discount_demand"
+   ]
+  },
+  {
+   "id": "web-a799c59d",
+   "title": "阿联酋客户拖欠货款怎么办?3.2万美元拖欠5个月 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/194141",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "abandon_squeeze"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "open_account",
+    "low_deposit",
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-8588d979",
+   "title": "阿联酋客户拖欠货款怎么办?催全球介入后,3.15万美元欠款分四次全额追回 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/191862",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "open_account",
+    "terms_loosened",
+    "balance_overdue",
+    "buyer_silent"
+   ]
+  },
+  {
+   "id": "web-b445e586",
+   "title": "被马来西亚老客户拖欠12850美元尾款半年,东莞五金厂终于把钱要回来了! - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/235591",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default",
+    "abandon_squeeze"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "open_account",
+    "telex_early",
+    "balance_overdue",
+    "discount_demand",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-699e2ec4",
+   "title": "“口头承诺”靠不住!南非客户拖欠定制瓷砖尾款4个月,非诉催收如何全额追回? - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/218883",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "flagged": [
+    "open_account_default",
+    "abandon_squeeze"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "open_account",
+    "terms_loosened",
+    "custom_goods",
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-08067984",
+   "title": "印度客户拖欠24万美元18个月,出口企业是怎么把钱要回来的? - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/227994",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "abandon_squeeze",
+    "fake_payment"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "signals": [
+    "first_order",
+    "old_customer",
+    "open_account",
+    "terms_loosened",
+    "balance_against_copy",
+    "balance_overdue",
+    "buyer_silent",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-55af4b26",
+   "title": "外贸欠款复盘:印度买方以质量为由拒付285万美元,依托本地法律杠杆达成分期和解 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/239453",
+   "truth": [
+    "open_account_default",
+    "balance_withheld"
+   ],
+   "flagged": [
+    "open_account_default",
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "open_account_default"
+   ],
+   "signals": [
+    "open_account",
+    "balance_overdue",
+    "quality_claim",
+    "discount_demand",
+    "return_consent_destination",
+    "cert_not_mentioned"
+   ]
+  },
+  {
+   "id": "web-87620b9c",
+   "title": "案例复盘:尼日利亚外贸,不要被客户的门面实力蒙蔽双眼 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/240584",
+   "truth": [
+    "fake_buyer"
+   ],
+   "flagged": [
+    "fake_buyer",
+    "sanctions_funds"
+   ],
+   "top": "fake_buyer",
+   "baseline": [],
+   "signals": [
+    "big_order_bait",
+    "first_order",
+    "fee_upfront",
+    "advance_for_visitor",
+    "balance_overdue",
+    "discount_demand",
+    "disguise_destination",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-a65af706",
+   "title": "外贸风控复盘:9年老客逾期29个月,跨境账款盘活与风险规避方案 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/238914",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "balance_withheld"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "first_order",
+    "open_account",
+    "balance_after_arrival",
+    "balance_overdue",
+    "buyer_silent",
+    "quality_claim"
+   ]
+  },
+  {
+   "id": "web-03cda406",
+   "title": "2024年外贸真实被骗案例:收到客户货款,我成了“诈骗犯” - 哔哩哔哩",
+   "host": "www.bilibili.com",
+   "url": "https://www.bilibili.com/read/cv40356626?opus_fallback=1",
+   "truth": [
+    "tainted_funds"
+   ],
+   "flagged": [
+    "customs_seizure",
+    "payment_diversion",
+    "fake_payment",
+    "fake_buyer"
+   ],
+   "top": "customs_seizure",
+   "baseline": [
+    "tainted_funds",
+    "sample_harvest",
+    "fake_buyer"
+   ],
+   "signals": [
+    "lookalike_email",
+    "email_anomaly",
+    "visit_staging",
+    "overpay_refund",
+    "brand_logo"
+   ]
+  },
+  {
+   "id": "web-19f3e4f2",
+   "title": "专坑“老客户”!50万因一封邮件蒸发,做外贸的老板要注意了!_骗子_账户_诈骗",
+   "host": "www.sohu.com",
+   "url": "https://www.sohu.com/a/948115181_121124407",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [
+    "payment_diversion"
+   ],
+   "top": "payment_diversion",
+   "baseline": [
+    "payment_diversion",
+    "tainted_funds"
+   ],
+   "signals": [
+    "old_customer",
+    "lookalike_email",
+    "account_change"
+   ]
+  },
+  {
+   "id": "web-41afd6a4",
+   "title": "长沙县:黑客入侵邮箱 21万元货款被骗",
+   "host": "moment.rednet.cn",
+   "url": "https://moment.rednet.cn/rednetcms/news/localNews/20150603/144453.html",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [
+    "payment_diversion"
+   ],
+   "top": "payment_diversion",
+   "baseline": [],
+   "signals": [
+    "account_change"
+   ]
+  },
+  {
+   "id": "web-93a76c2a",
+   "title": "6年老客户拖款4个月、货物滞港,乌干达跨国欠款回款实操 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/240709",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "flagged": [
+    "open_account_default",
+    "fake_payment",
+    "abandon_squeeze"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "open_account_default"
+   ],
+   "signals": [
+    "big_order_bait",
+    "old_customer",
+    "balance_overdue",
+    "buyer_silent",
+    "goods_at_port_unpaid",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-c496b153",
+   "title": "海外客户经第三方“打款” 她的公司账号被冻结管控|款项涉嫌“诈骗” 银行内部人士:须一步步按照流程“解控”",
+   "host": "huacheng.gz-cmc.com",
+   "url": "https://huacheng.gz-cmc.com/pages/2024/07/11/ac011c3f13bb420e84e9c025559c5f62.html",
+   "truth": [
+    "tainted_funds"
+   ],
+   "flagged": [
+    "tainted_funds"
+   ],
+   "top": "tainted_funds",
+   "baseline": [
+    "tainted_funds"
+   ],
+   "signals": [
+    "third_party_payer",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-facbff33",
+   "title": "义乌商户“冻卡”风波:“涉案”2000块、冻结40万,当心第三方付款被“断卡” - 21财经",
+   "host": "m.21jingji.com",
+   "url": "https://m.21jingji.com/article/20210417/herald/6e6c01dbfb882b268fcb84667e39ef8a.html",
+   "truth": [
+    "tainted_funds"
+   ],
+   "flagged": [
+    "tainted_funds"
+   ],
+   "top": "tainted_funds",
+   "baseline": [
+    "tainted_funds"
+   ],
+   "signals": [
+    "rmb_private_account"
+   ]
+  },
+  {
+   "id": "web-9ffea302",
+   "title": "外贸邮箱遭黑客潜伏劫持 两家外贸企业不慎中招损失超百万 - 今日头条",
+   "host": "www.toutiao.com",
+   "url": "https://www.toutiao.com/article/7639250200531321387/",
+   "truth": [
+    "payment_diversion"
+   ],
+   "flagged": [
+    "customs_seizure",
+    "payment_diversion",
+    "tainted_funds"
+   ],
+   "top": "customs_seizure",
+   "baseline": [
+    "payment_diversion",
+    "tainted_funds"
+   ],
+   "signals": [
+    "email_anomaly",
+    "rmb_private_account",
+    "account_change",
+    "buyer_silent",
+    "brand_logo"
+   ]
+  },
+  {
+   "id": "web-8cb9e448",
+   "title": "货被提走、钱收不回、乌干达开证行还甩锅…国内出口商最怕的局面,我们搞定啦 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/219027",
+   "truth": [
+    "release_without_payment",
+    "lc_refusal"
+   ],
+   "flagged": [],
+   "top": null,
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-618a68a3",
+   "title": "乌干达买方拒绝付款赎单,一句\"担心脆裂\"拖延两个月 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/219682",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "flagged": [
+    "abandon_squeeze",
+    "open_account_default",
+    "release_without_payment",
+    "tainted_funds",
+    "balance_withheld"
+   ],
+   "top": "abandon_squeeze",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze",
+    "lc_refusal"
+   ],
+   "signals": [
+    "collect_and_forward",
+    "open_account",
+    "terms_loosened",
+    "balance_against_copy",
+    "dp_da",
+    "nominated_forwarder",
+    "balance_overdue",
+    "goods_at_port_unpaid",
+    "quality_claim",
+    "discount_demand",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-313a38a6",
+   "title": "80万货全款被冒领!美国骗子靠只差一个逗号的公司骗倒出口商 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/226379",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "payment_diversion"
+   ],
+   "top": "payment_diversion",
+   "baseline": [],
+   "signals": [
+    "lookalike_email",
+    "nominated_forwarder"
+   ]
+  },
+  {
+   "id": "web-cc80d558",
+   "title": "肯尼亚新型骗货案例复盘:伪造名企授权+空壳收货主体,实地尽调成唯一防线 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/239924",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "big_order_bait",
+    "open_account"
+   ]
+  },
+  {
+   "id": "web-c49c895e",
+   "title": "从8万顺单到150万巨坑!亚美尼亚代理商诈骗全曝光 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/222158",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "big_order_bait",
+    "bait_small_orders",
+    "open_account",
+    "balance_overdue",
+    "buyer_silent",
+    "market_excuse",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-85b98af5",
+   "title": "意大利DP托收骗局曝光!16万美金食品出口险遭全额损失 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/225731",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "tainted_funds",
+    "abandon_squeeze"
+   ],
+   "top": "tainted_funds",
+   "baseline": [
+    "release_without_payment"
+   ],
+   "signals": [
+    "collect_and_forward",
+    "dp_da",
+    "custom_goods"
+   ]
+  },
+  {
+   "id": "web-a7a7094a",
+   "title": "新加坡老客竟玩\"信任杀\"?揭秘20万美金欠款背后的拖延骗局 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/214605",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "abandon_squeeze",
+    "release_without_payment"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "open_account",
+    "terms_loosened",
+    "custom_goods",
+    "balance_overdue",
+    "buyer_silent",
+    "market_excuse"
+   ]
+  },
+  {
+   "id": "web-8c7bcae3",
+   "title": "本土施压,成功追回被土耳其老客户拖欠18个月的52.2万美元货款 - 邦阅网",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/235385",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "tainted_funds",
+    "fake_payment",
+    "abandon_squeeze"
+   ],
+   "top": "tainted_funds",
+   "baseline": [],
+   "signals": [
+    "old_customer",
+    "third_party_payer",
+    "balance_overdue",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-6a215fbd",
+   "title": "意大利老客户变更付款条件拖欠货款,巧用支付令突破债务重组壁垒收回4.2万欧元 - 邦阅网",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/241516",
+   "truth": [
+    "open_account_default",
+    "release_without_payment"
+   ],
+   "flagged": [
+    "fake_payment",
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "top": "fake_payment",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "first_order",
+    "slip_before_funds",
+    "open_account",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent"
+   ]
+  },
+  {
+   "id": "web-c73fa7fc",
+   "title": "FOB交易,德国客户与货代勾结无单放货,出口商的货款如何追回? - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/145637",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze",
+    "release_without_payment"
+   ],
+   "signals": [
+    "terms_loosened",
+    "nominated_forwarder",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent",
+    "cert_not_mentioned"
+   ]
+  },
+  {
+   "id": "web-12f4a5ca",
+   "title": "正本提单在手,货却被提走?摩洛哥催收实战:三步把承运人变成你的\"人质\" - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/225932",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "open_account_default",
+    "fake_payment"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "release_without_payment",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "cheque_payment",
+    "open_account",
+    "balance_overdue"
+   ]
+  },
+  {
+   "id": "web-6eef088b",
+   "title": "遭遇巴西客户无单放货,70多万美元血本无归!坚持不懈,成功追回! - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/137295",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "abandon_squeeze"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "release_without_payment",
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "dp_da",
+    "balance_overdue",
+    "no_obl_destination",
+    "return_consent_destination"
+   ]
+  },
+  {
+   "id": "web-f0ce645c",
+   "title": "中东买家并非都是“土豪”!轻信“先放货”,广州建材商险些血本无归 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/232582",
+   "truth": [
+    "release_without_payment"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default",
+    "balance_withheld"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "open_account",
+    "balance_after_arrival",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent"
+   ]
+  },
+  {
+   "id": "web-78a1d978",
+   "title": "菲律宾建材贸易“提货后杀价”,出口企业依托本土法律实现全额回款 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/240708",
+   "truth": [
+    "balance_withheld"
+   ],
+   "flagged": [
+    "open_account_default",
+    "balance_withheld",
+    "fake_buyer"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "big_order_bait",
+    "first_order",
+    "open_account",
+    "balance_overdue",
+    "buyer_silent",
+    "quality_claim",
+    "discount_demand"
+   ]
+  },
+  {
+   "id": "web-227de6b6",
+   "title": "警惕!葡萄牙买方要求\"先放货清关再核文件\",可能是拖欠前兆 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/227996",
+   "truth": [
+    "release_without_payment",
+    "balance_withheld"
+   ],
+   "flagged": [
+    "release_without_payment",
+    "open_account_default",
+    "abandon_squeeze"
+   ],
+   "top": "release_without_payment",
+   "baseline": [
+    "balance_withheld"
+   ],
+   "signals": [
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent",
+    "goods_at_port_unpaid",
+    "quality_claim"
+   ]
+  },
+  {
+   "id": "web-9b590e7d",
+   "title": "荷兰公司为何拒付20%尾款?质量争议背后的真相究竟是什么? - 邦阅网",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/191260",
+   "truth": [
+    "balance_withheld"
+   ],
+   "flagged": [
+    "open_account_default"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze"
+   ],
+   "signals": [
+    "balance_overdue",
+    "buyer_silent",
+    "quality_claim"
+   ]
+  },
+  {
+   "id": "web-aa361794",
+   "title": "新手被\"杀熟\"!巴基斯坦客户拖欠5.4万美元两年如何追回? - 邦阅网",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/231478",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default",
+    "release_without_payment",
+    "abandon_squeeze",
+    "balance_withheld"
+   ],
+   "top": "open_account_default",
+   "baseline": [
+    "balance_withheld",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "signals": [
+    "big_order_bait",
+    "bait_small_orders",
+    "open_account",
+    "balance_against_copy",
+    "balance_after_arrival",
+    "dp_da",
+    "telex_early",
+    "balance_overdue",
+    "buyer_silent",
+    "market_excuse",
+    "fx_risk_destination"
+   ]
+  },
+  {
+   "id": "web-16c50475",
+   "title": "发货印度前不做这一步,百万货款说没就没!化工出口血泪实录 - 邦阅网-发现真实的外贸服务商",
+   "host": "www.52by.com",
+   "url": "https://www.52by.com/article/235844",
+   "truth": [
+    "open_account_default"
+   ],
+   "flagged": [
+    "open_account_default"
+   ],
+   "top": "open_account_default",
+   "baseline": [],
+   "signals": [
+    "big_order_bait",
+    "open_account",
+    "buyer_silent",
+    "quality_claim",
+    "return_consent_destination"
+   ]
+  }
+ ],
+ "controls": {
+  "n": 5,
+  "alarms": 0,
+  "rows": [
+   {
+    "id": "ctl-1",
+    "flagged": []
+   },
+   {
+    "id": "ctl-2",
+    "flagged": []
+   },
+   {
+    "id": "ctl-3",
+    "flagged": []
+   },
+   {
+    "id": "ctl-4",
+    "flagged": []
+   },
+   {
+    "id": "ctl-5",
+    "flagged": []
+   }
+  ]
+ },
+ "beforeLoss": {
+  "Sea Chart (full)": {
+   "n": 39,
+   "hit": 0.6153846153846154,
+   "top1": 0.48717948717948717,
+   "extras": 0.717948717948718
+  },
+  "text similarity baseline": {
+   "n": 39,
+   "hit": 0.1794871794871795,
+   "top1": 0.15384615384615385,
+   "extras": 0.3333333333333333
+  }
+ },
+ "beforeLossKept": 39,
+ "handMarked": {
+  "Sea Chart (full)": {
+   "n": 42,
+   "hit": 0.6190476190476191,
+   "top1": 0.5714285714285714,
+   "extras": 0.38095238095238093
+  },
+  "text similarity baseline": {
+   "n": 42,
+   "hit": 0.14285714285714285,
+   "top1": 0.14285714285714285,
+   "extras": 0.09523809523809523
+  }
+ },
+ "handMarkedRows": [
+  {
+   "id": "web-a0946711",
+   "title": "【社区】聊聊外贸的那些坑 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 279,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-1bf08e4a",
+   "title": "尾款没到货代放货,余姚老板人财两空亏23万|余姚市|定金|提单|放货|无单|货代|货款_手机网易网",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 326,
+   "flagged": [
+    "balance_withheld"
+   ],
+   "baseline": [
+    "release_without_payment"
+   ]
+  },
+  {
+   "id": "web-8b4f1324",
+   "title": "尼日利亚大单陷阱:湖南公司凭信用报告化解危机 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "fake_buyer",
+    "abandon_squeeze"
+   ],
+   "chars": 505,
+   "flagged": [
+    "abandon_squeeze",
+    "fake_buyer"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-dd465f0f",
+   "title": "国际物流FOB客户一定要指定货代!如何避免损失?",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 138,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": [
+    "release_without_payment"
+   ]
+  },
+  {
+   "id": "web-75523ca3",
+   "title": "警惕跨境邮箱欺诈!黑客改账户骗货款,承运人竟无单放货,法院判了_涉案_公司_货物",
+   "truth": [
+    "payment_diversion",
+    "release_without_payment"
+   ],
+   "chars": 304,
+   "flagged": [
+    "payment_diversion"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-99089837",
+   "title": "外贸大地震!!义乌老板被国外团队骗了1000多万_商户_客户_骗子",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 175,
+   "flagged": [
+    "balance_withheld",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-e159d395",
+   "title": "中国外经贸企业服务网——商务部中国企业境外商务投诉服务中心",
+   "truth": [
+    "open_account_default",
+    "release_without_payment"
+   ],
+   "chars": 291,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-49cfff63",
+   "title": "别再轻信线上“优质买家”!厦门出口企业的惨痛教训,阿联酋诈骗套路曝光 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 353,
+   "flagged": [
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-c24ebdf3",
+   "title": "基于信任妥协放货,致18.5万美元货款险打水漂,尼日利亚客户拖了两年半才还 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 146,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-9e1aec7e",
+   "title": "塞浦路斯贸易纠纷实战:7.2万欧元欠款,从抵赖到全额到账全过程 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment",
+    "balance_withheld"
+   ],
+   "chars": 247,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-eec68318",
+   "title": "老客户、大订单、改付款方式——三大陷阱叠加,浙江纺企险亏33.6万美元 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default",
+    "balance_withheld"
+   ],
+   "chars": 325,
+   "flagged": [
+    "open_account_default",
+    "release_without_payment",
+    "abandon_squeeze",
+    "fake_payment"
+   ],
+   "baseline": [
+    "abandon_squeeze"
+   ]
+  },
+  {
+   "id": "web-e4cb757f",
+   "title": "19.95万美元货款,被拖欠了5个月:一个\"先放货后付款\"踩出的坑 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 128,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": [
+    "abandon_squeeze"
+   ]
+  },
+  {
+   "id": "web-e0515df4",
+   "title": "格鲁吉亚进口商拿\"质量瑕疵\"当挡箭牌拖延拒付货款,一招让他主动求和解 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "balance_withheld"
+   ],
+   "chars": 88,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-a799c59d",
+   "title": "阿联酋客户拖欠货款怎么办?3.2万美元拖欠5个月 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 100,
+   "flagged": [
+    "abandon_squeeze"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-8588d979",
+   "title": "阿联酋客户拖欠货款怎么办?催全球介入后,3.15万美元欠款分四次全额追回 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 40,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-b445e586",
+   "title": "被马来西亚老客户拖欠12850美元尾款半年,东莞五金厂终于把钱要回来了! - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 92,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-699e2ec4",
+   "title": "“口头承诺”靠不住!南非客户拖欠定制瓷砖尾款4个月,非诉催收如何全额追回? - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "chars": 149,
+   "flagged": [
+    "abandon_squeeze"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-08067984",
+   "title": "印度客户拖欠24万美元18个月,出口企业是怎么把钱要回来的? - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 77,
+   "flagged": [
+    "abandon_squeeze"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-55af4b26",
+   "title": "外贸欠款复盘:印度买方以质量为由拒付285万美元,依托本地法律杠杆达成分期和解 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default",
+    "balance_withheld"
+   ],
+   "chars": 61,
+   "flagged": [
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-87620b9c",
+   "title": "案例复盘:尼日利亚外贸,不要被客户的门面实力蒙蔽双眼 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "fake_buyer"
+   ],
+   "chars": 168,
+   "flagged": [
+    "fake_buyer"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-a65af706",
+   "title": "外贸风控复盘:9年老客逾期29个月,跨境账款盘活与风险规避方案 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 156,
+   "flagged": [
+    "balance_withheld"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-03cda406",
+   "title": "2024年外贸真实被骗案例:收到客户货款,我成了“诈骗犯” - 哔哩哔哩",
+   "truth": [
+    "tainted_funds"
+   ],
+   "chars": 69,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-19f3e4f2",
+   "title": "专坑“老客户”!50万因一封邮件蒸发,做外贸的老板要注意了!_骗子_账户_诈骗",
+   "truth": [
+    "payment_diversion"
+   ],
+   "chars": 72,
+   "flagged": [
+    "payment_diversion"
+   ],
+   "baseline": [
+    "payment_diversion"
+   ]
+  },
+  {
+   "id": "web-41afd6a4",
+   "title": "长沙县:黑客入侵邮箱 21万元货款被骗",
+   "truth": [
+    "payment_diversion"
+   ],
+   "chars": 285,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-8cb9e448",
+   "title": "货被提走、钱收不回、乌干达开证行还甩锅…国内出口商最怕的局面,我们搞定啦 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment",
+    "lc_refusal"
+   ],
+   "chars": 49,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-618a68a3",
+   "title": "乌干达买方拒绝付款赎单,一句\"担心脆裂\"拖延两个月 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "abandon_squeeze"
+   ],
+   "chars": 187,
+   "flagged": [
+    "tainted_funds",
+    "abandon_squeeze"
+   ],
+   "baseline": [
+    "release_without_payment"
+   ]
+  },
+  {
+   "id": "web-313a38a6",
+   "title": "80万货全款被冒领!美国骗子靠只差一个逗号的公司骗倒出口商 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 133,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-cc80d558",
+   "title": "肯尼亚新型骗货案例复盘:伪造名企授权+空壳收货主体,实地尽调成唯一防线 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 243,
+   "flagged": [
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-c49c895e",
+   "title": "从8万顺单到150万巨坑!亚美尼亚代理商诈骗全曝光 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 199,
+   "flagged": [
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-85b98af5",
+   "title": "意大利DP托收骗局曝光!16万美金食品出口险遭全额损失 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 264,
+   "flagged": [
+    "abandon_squeeze"
+   ],
+   "baseline": [
+    "release_without_payment"
+   ]
+  },
+  {
+   "id": "web-a7a7094a",
+   "title": "新加坡老客竟玩\"信任杀\"?揭秘20万美金欠款背后的拖延骗局 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 157,
+   "flagged": [
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-8c7bcae3",
+   "title": "本土施压,成功追回被土耳其老客户拖欠18个月的52.2万美元货款 - 邦阅网",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 39,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-6a215fbd",
+   "title": "意大利老客户变更付款条件拖欠货款,巧用支付令突破债务重组壁垒收回4.2万欧元 - 邦阅网",
+   "truth": [
+    "open_account_default",
+    "release_without_payment"
+   ],
+   "chars": 138,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-c73fa7fc",
+   "title": "FOB交易,德国客户与货代勾结无单放货,出口商的货款如何追回? - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 76,
+   "flagged": [
+    "release_without_payment"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-12f4a5ca",
+   "title": "正本提单在手,货却被提走?摩洛哥催收实战:三步把承运人变成你的\"人质\" - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 240,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-6eef088b",
+   "title": "遭遇巴西客户无单放货,70多万美元血本无归!坚持不懈,成功追回! - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 115,
+   "flagged": [
+    "release_without_payment",
+    "abandon_squeeze"
+   ],
+   "baseline": [
+    "release_without_payment"
+   ]
+  },
+  {
+   "id": "web-f0ce645c",
+   "title": "中东买家并非都是“土豪”!轻信“先放货”,广州建材商险些血本无归 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment"
+   ],
+   "chars": 233,
+   "flagged": [
+    "release_without_payment",
+    "balance_withheld"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-78a1d978",
+   "title": "菲律宾建材贸易“提货后杀价”,出口企业依托本土法律实现全额回款 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "balance_withheld"
+   ],
+   "chars": 125,
+   "flagged": [],
+   "baseline": [
+    "balance_withheld"
+   ]
+  },
+  {
+   "id": "web-227de6b6",
+   "title": "警惕!葡萄牙买方要求\"先放货清关再核文件\",可能是拖欠前兆 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "release_without_payment",
+    "balance_withheld"
+   ],
+   "chars": 141,
+   "flagged": [
+    "release_without_payment",
+    "abandon_squeeze",
+    "open_account_default"
+   ],
+   "baseline": []
+  },
+  {
+   "id": "web-9b590e7d",
+   "title": "荷兰公司为何拒付20%尾款?质量争议背后的真相究竟是什么? - 邦阅网",
+   "truth": [
+    "balance_withheld"
+   ],
+   "chars": 55,
+   "flagged": [],
+   "baseline": []
+  },
+  {
+   "id": "web-aa361794",
+   "title": "新手被\"杀熟\"!巴基斯坦客户拖欠5.4万美元两年如何追回? - 邦阅网",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 394,
+   "flagged": [
+    "balance_withheld"
+   ],
+   "baseline": [
+    "abandon_squeeze"
+   ]
+  },
+  {
+   "id": "web-16c50475",
+   "title": "发货印度前不做这一步,百万货款说没就没!化工出口血泪实录 - 邦阅网-发现真实的外贸服务商",
+   "truth": [
+    "open_account_default"
+   ],
+   "chars": 107,
+   "flagged": [
+    "open_account_default"
+   ],
+   "baseline": []
+  }
+ ],
+ "testKinds": {
+  "story": 42,
+  "report": 18,
+  "explainer": 11
+ },
+ "caseCut": {
+  "Sea Chart (full)": {
+   "n": 42,
+   "hit": 0.6904761904761905,
+   "top1": 0.6666666666666666,
+   "extras": 0.4523809523809524
+  },
+  "text similarity baseline": {
+   "n": 42,
+   "hit": 0.09523809523809523,
+   "top1": 0.09523809523809523,
+   "extras": 0.07142857142857142
+  }
+ },
+ "learningCurve": [
+  {
+   "cases": 16,
+   "fullHit": 0.6483568075117371,
+   "cutHit": 0.5690476190476189
+  },
+  {
+   "cases": 32,
+   "fullHit": 0.7295774647887324,
+   "cutHit": 0.592063492063492
+  },
+  {
+   "cases": 47,
+   "fullHit": 0.7643192488262913,
+   "cutHit": 0.6039682539682538
+  },
+  {
+   "cases": 63,
+   "fullHit": 0.7746478873239436,
+   "cutHit": 0.6190476190476191
+  }
+ ]
+}

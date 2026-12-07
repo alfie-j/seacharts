@@ -1,0 +1,7 @@
+# Netlify hosting for the static public demo (same build as GitHub Pages, served at the site root).
+[build]
+  command = "npm run build:static"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"

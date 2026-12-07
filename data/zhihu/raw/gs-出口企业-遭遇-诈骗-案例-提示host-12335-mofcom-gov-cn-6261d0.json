@@ -1,0 +1,18 @@
+{
+ "request": {
+  "kind": "global_search",
+  "query": "出口企业 遭遇 诈骗 案例 提示",
+  "filter": "host==\"12335.mofcom.gov.cn\""
+ },
+ "fetchedAt": 1795975548,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "HasMore": false,
+   "SearchHashId": "17ab684b4c0d1495d1a5b06879e3bb04",
+   "Items": [],
+   "EmptyReason": "无相关内容"
+  }
+ }
+}

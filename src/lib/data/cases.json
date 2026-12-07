@@ -1,0 +1,2238 @@
+[
+ {
+  "id": "zh-660104490",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "BR",
+  "industry": "chemicals",
+  "signals": [
+   "no_obl_destination",
+   "balance_overdue"
+  ],
+  "safe": [
+   "originals_held"
+  ],
+  "title": {
+   "en": "Paint to Brazil: buyer took the container while the seller still held the original bills",
+   "zh": "巴西无单放货案例及如何法律诉讼"
+  },
+  "lesson": {
+   "en": "In Brazil the port can hand over cargo without the original bill of lading. Holding the originals is not control; collect in full before the ship arrives.",
+   "zh": "巴西港口放货不一定要正本提单，手握正本不等于控货，到港前必须收齐货款。"
+  },
+  "lossUsd": null,
+  "text": "大家好，今天我们来讲讲巴西无单放货案例及如何法律诉讼。外贸人、货代人一定要看，关系到你们。\n本人亲身经历，2019年一个小柜的油漆出巴西，收货人只付了一部分预付款，尾款迟迟不付，最终发现收货人已经拿到了货，正本提单还是货主手上......最终只能走法律诉讼程序。\n南美洲是全球无单放货案件高发地带，今天我们先讲讲巴西无单放货。说到巴西我们先了解下巴西的法律法规。巴西国家法律规定，收货人从海关保税区提货时，收货人无需提供正本提单。海关保税区放货时可以采取特殊措施或者提供相关货权证明材料即可放货。巴西律师称根据这项规定，在巴西港口提货时不需要提交正本提单，因为这项规定没有明确规定海关保税区放货时需具体核实什么材料，所以巴西港口缺少统一的放货模式，有些港口海关要求提交正本提单，有些则没有这种要求。\n总之，就是巴西各个地方的海关保税区可以根据自己的情况决定是否放货。\n在走法律诉讼程序之前，我们在网上查了不少案例，发现货主打巴西无单放货的官司有不少是败诉的。\n败诉的重要法律抗辩依据是最高人民法院《审理无单放货案件的规定》第七条主张免责。",
+  "credibility": 0.755,
+  "kind": "story",
+  "startAt": "2019年一个小柜的油漆出巴西",
+  "cutAt": "尾款迟迟不付",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/660104490",
+   "author": "Jack007",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1696749785
+  }
+ },
+ {
+  "id": "zh-2241536970",
+  "reef": "payment_diversion",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "lookalike_email",
+   "account_change",
+   "email_anomaly"
+  ],
+  "safe": [],
+  "title": {
+   "en": "A one-letter-off domain sat between seller and buyer for a week, then changed the bank account",
+   "zh": "有没有外贸真实或经典故事?"
+  },
+  "lesson": {
+   "en": "A scammer who has read your mailbox copies the whole thread from a lookalike address. Any change of bank account must be confirmed by phone or a second channel.",
+   "zh": "骗子攻破邮箱后用高仿域名两头谈，任何收款账号变更都必须电话或第二渠道确认。"
+  },
+  "lossUsd": 40000,
+  "text": "4. 经过和客户相互确认才知道，客户和业务都被骗子给骗了。客户认为是我们的邮箱被黑客破解了，是我们的责任，要我们赔付全部货款，关系陷入僵局。\n5. 应急处理，建议业务先修改邮箱密码，然后让客户去追回款项，看能不能拿回来。\n这件事其实真的很糟心，自己好不容易将一个客户从小培养成有稳定订单的大客户。没想到却遭遇这样的事情，损失真的很大。\n2. 骗子用的手法\n那么骗子是怎样悄无声息地让客户改了我们的收款帐号呢？强哥在了解了整个事件的始末，查看了每一封邮件之后，发现了问题。\n首先第一步：黑客绝对是攻破了我们业务或者客户的邮箱，可以查看到以往业务与客户的所有邮件往来。\n第二步：在发现客户有大的订单要下之后，就开始了行动。首先骗子注册了两个邮箱，一个对客户，一个对我们业务。他在中间两边谈。\n有的同学可能会问，这样换邮箱不会被发现吗？我说，还真的很难发现。首先，我们看看他注册的邮箱：比如你和客户联系的邮箱是jane@abctechnology.com，骗子注册的邮箱是jane@abctcehnology.com。\n然后给你或者客户发邮件的时候，还把你原邮箱，所有你和客户来往邮件复制过来。这一点很具有迷惑性，因为我们很多业务在回邮件的时候，都是在原邮件上回复。如果你不知道自己邮箱密码被破解，且不仔细去查看邮箱的情况下，你很可能就会发现不了这个小小的改动。\n然后就这样和业务，还有客户沟通了一个星期。最后客户下单的时候。骗子就说我们公司的付款账号变了，让客户换账号，然后打款过去，最后就损失了4万美金。\n两天过后，客户在Skype问我们业务，什么时候发货，我们业务一脸懵比，说客户没有付款。最后一查才发现，是邮箱被黑客给破解了，极大可能就是业务的邮箱被破解了，因为他的邮箱密码已经三年没有改过了。\n所幸最后客户追回了货款，避免了这个损失。但是这个对客户关系的影响实在是太大了，会让客户有不信任感。如果没追回的话，那估计这个客户就没了，可能还要全额赔付，多年的心血也会付诸东流。\n3. 怎样预防这种骗局\n那么针对上面这种情况，我们该怎样防范呢？",
+  "credibility": 0.665,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/466346017/answer/2241536970",
+   "author": "500强哥",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1637805555
+  }
+ },
+ {
+  "id": "zh-19839455668",
+  "reef": "payment_diversion",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "account_change",
+   "email_anomaly"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Bounced emails, then a 'customer' asking to switch to a private account",
+   "zh": "外贸邮箱被盗,自己被骗1200美金"
+  },
+  "lesson": {
+   "en": "Bounced mail and a sudden request to use a private account are the same warning. Stop and call the customer on a number you already had.",
+   "zh": "邮件被退回加上突然要求改付私人账户，是同一个警报，先用已知电话核实。"
+  },
+  "lossUsd": 1200,
+  "text": "客户说的情真意切，我自以为聪明， 以客户的这个请求来沟通付款方式，出现了邮件被退回情况。\n我没有在意，又重新发送。\n2024年10月10日 (周四) 10:44 客户回复，同意付款方式\n我们要求客户回传更新付款方式的PI,并且要求付到对公的账号，以及收款人联系电话。 \n2024年10月10日 (周四) 12:00 客户回复如下：\n我们同意了付对私的账号，客户给到盖章的PI， 客户2024年10月10日 (周四) 13:04 回复如下：\n付款之后，给到了客户水单，2024年10月10日 (周四) 13:45 客户回复如下，我都感动，觉得帮客户是值得的。\n客户来邮件说收款人还没收到，还一再让我确认，我们再次强调已款已付出，并显示已到账。\n等到2024年10月10日 17：00左右， 客户的另外一个同事Whastapp 上找我。\n我们俩沟通完全不在一个频道上。 彼此都理解不了对方在说什么。\n直到晚上客户发我一个文件，问我们是不是更改的银行账号。",
+  "credibility": 0.666,
+  "kind": "story",
+  "cutAt": "客户来邮件说收款人还没收到",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/19839455668",
+   "author": "沸腾的水",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1737535547
+  }
+ },
+ {
+  "id": "zh-1965903402375544936",
+  "reef": "open_account_default",
+  "outcome": "near_miss",
+  "market": "GR",
+  "industry": "",
+  "signals": [
+   "old_customer",
+   "terms_loosened",
+   "balance_after_arrival",
+   "open_account",
+   "market_excuse",
+   "buyer_silent"
+  ],
+  "safe": [
+   "credit_insurance",
+   "deposit_30"
+  ],
+  "title": {
+   "en": "Eight-year Greek customer stretched terms order by order, then vanished; insurance paid 80%",
+   "zh": "“30%预付款、尾款到港后3个月内付清”,这种订单你接不接?"
+  },
+  "lesson": {
+   "en": "A long relationship that keeps asking for looser terms is a deteriorating buyer. Raise the deposit and insure the balance before agreeing.",
+   "zh": "老客户一单比一单要更松的账期，是资金恶化的信号；提高预付并给尾款投保再接。"
+  },
+  "lossUsd": null,
+  "text": "“30%预付款、尾款到港后3个月内付清”，这种订单你接不接？\n——本文案例取自一位外贸朋友的经历\n2008年金融危机的时候，当时我在深圳工作，有一批公司，特别是中小型企业出现了资金链断裂，后来相继倒闭。\n虽然原因各异，但有一部分共同原因是合作的老客户出现了合同违约、弃货的现象。\n由于是老客户，卖家为了获取订单，接受了买家只付10%预付款，甚至0预付款就生产的要求，并在短时间内连续发大量的货柜，然而发完货后发现客户怎么都联系不上，最后只能在目的港亏本转卖或是运回工厂。\n由于大部分卖家前期是贷款生产和发货的，客户违约产生的重大亏损就导致后续的资金链断裂。\n防了又防，客户还是“玩消失”了！\n至于我们公司，今年年初有个合作了8年的希腊客户拒不支付最后一笔订单的尾款，金额挺大的。\n这个客户也是去年年初开始就把以往30% T/T预付款、尾款装柜前付清的交易条款，改成要求30%T/T预付款、货到港后1个月内付清尾款，继而改成20%T/T预付款、货到港2个月内付清尾款，最后一次订单要求30%T/T预付款、尾款货到港后3个月内付清。\n说实话，最后一次订单我们是非常不想接受对方的付款条件的，奈何最近两年订单数量不稳定甚至有所减少，我们变得有些焦虑。\n于是经过团队开会讨论，我们采取了一个策略：提高预付款到50%T/T，货到港后3个月内付清尾款，然后给这笔订单买了保险。\n不出所料，发货后，客户一开始先是以证书有问题，导致他清关不顺利为由，推迟支付尾款，经过多次催促，后来客户干脆“玩消失”。\n幸好我们买了保险，保险公司赔付了80%的损失金额（这绝不是为保险公司打广告，我也根本不提任何保险公司的名字，而是真实发生的事情，我甚至一度产生在这里曝光这个客户公司名的念头）。\n针对当下的经济环境，我想提几点关于风险控制的建议，如果对广大同行有所帮助，也算好事一桩。\n你的底线是能承受多大损失\n首先，务必加强风险控制意识。\n不管合作多久的客户，不管合同条款规定得多全面、多细致，底线还是评估自己到底能承受多大的经济损失。\n譬如上文提到的希腊客户，由于合作了很多年，我们也从这个客户身上赚了不少钱，损失最后一笔订单的尾款的20%，是我们可以承受的。\n我们认真地算过账，并提前做好了应对之策，否则这一笔损失能吃掉我们今年不少的利润，这个代价是相当大的。\n有些卖家只想着如何拿下订单，获取多少利润，就像某些骗局，贪图对方给予的利息，不承想对方奔着自己的本金来。",
+  "credibility": 0.757,
+  "kind": "story",
+  "startAt": "这个客户也是去年年初开始",
+  "cutAt": "不出所料",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1965903402375544936",
+   "author": "",
+   "badge": "",
+   "votes": 2,
+   "authority": "4",
+   "time": 1761488327
+  }
+ },
+ {
+  "id": "zh-656842531",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "AR",
+  "industry": "",
+  "signals": [
+   "nominated_forwarder",
+   "house_bl",
+   "balance_against_copy",
+   "telex_early",
+   "balance_overdue",
+   "buyer_silent",
+   "borrowed_exporter"
+  ],
+  "safe": [
+   "deposit_30",
+   "credit_insurance"
+  ],
+  "title": {
+   "en": "Argentina, buyer's forwarder, forwarder's own bill, telex release: cargo gone and the balance unpaid",
+   "zh": "没有名分,有些事确实难办"
+  },
+  "lesson": {
+   "en": "Buyer's forwarder plus a forwarder-issued bill plus release at destination leaves the seller with no hold on the cargo. Insurance on the balance only covered 70% of it.",
+   "zh": "指定货代、货代单、目的港电放三者叠加，卖方对货没有任何控制；信保只赔尾款的七成。"
+  },
+  "lossUsd": null,
+  "text": "文 | Tess\n公众号：Tess外贸Club（Tess_2006）\n业务员求助：\n我是Tess外贸club26群的一名会员，半SOHO，出问题的订单是我的SOHO单。\n客户是阿根廷的，一直做的FOB条款，客户指定货代，30%定金，尾款见提单复印件付款，然后目的港电放提单。\n我们出的是货代单，代理到目的港后换成船东单提货。\n现在遇到的问题是，我怀疑指定货代违规操作无单放货，客户提货后不付尾。\n为什么说怀疑，是因为我查到货已经被提走，联系客户客户付尾款，他也不回复。\n我联系了指定货代，货代不承认无单放货，坚持说是国外代理怕产生大量堆存费，把货提出来放在自己仓库，并没有放货给客人。\n我想直接起诉指定货代无单放货，索赔损失，但是没这方面的经验，不知道需要什么证据。\n还有一个问题是，我没有自己的公司，用代理公司的名义出的货，起诉的话肯定要用代理公司去起诉，也不知道代理公司让不让用。\n未来官司要打多久，费用多少也是一头雾水！\n另外，我让代理公司购买的有中信保，是按照PI和提单上的收货人买的，中信保上有备注品牌logo。\n代理公司让再跟客户沟通，尽量别出保，而且即使出保也不一定赔偿，投保的是尾款部分，只赔偿尾款的70%，我的产品根本没这么大利润，基本就5-8个点，这损失太大了。\n尾款的钱是我东拼西凑出来的，现在的资金压力非常大！\n现在压力大了，不知道怎么办了，求求TESS支支招 ！\nTess 回复：\n求助者落到现在的地步，并不仅仅是因为轻信客户或者货代，而是自己外贸经验不足造成的。\n在给出解决方案之前，有必要先给各位外贸业务员,特别是SOHO普及一些常识。\n1.如果货代是买家指定的，强烈建议卖家在发货之前收完全款，因为指定货代通常只对买家负责。\n2.如果买家非要坚持用自己的指定货代，坚持见到提单副本之后付余款。此时，此时，卖家必须要求出船东单，而不是货代单。\n本文中的求助者，就是因为出的是货代单才会出现货在目的港被提走的。\n3.在指定货代的情况下，货代单可以看成是一张废纸，不要觉得你拿了货代单就高枕无忧了。",
+  "credibility": 0.755,
+  "kind": "story",
+  "startAt": "客户是阿根廷的",
+  "cutAt": "现在遇到的问题是",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/656842531",
+   "author": "Tess外贸Club",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1694998611
+  }
+ },
+ {
+  "id": "zh-2070815352234234896",
+  "reef": "balance_withheld",
+  "outcome": "near_miss",
+  "market": "AU",
+  "industry": "",
+  "signals": [
+   "bait_small_orders",
+   "balance_after_arrival",
+   "quality_claim",
+   "no_contract"
+  ],
+  "safe": [
+   "credit_insurance",
+   "deposit_30"
+  ],
+  "title": {
+   "en": "Australian buyer refused the 70% balance over 'a few substandard items'; no signed contract, insurance paid 90%",
+   "zh": "外贸生涯“坑”之旅"
+  },
+  "lesson": {
+   "en": "A balance due after receipt lets a small quality complaint hold the whole 70%. Without a signed contract the legal route was blocked; credit insurance was the only thing that worked.",
+   "zh": "尾款放在收货之后，一点质量异议就能扣住全部七成；没签合同走不了法律程序，最后靠信保赔付。"
+  },
+  "lossUsd": 140000,
+  "text": "公司后面也开始使用付费邮箱，安全性更高。对于一些新客户，我们在结算货款的时候，提供给客户的收款账号，都进行双线提供——邮箱+网络沟通工具，甚至还会用电话直接沟通确认。对于大额订单，首次结算，有些客户也会谨慎操作，先打个小金额，10美元或者几十美元，测试汇款路径的是否安全通畅，确认没问题后，再进行转账。\n 我们对于翻单客户，每个订单的结算，都会和客户确认收款账号，没变更的，也会告知客户我方账号没有变动，可以继续按照原来路径付款。\n 做外贸，其实一开始在进行市场开发的时候，风险就一路伴随了。找到的客户，可能不一定是真实的；收到的有些邮件，也可能是“钓鱼”邮件，特别是有些内容是带有链接的。还有在使用网络工具（邮箱、网络聊天工具等）时，也有可能泄露个人信息、密码等。10年前，做外贸，公司层面也没有很强烈的风控意识。都是在不断实践中，慢慢摸索。\n坑二：收款困局\n 记得在做外贸跟单时，大概在2015年，通过参加展会，收获一澳大利亚客户。也是跟进了大半年，首单下了一个小柜，试单一下公司现有标准化的产品，同样是电汇结算（三七开）。初次测试，很完美。后续又下了2个40尺高柜的货，公司决定量大从优，薄利多销，货值将近20万美元。但是客户收到货后，认为有少量货物，产品不达标，拒付70%尾款。我们经反复沟通交涉，认为：可以补货，不接受拒付。但是客户执意不付。公司最后决定给客户下律师函。然而因没有签订销售合同，走法律程序受阻。\n 但我这边操作中，因为涉及到70%尾款的收款风险，所以货物出运后，投了信用保险。最终保险公司那边赔付90%。\n 这个订单，最终基本没有给公司带来亏损，主要受益于操作中投了信用保险，规避了收款风险。\n 外贸中，风险无处不在。同样是收款，我那时公司另一个智利客户下了4个40尺柜子的广告材料，公司决定给它的账期是：货到港后90天付款。也就是说发货后大概120天后才能收到全部货款。价格又低，账期又很长。但客户拒付。最终也是保险来拯救。\n坑三：国际退货\n 芬兰客户收到一个40尺高柜广告架后，因产品质量问题，在收到货后，拍了视频展示货物质量不达标，一个人两只手稍用力一拉就能把焊接点拉开。客户执意要退回给我们，说收到了一堆垃圾。\n 为了退运在中国通关顺利，以防海关不认可我们是退运回来的货物，在赫尔辛基港口，我们还按照了人工贴上“MADE IN CHINA”标签，增加了人工费用。\n退回到上海洋山港，我去了查验区，开箱经海关查验，并提供资料和客户发来的验货照片、视频，说明实属退货，最终海关放行，又安排车队将货提回到工厂，前后操作下来，一个多月，花费8万多元。",
+  "credibility": 0.666,
+  "kind": "story",
+  "startAt": "记得在做外贸跟单时",
+  "cutAt": "但是客户收到货后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2070815352234234896",
+   "author": "",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1786719201
+  }
+ },
+ {
+  "id": "zh-2020238060302902034",
+  "reef": "open_account_default",
+  "outcome": "near_miss",
+  "market": "RU",
+  "industry": "agri",
+  "signals": [
+   "bait_small_orders",
+   "terms_loosened",
+   "buyer_silent",
+   "fee_upfront"
+  ],
+  "safe": [],
+  "title": {
+   "en": "First container paid smoothly; second on a 30% deposit vanished; then a request for money to 'handle customs'",
+   "zh": "做外贸中常见的客户骗局,你是怎么发现被骗了呢?"
+  },
+  "lesson": {
+   "en": "A smooth first order followed by looser terms on a bigger one is a classic bait. A later request for money to fix customs confirms it; stop shipping.",
+   "zh": "第一柜顺利、第二柜放宽条件是典型诱饵；之后再要钱“打点海关”就是确认，立即停发。"
+  },
+  "lossUsd": null,
+  "text": "①巴基斯坦客户，订单报价付款方式都定好了，临门一脚了，开始问我有没有兄弟姐妹，跟不跟家里住一起，什么父母在不远游乱七八糟的 就是付钱怎么推进都避而不谈，过了两天说自己公司被炸了，问了同行才知道，老传教派了 \n②东南亚客户，上来要100万辆电动车，三年交付，吹得天花乱坠说是政府的订单，有军需\n一打听，当地市场容量连十分之一都不到，不知道具体的骗局形式，但是知道肯定有问题\n③大三实习的时候，对面是毛子，订的苹果，第一柜CIF+T/T，很丝滑。续订4柜，要求第二柜定金30%，说是资金周转，好，货过去人找不到了。\n过了十几天第三柜该发了，出现了，说是海关出了问题，提不了，让我们给钱他去打点海关，知道卒了，第三柜要了定金我们咬死不发，还没赔大的。",
+  "credibility": 0.802,
+  "kind": "story",
+  "startAt": "③大三实习的时候",
+  "cutAt": "货过去人找不到了",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/535792554/answer/2020238060302902034",
+   "author": "Rachel邱胜楠",
+   "badge": "",
+   "votes": 47,
+   "authority": "4",
+   "time": 1774442287
+  }
+ },
+ {
+  "id": "zh-1933822615664985416",
+  "reef": "tainted_funds",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "collect_and_forward",
+   "third_party_payer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "'Can another supplier pay into your account and you pass it on?' The company account was frozen",
+   "zh": "外贸骗子进化的8个阶段(2006-2025)"
+  },
+  "lesson": {
+   "en": "Receiving money for someone else and passing it on is money laundering exposure. The account gets frozen and the order is lost anyway.",
+   "zh": "替客户代收再转付属于洗钱风险，结果是账户被冻结、订单也黄了。"
+  },
+  "lossUsd": null,
+  "text": "文|Tess\n公众号| Tess外贸Club（Tess_2006）\n今天想聊聊这些年我遇到的骗子。\n骗子这物种，最大的特征就是与时俱进。\n你不进化，你就得交学费。\n01 2007：“帮我代收一下货款”\n我刚做外贸那会儿遇到了第一个骗子。\n套路很简单：装成一个诚意满满的客户，和你沟通一段时间后说要下单。\n等你发了PI，他突然说：“我们还有一个中国供应商没有美金账户，能不能让他把货款打你公司账户，你再帮忙转一下？”\n那时候我还觉得这客户是对我信任有加。老板也觉得有钱进来总比没钱好，于是我们就傻乎乎地把钱收了，又按他说的打到了另一个国内账户。\n结果过了没多久，我们的公司账户被帽子叔叔冻结了。\n再后来，钱退了，单黄了，我们还白搭了好几万美金。\n02 2009：PO文件里的钓鱼链接\n那个时候我经常会收到一种邮件，标题是order confirmation，附件是一个名为“PO”的压缩包。\n下载后若打开，要你输入邮箱和密码才可以解压。\n一些人以为是采购订单在里面，会真的把自己的邮箱密码输入。\n邮箱密码一旦泄露，骗子就能截胡你所有与客户的往来，为你量身定制骗局。\n03 2012：AI骗局的兴起\n这是我人生中遭遇的第一个重大诈骗案件。\n我和客户的邮箱都被攻破了，甚至我们的通话也被窃听了。\n更离谱的是，我的声音被AI合成，打电话给客户说账户变更了。\n客户收到账户更改邮件，又听到“我”的电话确认之后毫不怀疑，就把42万美元打给了骗子。\n这是那种高段位诈骗，不纯粹靠钓鱼，而是靠AI和黑客技术入侵。\n据我所知，到目前除了我，还没有第二个人在这种骗局中把钱追了回来。\n这个案例被收录在《一个人的外贸江湖》卷1里，感兴趣的小伙伴可以去看看。\n 《一个人的外贸江湖》全集123\n当然，更多人遇到的是低配版的，通常骗子注册了一个极其相似的邮箱，少个字母、多个字母，或者把两个字母对调。\n一不注意，你就和骗子开始了你以为的“客户沟通”。\n04 2013：邮箱“变脸”\n这是另一种邮箱障眼法。\n你收到的邮件，看上去是老客户的，没啥异常，但你点“回复”按钮，收件人邮箱会悄悄变掉，比如两个字母对调，视觉上根本察觉不到。\n你只要回复了，骗子开始跟你对话，客户那边一无所知。等你走完整个流程、发了货，钱却进了别人的账户。\n我之所以没上当，是因为经过了2012年的诈骗案后，每次回邮件，都会认真检查客户的邮箱是否正确。\n05 2017：卡在海关的“客户”\n这个骗术近两三年很多人都见过。\n我最早遇到要追溯到2017年。",
+  "credibility": 0.758,
+  "kind": "story",
+  "startAt": "套路很简单",
+  "cutAt": "结果过了没多久",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1933822615664985416",
+   "author": "Tess外贸Club",
+   "badge": "",
+   "votes": 3,
+   "authority": "4",
+   "time": 1753839477
+  }
+ },
+ {
+  "id": "zh-2074596750762034498",
+  "reef": "open_account_default",
+  "outcome": "near_miss",
+  "market": "AE",
+  "industry": "garments",
+  "signals": [
+   "old_customer",
+   "terms_loosened",
+   "open_account",
+   "goods_at_port_unpaid",
+   "market_excuse",
+   "balance_overdue"
+  ],
+  "safe": [
+   "credit_insurance"
+  ],
+  "title": {
+   "en": "Three-year Dubai customer asked for 30 days on a bigger order; cargo sat at port for months",
+   "zh": "合作了三年的老客户突然不付款了,那八万美金"
+  },
+  "lesson": {
+   "en": "Thirty days of credit turned into four months and port charges of $200 a day. What saved the seller was credit insurance bought years earlier.",
+   "zh": "30天账期变成四个月，港口每天200美金堆存费；真正救命的是几年前就买的出口信用保险。"
+  },
+  "lossUsd": 80000,
+  "text": "我那时候也是这么想的。所以当他提出\"这次量大了，尾款能不能给30天账期\"的时候，我想了三秒钟，答应了。\n就这三秒钟，差点把我这二十年攒的家底掏空。\n货在港上，钱没到账，你比热锅上的蚂蚁还急\n很多人以为客户不付款最难受的是钱。不是。\n最难受的是货。\n八万美金的货在目的港放着，每天都有堆存费。一天200美金，十天就是2000美金。你不提，钱越欠越多；你提走了，货算谁的？你不提，滞箱费也在涨，船公司催你比催债还狠。\n我当时面前就三条路：\n第一条，把货提回来。运费、港杂、滞箱费加起来又要两三万美金。提回来卖给谁？中东市场的POLO衫尺码、颜色、版型跟国内完全不一样，回来就是一堆库存。\n第二条，转卖给当地其他客户。但Khaled在迪拜做了十几年，他的货他认识，别的客户不一定看得上。而且他还没破产清算呢，你把货转卖，法律上说不清楚。\n第三条，等。赌Khaled能缓过来。\n我选了一个折中的方案——先把柜子提到当地仓库，停掉滞箱费，然后一边等一边找当地其他买家。提柜的费用我跟Khaled谈了，他同意从最终货款里扣。\n但这一步操作，就花了四千多美金。\n真正救我的，是三年前买的那个东西\n后来Khaled用了四个月才把尾款付清。不是他不想付，是他真的资金链断了。他把公司关了，用个人存款一点一点还我。最后一笔到账的时候，我长出一口气，但整个人后怕了整整一个月。\n回头看这件事，真正救我的不是运气，是我2018年给Khaled买了出口信用保险。\n那时候我刚做完一单法国客户的信用保险理赔——那个客户也是突然不付款，保险公司赔了90%。尝到甜头之后，我把所有年出货量超过五万美金的客户都投了信保。Khaled的单子一年做下来将近三十万美金，我给他买的是中信保的短期出口信用险，保费大概千分之三到千分之五，一年花一千多美金。\n八万两千美金的尾款，保险公司赔了我七万三。我自己承担了不到一万美金。\n如果没有这个保险，我那一年可能就要裁员了。\n你以为信保只是赔钱？它还能帮你查客户底\n很多人知道信用保险能赔钱，但不知道它还有个功能——查客户。\n中信保有个国别风险报告和买家资信报告。你交了保费之后，可以申请查询买家的信用评级、注册信息、经营状况、甚至有没有跟其他中国供应商的纠纷记录。\n我后来查了Khaled的资信报告，发现他2019年下半年开始，信用评级就从A降到了B。报告里写了一行字：\"该买家近期有延迟付款记录，建议控制授信额度。\"\n如果我当时看了这个报告，就不会给他30天账期。",
+  "credibility": 0.552,
+  "kind": "story",
+  "cutAt": "就这三秒钟",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2074596750762034498",
+   "author": "",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1787402409
+  }
+ },
+ {
+  "id": "zh-498921548",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "LATAM",
+  "industry": "",
+  "signals": [
+   "nominated_forwarder",
+   "house_bl",
+   "balance_overdue",
+   "no_obl_destination"
+  ],
+  "safe": [
+   "originals_held"
+  ],
+  "title": {
+   "en": "Two containers via a buyer-named Shenzhen forwarder: the forwarder's bill gave no control over the cargo",
+   "zh": "货代是否可以被去中间化(货代到底是什么)"
+  },
+  "lesson": {
+   "en": "A forwarder's own bill that is not properly registered is not a document of title. Insist on the carrier's bill when the buyer names the forwarder.",
+   "zh": "未备案的货代提单没有物权效力；客户指定货代时必须要求出船东单。"
+  },
+  "lossUsd": 100000,
+  "text": "2、无船承运人，可以开具与船公司一样的发票《国际海运发票》，也可以有美金发票。\n3、以上二种发票货代只能选其一；如果一家货代不能开具以上二种发票的一种，这家货代肯定是国内货代或者运输公司，绝对不是进出口相关的货代。\n4、去年（2014）国家对货代业进行了营改增的税务改革，这让很多没有无船承运资格的非一代很受伤，因为开具了国际货运代理发票要交税，而无船的免征，这个弊端导致很多货代企业到香港和国外去开设了很多离岸账户，海运费不打入国内公司账户而是直接在国外进行交易，国家因此损失了不少的外汇和税收，更糟糕是国外客户据此将海运费改为到付，贸易成交方式改为FOB，这让货代原本就靠海运费差价生存且逐年萎缩的CIF市场雪上加霜。\n5、现在发票都是增值税普通发票了，又变了，好会折腾啊，国税的爷。\n四、从提单签发来看\n1、货代可以签发自己的提单，如在某国际货代协会备案的，其提单具有一定的法律效力。可惜现在很多货代的提单在工厂印刷出来之后，并没有任何备案，货代提单就是垃圾单，根本无法成为物权凭证；货代提单丢了也容易补，不需要跟船公司一样登报声明还得缴纳大笔保证金。这就是为什么很多目的港客户喜欢指定自己货代的原因之一，货代提单没有掌控物权的能力，随时可以无单放货，甚至很多国外客户自己弄个货代公司，以便在国外贸易中掌握主动权。这对国内工厂来说是极具风险的，前段时间我有一客户单位通过深圳一家指定货代出口二个货值为10万美金的高柜到中南美国家，去年年底出的货，指定货代签发了货代单给客户，因为目的港客户迟迟没有付完余款，提单一直在客户单位手上，可是到了今年六月份客户突然接到通知说货物被目的海关拍卖了。毫无先兆且指定货代未尽到通知义务有串通国外客户无单放货或者利用当地海关政策漏洞获取非法利益涉嫌欺诈的可能。\n2、无船承运人提单必须交通部备案，在法律效力与实际船公司一样，只是前者叫OCEAN B/L（海洋提单），后者叫MARINE B/L(海运提单），百度里的诠释二者提单概念有一定错误。本人认为，无船就隔海相望，而有船需要海运过去，呵呵；当然这主要是基于国外不少信用证这么规定的，OCEAN B/L就是海洋单不是海运单，鸡始终是鸡，不能因为飞上枝头就变凤凰。从另外一方面看，具有无船承运人资质的货代在法律上获得一定的地位，货代并非很多人所说黄牛，他的价值不可与“黄牛”倒卖单证或者转手业务同日而语。\n五、从订舱和运作角度上看",
+  "credibility": 0.784,
+  "kind": "story",
+  "startAt": "前段时间我有一客户单位",
+  "cutAt": "因为目的港客户迟迟没有付完余款",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/498921548",
+   "author": "巨鲨鱼资源",
+   "badge": "",
+   "votes": 29,
+   "authority": "4",
+   "time": 1649989181
+  }
+ },
+ {
+  "id": "zh-3066275454",
+  "reef": "fake_buyer",
+  "outcome": "near_miss",
+  "market": "NG",
+  "industry": "",
+  "signals": [
+   "invitation_letter",
+   "big_order_bait"
+  ],
+  "safe": [],
+  "title": {
+   "en": "West African 'buyer' asked for a visa invitation letter and promised more orders after the trip",
+   "zh": "有那些不得不防的外贸骗局?"
+  },
+  "lesson": {
+   "en": "An invitation letter makes your company the guarantor for the visitor. Promises of bigger orders after a visit are part of the pattern.",
+   "zh": "出邀请函等于为对方担保并承担连带责任；“来了以后下更多订单”正是套路的一部分。"
+  },
+  "lossUsd": null,
+  "text": "D公司拒绝后，客户又开始画饼了，说能去中国的话，还会下更多订单。这反而让D公司更加怀疑。\n事后，D公司特地到网上查了一下，非洲部分国家诸如尼日利亚、乌干达、加纳、多哥等西非国家，办理中国签证比较困难。\n如果我们帮客户办，企业出具担保函，担保邀请的客户不会在来华期间干违法犯罪的事情。也因此要承担连带责任。\n外贸风控指南\n不要“搏一搏”！\n在与非洲买家贸易往来时，不要接受风险高的支付方式，远期L/C或货到付款的D/A、 D/P等付款方式；\n最好是100％T/T预付，或T/T预付50%货款，尾款在发货前T/T支付。\n一些非洲小银行开出的L/C也是不可接受的，必须经过第三国且资信佳的银行保兑，最好采用跨国银行在当地的分支机构出具的信用证。\n提防无良机构！\n注意，非洲有些银行资信不佳，如采用D/P的支付方式，银行可能和客户勾结，在没付货款的情况下放单。\n还有些非洲国家海关和客户勾结，只凭提单传真件上的号码就可以将集装箱提走。\n因此，当客户只T/T预付了部分货款，发货后再付余款以赎取正本提单时一定要注意，发货后给客户传真副本提单时要将提单号、集装箱号涂黑，同时在提单“Consignee”一栏显示“To Order”，而将买家收货人名称写在“Notify”栏。\n只做分内事！\n注意！任何代收代付都是违法的，这是洗钱的一部分。\n客户如果委托你代采购，或者以提供佣金请你帮忙，一定不要轻易接受。代采购你可以帮忙找货源，但不要帮忙转手付账。\n先收款，再出货！\n支票或汇票在银行托收成功之前，不要忙着出货。\n小心遇到票据伪造或托收失败的情况，陷于被动。收到水单也坚持入账后再发货，保不齐会有假水单。\n另外，在付款路径上必须明确要求对方以买家自己的银行账户来进行外汇支付，可以事先要求客户打一笔定金，数额不高，起到测试账户的作用即可。\n通过这种方式可以锁定买家的真实性，有效降低诈骗风险。\n一定要做背调！\n对新客户的背景调查不能省。我们有很多方式可以核实，比如谷歌搜索、领英、对方公司的工商登记信息等等。\n在使用电子邮件沟通时，客户必须使用企业邮箱。如果客户是中间商或者代理商，需要提供相关书面授权。\n更换收货人，付款路径，收款账户等关键信息时，双方需要约定使用企业官方邮件发送通知并电话确认。\n如果有疑问，我们也可以直接找企业核实。\n控制货权！\n买家如果是骗子，那目标一般是货物。\n对出口商而言，有效控制货物的物权是非常重要的环节。\n当客户要求指定货代，或者提单信息收货人和合同信息不一致时，一定要警醒。",
+  "credibility": 0.669,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/600373457/answer/3066275454",
+   "author": "",
+   "badge": "",
+   "votes": 4,
+   "authority": "3",
+   "time": 1686298398
+  }
+ },
+ {
+  "id": "zh-1955762000287213114",
+  "reef": "payment_diversion",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "overpay_refund",
+   "collect_and_forward",
+   "lookalike_email"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Buyer overpaid by 110k; an address hidden in CC for six months then asked the seller to pay a 'supplier'",
+   "zh": "外贸行业有哪些骗局?"
+  },
+  "lesson": {
+   "en": "An address that has sat in CC for months can speak in the customer's name. Never pay out a customer's surplus on an email instruction alone.",
+   "zh": "抄送名单里潜伏半年的邮箱可以冒充客户发指令；客户多付的钱绝不能凭一封邮件代付出去。"
+  },
+  "lossUsd": null,
+  "text": "1.收到这条whatsapp 信息，千万不要点链接；\n2.是不是很熟悉的开头？别怀疑，就是缅北的；\n3.多看邮件那些抄送的人，一个标点一个字母都不要大意，说不定会有大发现。\n这是个真实的案例：\n我客户多付了11W,我在邮件问他，为什么多付，客户说付错了，叫我不用退回去。\n几天后，我又收到客户邮件，叫我帮他的一个供应商付9W货款，并给了一个中国供应商的账户。\n我也没觉异常，直接写了付款申请书，打款。\n又过了几天，我收到客户的新订单，客户说还要11万在我这，不需要给我打定金。\n我把水单发给客户，说帮他付了9W的货款，客户说他从来没有叫我付过款。\n我把邮件截图给客户看，客户说邮箱不是他的，我仔细看，那个邮件已经在我的邮件抄送名单中存在了6个多月，而且我一直没发现。",
+  "credibility": 0.788,
+  "kind": "story",
+  "startAt": "我客户多付了11W",
+  "cutAt": "我把水单发给客户",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/266218761/answer/1955762000287213114",
+   "author": "外贸菇凉",
+   "badge": "",
+   "votes": 33,
+   "authority": "4",
+   "time": 1759069997
+  }
+ },
+ {
+  "id": "zh-715054515",
+  "reef": "sanctions_funds",
+  "outcome": "loss",
+  "market": "RU",
+  "industry": "",
+  "signals": [
+   "sanctions_destination",
+   "disguise_destination",
+   "third_party_payer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Payments for sanctioned-country orders recalled by the bank and the account frozen",
+   "zh": "外贸人对于收制裁国家客户的款还是多注意"
+  },
+  "lesson": {
+   "en": "If any document shows the real destination, the bank can recall money already received and freeze the account. Routing through third countries does not remove that risk.",
+   "zh": "只要单据上出现真实目的国，银行可以召回已到账的款并冻结账户；走第三国汇款并不能消除风险。"
+  },
+  "lossUsd": null,
+  "text": "我回复他，我们账号目前还是正常使用的，问他是不是其他客户的款有猫腻？他说公安局那边没有明说，就很恼火，现在只能请律师去那边看什么情况，再协助解决。\n上次分享过我收俄款的方式，有人就说后期要提交报关单等资料的时候一样也是会出现目的地，如果被发现了，款还是会被要求原路退回的。\n其实这些操作后期都是货代那边搞定了，他们知道需要避免出现这个，所以会有他们的方法。比如去俄的货运是走铁路的，报关单上面或许会写目的国哈萨克斯坦或者其他。\n有客户跟业务员说，他们通过第三方国家汇款过来，只是给银行的单据不能出现俄字样。\n我有个客户第一次汇款的时候，在提交资料给银行时习惯性显示了他们国家的信息，款到了也立马给安排退了。\n也有人在出货后写了目的国信息的，虽然已经收了尾款，货也发了，后面只要被查到，一旦被发现这个货是到俄地区的，银行也不会经过你同意，会立即召回已经到账的款，直接冻结卡号。\n所以大家在做俄生意的时候，这些细节和注意事项一定要注意了，提前做好预防，如果是新客户，要反复交待他们。\n对于被制裁的国家，如果要做他们的生意，在资料和收款方面都是要提醒十二分精神。\n记得我和另外一个同行有同一个阿塞拜疆的客户，当时我们俩都用线上银行收了款。",
+  "credibility": 0.665,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/715054515",
+   "author": "外贸原力",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1723884814
+  }
+ },
+ {
+  "id": "zh-2032855664419190696",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "US",
+  "industry": "home",
+  "signals": [
+   "under_invoice"
+  ],
+  "safe": [],
+  "title": {
+   "en": "A forwarder's 'grey clearance' under-declared ten containers; US customs seized them",
+   "zh": "外贸老板血亏300万:我以为“灰清”是捷径,直到海关扣了我整柜货"
+  },
+  "lesson": {
+   "en": "Under-declaring value to save duty ended in seizure, a $280k penalty and three years of back duties. The saving was $80k.",
+   "zh": "为省关税低报货值，换来扣货、28万美金罚金和三年补税，而省下的只有8万美金。"
+  },
+  "lossUsd": 280000,
+  "text": "外贸老板血亏300万：我以为“灰清”是捷径，直到海关扣了我整柜货凌晨两点，深圳福永的货代仓库里，我盯着手机屏幕上的消息，手指止不住发抖——“货被美国海关扣了，涉嫌低报货值，罚金28万美金，还要补三年关税”。\n\n那一刻，我才明白，那些同行口中“能省一半关税”的“灰清”，从来不是捷径，是能把人拖进深渊的陷阱。\n\n我叫老周，做外贸五年，主营家居用品，客户大多在欧美。\n前两年行情好，靠着薄利多销，攒下了一点家底，开了个小工厂，雇了十几个工人。\n可从去年开始，关税一路飙升，我的利润被压得薄如纸片，有时候一个柜子忙下来，除去成本，几乎不赚钱。\n\n今年年初，我跟一个老客户谈成了一笔大订单，10个集装箱的家居摆件，发往美国洛杉矶。\n核算成本时，我犯了难——按照正规清关（行话叫“白清”），如实申报货值，要交20%的关税，光税费就要10万美金，这单几乎没利润可言。\n\n就在我愁眉不展的时候，一个货代朋友找到了我，神神秘秘地说：“周哥，别愁，我给你走‘灰清’，能省一大半税费。\n”\n我当时第一次听说“灰清”，连忙问他是什么意思。\n他解释说，“灰清”就是介于“白清”和“黑清”之间的一种清关方式，不算完全违法，但也不合规——简单说，就是把货值报低，或者把高税率的商品，报成低税率的品类，以此逃避高额关税，“之前义乌好多老板都这么做，查验率才2%，几乎不会被查到”。\n\n他给我算了一笔账：我这10个柜子，实际货值50万美金，要是走“灰清”，报10万美金就行，关税只需要2万美金，一下子能省8万美金，折合人民币50多万。\n\n50多万啊，对于当时利润微薄的我来说，诱惑力太大了。\n我犹豫了几天，想起同行们常说的“撑死胆大的，饿死胆小的”，又看着工厂里等着发工资的工人，最终还是动了心，答应了走“灰清”。\n\n货代拍着胸脯保证，万无一失，就算被查到，也能换个公司抬头重新清关，顶多花点小钱。\n我信了，把货物交给了他，还提前给客户承诺，30天内到货。\n\n前半个月，一切都很顺利，货物顺利装船，货代每天都给我发物流信息，说“一切正常，很快就能清关”。\n我还暗自庆幸，自己选对了路，甚至开始盘算着，下次订单还走“灰清”，多赚点钱。\n\n可就在货物到洛杉矶港口的第三天，意外来了。\n货代突然给我打电话，声音都在发抖：“周哥，坏了，货物被海关扣了！",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "我叫老周",
+  "cutAt": "可就在货物到洛杉矶港口的第三天",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2032855664419190696",
+   "author": "进口harry周",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1777450821
+  }
+ },
+ {
+  "id": "zh-574766808",
+  "reef": "tainted_funds",
+  "outcome": "loss",
+  "market": "EG",
+  "industry": "garments",
+  "signals": [
+   "rmb_private_account",
+   "third_party_payer",
+   "multiple_payers"
+  ],
+  "safe": [],
+  "title": {
+   "en": "An 'Egypt order' paid in RMB from several personal accounts; the money was fraud proceeds and the card was frozen",
+   "zh": "“我收了一笔22万元的货款,结果账户被冻,还差点被关进看守所!”外贸人到底要如何安全收款?"
+  },
+  "lesson": {
+   "en": "Payment in RMB from changing personal names is someone else's dirty money. The seller lost the funds and had all cards restricted for five years.",
+   "zh": "用不同个人名字付人民币货款，付来的是别人的赃款；钱被划扣，名下银行卡被限制五年。"
+  },
+  "lossUsd": 30000,
+  "text": "9月4号，A老板换了一个李四的账户名转给我8万，到9月10日，A老板又用回张三的账户把剩余的10万元给我了，货款付清以后，我就赶快把服装交给物流公司装柜清关送往埃及。\n9月15日，我一个老客户给我汇款的时候，发现无法支付，我这才发现，我的卡被冻结了\n我赶紧去银行询问情况，银行只给了重庆北碚分局的号码，让我自己去问，打了很多个电话找到了冻结的那个派出所，警官说上一笔22万的钱涉嫌诈骗，所以冻结了我的账户。\n电话里还说，如果我无法证实这笔钱是自己真实出售货物所收取的货款，不仅钱会直接被划扣，甚至人都可能会因为涉嫌犯罪被拘留，我可能还会被关押在外地看守所，因为这种案件，基本都是外地办案。\n现在快一个月过去了，期间我还飞了重庆提交了证据，虽然不用被拘留了，但是钱是大概率拿不回来了，而且我名下的四大行的卡最近都被限制了非柜面交易……客户经理回复说，是因为我有卡涉案，导致银行系统联行后发现，限制了名下的卡5年内非柜面交易。\n我是真不知道该怎么办了，这年头好不容易出了笔单，还没来及高兴，结果飞来这么大一个横祸……\n22万款项背后的交易链揭秘\n上文中的外贸人表面看不过是收了笔款，然而这笔22万款项的背后却是这样的 \nA老板半年前就买了一大批银行卡，其中有一张是张三名下的，一直存放着A老板公司赚回来的黑心钱。\n9月1日A老板收到埃及客户的订单时，就用张三的这张卡转了4万；\n9月4日，A老板的网赌部，有个叫李四的想在app内充值8万，A老板就指示李四打到上文外贸人的账户；\n9月10日，约定的最后时间到了，A老板再将剩余的钱结算完。\n外贸人以为22万是埃及客户给他的货款。但其实，第一笔4万是黑钱，第二笔8万是赌资，第三笔10万也是黑钱。\n所以就回到了文章最开头说的，明明是自己的货款，为什么直接冻结了资金，因为涉嫌犯罪！\n总的来说，就是这些收款账户涉及“非法资金”流入，导致账户被冻结或关停。而这些“非法资金”大多数都属于受害人被诈骗后进行的汇款，有的诈骗分子同时还会伪装成国外买家物色外贸企业的账户协助其进行洗钱。\n如何注意和规避冻结风险？\n外贸企业很多时候无法判断地下钱庄或者第三方机构给自己国内银行账户转入的资金，背后是否有涉及到其他非法交易的问题。结果就是，一层层查下来，企业往往成为了监管机构的重点关注对象，银行账户开一个被关停一个，账户资金被冻结，并最终可能导致公司及股东董事的征信出现问题。",
+  "credibility": 0.675,
+  "kind": "story",
+  "cutAt": "9月15日",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/574766808",
+   "author": "",
+   "badge": "",
+   "votes": 10,
+   "authority": "3",
+   "time": 1666076609
+  }
+ },
+ {
+  "id": "zh-368249181",
+  "reef": "tainted_funds",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "collect_and_forward",
+   "rmb_private_account"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Forwarded five transfers to the customer's 'classmates and suppliers'; account frozen by police in another province",
+   "zh": "外贸收款帮客户代付转账,账号被冻结"
+  },
+  "lesson": {
+   "en": "Passing a customer's money on to named individuals makes you part of the chain. The freeze comes from a police force far away and is slow to lift.",
+   "zh": "帮客户把钱转给他指定的人，你就成了资金链的一环；冻结来自外地警方，解冻极慢。"
+  },
+  "lossUsd": 28000,
+  "text": "之前有听讲过外贸同行银行卡被冻结，很不幸自己也中招了，应该是2021年2月初，之前客户一共向我转了5笔款，转过来时候，客户是叫我帮忙转下给他的同学，供应商，流水约20万左右，卡里没有钱了，但是被GA冻结了，查询过银行，冻结的单位是是吉林白城市GA，我在广东这边的，一开始打电话过去吉林那边，态度很恶劣的，不管三七二十一，就说我是涉嫌诈骗，必须当面才能澄清，也不告诉我是那笔资金出问题，我说我是做外贸的，帮客户代付款一下，事实也是客户委托转款，从事外贸很多年了，但是还是第一次遇到这种事，前两天本地GA叫我去一趟，去到JC说我的账号涉嫌赌博，但自问我自己也是一名良民，从来没有做过违法犯罪的事，刚开始跟客户SOHO，就不到这事 。",
+  "credibility": 0.553,
+  "kind": "story",
+  "startAt": "之前客户一共向我转了5笔款",
+  "cutAt": "卡里没有钱了",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/368249181",
+   "author": "",
+   "badge": "",
+   "votes": 1,
+   "authority": "2",
+   "time": 1619508888
+  }
+ },
+ {
+  "id": "zh-1991259629854924939",
+  "reef": "lc_refusal",
+  "outcome": "near_miss",
+  "market": "SA",
+  "industry": "cables",
+  "signals": [
+   "lc_soft_clause"
+  ],
+  "safe": [
+   "third_party_inspection",
+   "lc_confirmed"
+  ],
+  "title": {
+   "en": "Saudi cable order: 'inspection certificate signed by buyer's representative' replaced with third-party inspection",
+   "zh": "电缆外贸人血泪教训:中东 300 万订单,差点栽在信用证 “软条款” 里(附审单清单)"
+  },
+  "lesson": {
+   "en": "If the buyer has to sign a document before the bank pays, the buyer controls payment. Change it to SGS or BV inspection before producing anything.",
+   "zh": "银行付款前要买方签字的单据，等于付款权在买方手里；排产前就改成SGS或BV检验。"
+  },
+  "lossUsd": null,
+  "text": "别觉得信用证是 “银行担保” 就万事大吉，电缆行业有 3 个高频软条款，堪称 “回款杀手”：\n1.客检证陷阱条款举例：“Certificate of Inspection signed by authorized representative of buyer”坑：客户不签字，银行直接拒付，你连反驳的机会都没有。我的改法：改为 “由 SGS/ BV 等第三方机构出具检验证书”，或者 “客检证签字样本需在开证行备案”。案例：去年沙特电缆订单，我坚持加了 “第三方检验” 条款，客户虽然犹豫，但最终同意 —— 毕竟他也想顺利拿货。\n2.船期 / 目的港随通知条款举例：“Port of destination to be advised by buyer later”坑：客户迟迟不通知，你的货只能堆在仓库，延误交货还要赔违约金。我的改法：限定通知时间（如 “开证后 7 天内通知”），并约定 “若未按时通知，默认目的港为 XX”。\n3.单据一致性陷阱电缆行业特有：要求 “提单上的货物描述与商业发票完全一致，包括电缆型号、芯数、截面尺寸”坑：稍有疏漏（比如发票写 “XLPE 电缆”，提单写 “交联聚乙烯电缆”），就会被挑不符点。我的改法：在信用证中明确 “货物描述可使用统称，具体规格以商业发票为准”。\n二、 高风险市场电缆订单，结算方式这样组合才安全\n做电缆外贸，不同市场的结算策略天差地别，分享我验证过的 “保命组合”：\n・中东市场：30% 预付款 + 70% 保兑信用证理由：中东客户重关系，但也爱钻条款空子，保兑信用证相当于 “双重保险”，即使开证行倒闭，保兑行也会付款。附加项：要求客户提供银行保函，覆盖尾款风险。\n・拉美市场：中信保投保 + 远期信用证理由：拉美汇率波动大，部分国家外汇管制严，中信保能帮你兜底 “买家拒付”“政治风险”。实操：我司去年智利订单，就是靠中信保，在客户拖欠尾款时，顺利拿到了 90% 的赔偿。\n・非洲市场：50% 预付款 + 20% 尾款保函 + 30% 见提单副本付款理由：非洲很多小客户资金实力弱，高预付款能筛选优质客户，尾款保函则锁定回款。",
+  "credibility": 0.665,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1991259629854924939",
+   "author": "",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1767533565
+  }
+ },
+ {
+  "id": "zh-2075329998202976151-a",
+  "reef": "abandon_squeeze",
+  "outcome": "loss",
+  "market": "NA",
+  "industry": "",
+  "signals": [
+   "dp_da",
+   "goods_at_port_unpaid",
+   "discount_demand"
+  ],
+  "safe": [],
+  "title": {
+   "en": "D/P to North America: buyer stalled for two months, goods sold to a local agent at 60%",
+   "zh": "外贸收款踩过 5 万美金的坑后,我把付款方式彻底摸透了"
+  },
+  "lesson": {
+   "en": "Under D/P the buyer can simply wait while storage charges grow. Use it only with long-standing buyers and a loss you can afford.",
+   "zh": "D/P下客户可以一直拖，仓储费天天涨；只对合作多年的客户、且损失可承受时才用。"
+  },
+  "lossUsd": null,
+  "text": "费用也不低，开证、通知、改证、议付、邮寄费加起来占合同金额 0.5% 到 1.5%，小额单子摊下来极不划算。\n收到信用证头一桩事不是排产，是审证。逐字核对能不能满足，发现软条款立刻要求改证。重点盯三处：船期别卡死、金额币种别错、单据别要你开不出的证明。任一条够不着，及早让客户改，客户拒绝改证这单宁可不接。\n软条款特别阴险，比如 “须经买方代表检验合格才付款”” 需提供买方指定机构证书 ““装船期须经买方确认”，条条把主动权塞回买方手里。有企业被无限期拖到证过期，钱货两空。\nL/C 适合单笔五万美金以上的大单、中东非洲高风险国家、政府招标强制结汇的情况。\nD/P、D/A、OA 这三样，新手能避就避\nD/P 表面公平，客户不付款银行不放单，可他可以一直拖，仓储费天天涨。南京有企业 D/P 出货北美，客户拖了两个月，最后只能六折甩给当地代理商。部分港口每周仓储费超一百美金，拖不起。真要用 D/P，也只限合作超两年的老客户、付款记录没瑕疵、货值不超你能承受的亏损、目的国没有无单放货惯例。\nD/A 更狠。客户签个承兑承诺书就能拿单提货，约定 60 天后付款，这期间货权你一点控不了，到日子付不付全看客户脸色。实务中 D/A 极少用，只在对客户资信有绝对把握、金额可控时才值得碰。\nOA 本质就是赊账，买方收货后 30、60、90 天才付，全程无抵押。有公司走 90 天 OA，前两单准时付，第三单一百万美金直接拖欠，官司打了一年半没追回。中信保是 OA 唯一的兜底绳，没绳就别碰。\n就算客户是世界 500 强或上市公司、已经买了中信保、合作超五年，三个条件同时满足，OA 总额也不能超过年营收一成。踩过线立刻切回 30/70，这是红线。\n货权攥在手里，比什么都管用\n控制货权是底线。提单在手就是筹码在手，你管不了客户付不付，但能管他提不提得了货。\n落到具体动作上：T/T 收齐尾款才寄正本提单，这是硬规矩。L/C 和 D/P 靠银行控单，提单攥在银行手里客户取不了货。哪怕客户催得急，没见钱不动单。\n提单收货人栏别随便填，得和付款条款对应上。这些琐碎动作，真出事的时候每个都是护身符。\n客户要改付款方式，话术比硬刚管用\n客户说 “我们一向 OA 60 天”，别直接拒绝，先接住：”理解，咱们先小单 30⁄70 跑一轮，建立信任，后面量上来了再谈放宽。” 既守了底线又给了台阶，正经买家会接。\n反过来也要警惕，客户只要全额前付、订单却大得离谱，可能是骗子钓鱼或套产能，钱到手人消失的事不是没发生过。",
+  "credibility": 0.665,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2075329998202976151",
+   "author": "经验分享",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1787577605
+  }
+ },
+ {
+  "id": "zh-2075329998202976151-b",
+  "reef": "open_account_default",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "open_account",
+   "bait_small_orders",
+   "balance_overdue"
+  ],
+  "safe": [],
+  "title": {
+   "en": "90-day open account: two orders paid on time, the third of $1M was never paid",
+   "zh": "外贸收款踩过 5 万美金的坑后,我把付款方式彻底摸透了"
+  },
+  "lesson": {
+   "en": "Two punctual payments are not a credit history. Without credit insurance, open account is an unsecured loan.",
+   "zh": "前两单准时付款不等于信用；没有信保的赊销就是无抵押借款。"
+  },
+  "lossUsd": 1000000,
+  "text": "费用也不低，开证、通知、改证、议付、邮寄费加起来占合同金额 0.5% 到 1.5%，小额单子摊下来极不划算。\n收到信用证头一桩事不是排产，是审证。逐字核对能不能满足，发现软条款立刻要求改证。重点盯三处：船期别卡死、金额币种别错、单据别要你开不出的证明。任一条够不着，及早让客户改，客户拒绝改证这单宁可不接。\n软条款特别阴险，比如 “须经买方代表检验合格才付款”” 需提供买方指定机构证书 ““装船期须经买方确认”，条条把主动权塞回买方手里。有企业被无限期拖到证过期，钱货两空。\nL/C 适合单笔五万美金以上的大单、中东非洲高风险国家、政府招标强制结汇的情况。\nD/P、D/A、OA 这三样，新手能避就避\nD/P 表面公平，客户不付款银行不放单，可他可以一直拖，仓储费天天涨。南京有企业 D/P 出货北美，客户拖了两个月，最后只能六折甩给当地代理商。部分港口每周仓储费超一百美金，拖不起。真要用 D/P，也只限合作超两年的老客户、付款记录没瑕疵、货值不超你能承受的亏损、目的国没有无单放货惯例。\nD/A 更狠。客户签个承兑承诺书就能拿单提货，约定 60 天后付款，这期间货权你一点控不了，到日子付不付全看客户脸色。实务中 D/A 极少用，只在对客户资信有绝对把握、金额可控时才值得碰。\nOA 本质就是赊账，买方收货后 30、60、90 天才付，全程无抵押。有公司走 90 天 OA，前两单准时付，第三单一百万美金直接拖欠，官司打了一年半没追回。中信保是 OA 唯一的兜底绳，没绳就别碰。\n就算客户是世界 500 强或上市公司、已经买了中信保、合作超五年，三个条件同时满足，OA 总额也不能超过年营收一成。踩过线立刻切回 30/70，这是红线。\n货权攥在手里，比什么都管用\n控制货权是底线。提单在手就是筹码在手，你管不了客户付不付，但能管他提不提得了货。\n落到具体动作上：T/T 收齐尾款才寄正本提单，这是硬规矩。L/C 和 D/P 靠银行控单，提单攥在银行手里客户取不了货。哪怕客户催得急，没见钱不动单。\n提单收货人栏别随便填，得和付款条款对应上。这些琐碎动作，真出事的时候每个都是护身符。\n客户要改付款方式，话术比硬刚管用\n客户说 “我们一向 OA 60 天”，别直接拒绝，先接住：”理解，咱们先小单 30⁄70 跑一轮，建立信任，后面量上来了再谈放宽。” 既守了底线又给了台阶，正经买家会接。\n反过来也要警惕，客户只要全额前付、订单却大得离谱，可能是骗子钓鱼或套产能，钱到手人消失的事不是没发生过。",
+  "credibility": 0.665,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2075329998202976151",
+   "author": "经验分享",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1787577605
+  }
+ },
+ {
+  "id": "zh-2100148715696795759",
+  "reef": "lc_refusal",
+  "outcome": "dispute",
+  "market": "SG",
+  "industry": "electronics",
+  "signals": [
+   "lc_discrepancy_risk"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Shenzhen electronics firm refused payment because the bill of lading said 'upgraded model'",
+   "zh": "广东深圳信用证纠纷该怎么处理?专业律师普法支招维权避坑指南"
+  },
+  "lesson": {
+   "en": "Banks pay on documents, and three extra words gave the issuing bank a reason to refuse. Word every document exactly as the credit does.",
+   "zh": "银行只认单据，提单上多了“升级款”三个字就成了拒付理由；每份单据的措辞必须和信用证完全一致。"
+  },
+  "lossUsd": null,
+  "text": "深圳作为全国外贸进出口核心口岸，常年有大量跨境交易采用信用证结算模式，据公开司法数据显示，深圳法院每年受理的信用证纠纷案件占广东省同类案件总量的30%以上，这类纠纷涉及国际惯例、跨境规则、本地裁判标准多重维度，很多中小外贸企业容易踩中软条款、不符点拒付的坑，处理时需要结合深圳本地司法裁判逻辑，也可咨询本地深耕涉外商事领域的专业律师获取参考意见。\n深圳信用证纠纷常见类型与裁判规则\n司法实践中深圳法院受理的信用证纠纷主要分为三类：一是单证不符拒付纠纷，占比约60%；二是信用证软条款欺诈纠纷，占比约25%；三是信用证项下担保纠纷，占比约15%。法律适用层面，国内案件优先适用《最高人民法院关于审理信用证纠纷案件若干问题的规定》，涉外案件优先尊重当事人约定的适用规则，无约定的可参考《跟单信用证统一惯例》（UCP600）等国际惯例裁判。 实务常见场景：深圳南山某跨境电子企业（化名A公司）2023年和新加坡某采购商签订2100万人民币的元器件供货合同，约定用不可撤销信用证结算，新加坡开证行以提单上的货物描述多了“升级款”三个字为由拒付，A公司最初以为是自身单据问题打算协商降价，后续经专业核实该不符点属于不影响交易实质的微小瑕疵，深圳法院审理认定该拒付理由不成立。\n信用证纠纷管辖与举证注意事项\n很多深圳外贸企业遇到信用证纠纷时不知道该向哪个法院起诉，也不清楚需要准备哪些证据。根据我国民事诉讼法及信用证纠纷相关司法解释，若被告住所地、合同履行地或者信用证支付行为发生在深圳的，可由深圳具有涉外管辖权的法院（包括深圳前海合作区人民法院、深圳市中级人民法院）管辖。举证方面需要提交的核心材料包括：信用证正式文本、全套交单单据、银行出具的拒付通知、基础贸易合同、双方沟通记录等。\n信用证欺诈的法定认定标准\n不少企业只要遇到银行拒付就主张对方构成信用证欺诈，实际上我国法律对信用证欺诈的认定门槛较高，仅以下三类情形可认定为欺诈：一是受益人伪造全套单据，二是受益人提交的单据与实际货物完全不符，三是受益人明知没有真实交易基础仍然提交单据兑付。\n需要注意的是，信用证具有独立于基础交易的属性，仅以货物质量瑕疵、交付延迟等基础合同纠纷为由主张信用证欺诈的，法院通常不予支持。\n 实务常见场景：深圳龙岗某家具出口企业（化名B公司）2022年遭遇香港开证行拒付，开证行主张B公司交付的家具甲醛超标属于欺诈，深圳前海法院审理认为货物质量问题属于基础贸易合同纠纷范畴，不影响信用证的独立性，开证行不能以此为由拒付。",
+  "credibility": 0.756,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2100148715696795759",
+   "author": "",
+   "badge": "",
+   "votes": 1,
+   "authority": "4",
+   "time": 1793494510
+  }
+ },
+ {
+  "id": "zh-1919083826937848353",
+  "reef": "open_account_default",
+  "outcome": "near_miss",
+  "market": "US",
+  "industry": "appliances",
+  "signals": [
+   "open_account",
+   "balance_overdue",
+   "buyer_silent"
+  ],
+  "safe": [
+   "credit_insurance"
+  ],
+  "title": {
+   "en": "OA 120 days to a US buyer, $2.49M unpaid; an informal discount offer complicated the insurance claim",
+   "zh": "一句“打折”,货款难讨"
+  },
+  "lesson": {
+   "en": "Offering and then withdrawing a discount by email made part of the debt disputed, and the insurer held that part back. Keep the amount owed unambiguous.",
+   "zh": "邮件里给了折扣又收回，让部分债权有争议，信保暂缓该部分赔付；应收金额必须清晰无争议。"
+  },
+  "lossUsd": 2490000,
+  "text": "在外贸实践中，出口企业为了快速开拓市场，往往会给予买方不同类型的折扣支持。本出于好意，但如果出口企业没在折扣约定和执行细节上做足“功课”，很可能会产生贸易纠纷，不利于对买方确立清晰无争议的应收账款贸易债权。\n今天我们就来聊聊一宗售后折扣纠纷的理赔案例。\nA公司是国内某家电制造商，与美国B买方签订销售合同，约定支付条件为OA120天。2023年4月至5月，A公司向B买方陆续出口了多批洗碗机，价值共计249万美元。2023年8月，B买方未按期支付货款，A公司遂向中国信保报损及索赔，并委托调查追讨。\n收到委托后，中国信保马上委托海外律师事务所介入调查追讨，但B买方一直故意躲避，未正面确认债务金额，也无任何还款进展。\n经中国信保对本案贸易单证和往来函电逐一梳理后发现：\n2023年10月，A公司向B买方发出邮件，表示可给予B买方5万美元的折扣，B买方回邮表示收悉，并承诺将尽快安排支付剩余货款。\n2023年11月，A公司向B买方又发出邮件，表示不再给予B买方前述5万美元的折扣，但未说明具体理由，B公司表示不同意。\n鉴于买卖双方就该5万美元的折扣金额存在争议，中国信保先行对案件债权金额清晰部分进行了快速定损核赔，该5万美元，需待买卖双方解决纠纷后，中国信保再行综合判定保险责任。",
+  "credibility": 0.665,
+  "kind": "story",
+  "startAt": "A公司是国内某家电制造商",
+  "cutAt": "2023年8月,B买方未按期支付货款",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1919083826937848353",
+   "author": "贸易那点事儿",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1750325294
+  }
+ },
+ {
+  "id": "zh-2081290516021375746",
+  "reef": "abandon_squeeze",
+  "outcome": "near_miss",
+  "market": "",
+  "industry": "machinery",
+  "signals": [
+   "low_deposit",
+   "balance_against_copy",
+   "first_order",
+   "market_excuse",
+   "balance_overdue"
+  ],
+  "safe": [],
+  "title": {
+   "en": "10% deposit, balance against the bill of lading: three months of chasing before the buyer paid",
+   "zh": "一个不专业的外贸人-----我赌赢了"
+  },
+  "lesson": {
+   "en": "With a 10% deposit the buyer loses almost nothing by waiting. The seller called it a gamble that happened to pay off.",
+   "zh": "定金只有10%，买方拖着几乎没有损失；当事人自己说这是一次赌赢了的冒险。"
+  },
+  "lossUsd": null,
+  "text": "本文写于2026年9月10日，对了是教师节，祝天下老师节日快乐。本文是日记一篇。\n一、我赌赢了\n今年3月底，之前认识的一个老外找我买设备，条件是定金10% + 见提单付尾款 。总金额大概是25万人民币。\n之前虽然认识他，但是从来没成交过，开发客户时候，他总是一拖再拖，从认识到下单的时间是10年，我都忘记了10年就认识他。关键是对于这个付款方式风险很大，因为他家在当地很有势力，总统大人都去他们工厂参观访问，万一不给我尾款怎么办 ？\n我和客户为了付款问题彻夜谈了三次，我前后找信息对比 考察了两周，最后决定冒险试一次，风险大概是10%左右。俗话说 富贵险中求，也在险中丢，求时十之一，丢时十之九。结果货物上船后 给客户提单草本，他就是不付尾款，说是他们国家的什么什么政策，让我等等。\n之后就开始长达三个多月的催款之路，想尽了各种理由，找出了各种办法，计算了各种退路，终于在八月底把尾款分两次给结清了，今天凌晨 客户告诉我 他已经把货物提出来了。",
+  "credibility": 0.758,
+  "kind": "story",
+  "startAt": "今年3月底",
+  "cutAt": "结果货物上船后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2081290516021375746",
+   "author": "",
+   "badge": "",
+   "votes": 3,
+   "authority": "4",
+   "time": 1789000045
+  }
+ },
+ {
+  "id": "zh-2092188790035051743",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "BR",
+  "industry": "agri",
+  "signals": [
+   "no_obl_destination",
+   "balance_overdue"
+  ],
+  "safe": [
+   "originals_held"
+  ],
+  "title": {
+   "en": "Three containers of garlic to Brazil delivered while all three original bills sat in the seller's drawer",
+   "zh": "收好正本就安全?40 万巴西货被提,单证齐全照样血亏"
+  },
+  "lesson": {
+   "en": "The carrier said Brazilian law hands cargo to the port authority and it loses control. The buyer had hinted that bills of lading 'work differently' there.",
+   "zh": "承运人称巴西法律要求货交港口当局、其无法控制；买方早就暗示过提单在当地“不太一样”。"
+  },
+  "lossUsd": 55000,
+  "text": "按合同约定，L公司应在货物到港前付清货款，但老杨每天查银行账户，一直没有收到付款。他嘴上没有说什么，心里开始不太踏实，每天早上到办公室第一件事就是刷新网银，余额始终没有变化。\n2020年12月28日，老杨登录承运人系统查询货物状态，系统显示三个集装箱已经全部“已交付”。\n他第一反应是系统状态显示有误，这种事情偶尔会发生。\n他马上联系货代，货代又去找荷兰公司核实。等了两天，对方回复：巴西法律规定货物到港后要交给港口当局，之后承运人无法控制货物。\n老杨听完回复，自己走到文件柜前拉开抽屉，三张正本提单整整齐齐码在那里，一张不少，印章、签名、箱号、船名航次全部都对得上。\n但货物已经被提走了，货款一分没有到账。\n老杨做了十几年农产品出口，头一回遇到这种情况。他后来回忆，当时觉得最荒谬的就是手里攥着全套正本提单，货却没了。\n这个道理怎么想都想不通。\n提单是物权凭证，有单就有货，这是国际贸易最基本的规则。但这个规则在巴西这笔业务上，被彻底推翻了。\n他想起前两年第一次跟巴西客户合作时，对方随口说过一句话：“提单这个东西在大多数国家管用，但在我们那边有时候不太一样。”\n他当时以为对方在客气地解释巴西清关复杂，没往深处想。现在回头看，那句话其实是个提醒，只是他当时没有意识到。\n2021年11月，老杨把荷兰公司告上青岛海事法院，索赔货款加运费、保险费合计393593.72元人民币，外加起诉之日起的利息。\n三个柜的大蒜，从收购、加工、包装、拖车、订舱、报关，每一个环节都在往里垫钱。四十多万的货值，对中小出口商来说，一票货出问题，上半年白干。\n老杨起诉的理由很简单：你跟我是运输合同关系，你签了提单给我，承诺凭单放货。现在货放了，单没回收，是你违约，你得赔。\n他选择告承运人而不是告巴西买方，因为买方在境外，诉讼成本高、执行难度大。承运人在中国有业务，法院能管得着，判决也能执行。这个选择事后证明是对的。\n#巴西无单放货 #外贸风险案例 #最高法判例 #出口风控\n不少外贸人都认为，正本提单锁进文件柜，货款就万无一失。如果你公司有拉美出口业务，建议转给老板、单证、业务同事都看一看。你做巴西出口时，会重点核查哪些风险点？\n如果本文对您有参考价值，欢迎点赞、关注、转发，您的支持也是我持续输出行业干货的动力。\n--------------------\n（第一章完）",
+  "credibility": 0.552,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2092188790035051743",
+   "author": "青木商研",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1791882389
+  }
+ },
+ {
+  "id": "zh-1953057556101587899",
+  "reef": "payment_diversion",
+  "outcome": "dispute",
+  "market": "AU",
+  "industry": "",
+  "signals": [
+   "account_change",
+   "email_anomaly",
+   "old_customer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Supplier's mailbox hacked after three clean payments; the buyer sent $20,000 to the scammer",
+   "zh": "MAGA, 马云该不该处理这2万美金?外贸信任需要依靠平台还是政府?反诈中心是否处理国内的邮件诈骗问题?结局出乎意料"
+  },
+  "lesson": {
+   "en": "When the hacked mailbox is yours, the buyer will hold you responsible. The dispute over who bears the loss can end the relationship.",
+   "zh": "被黑的是你的邮箱时，买方会认为责任在你；损失谁承担的争执足以毁掉合作。"
+  },
+  "lossUsd": 20000,
+  "text": "美国降息，确实让阿里巴巴的股票大涨了，MAGA是美国人自己的说法。\n我今天要说的是外贸诈骗的事情，有点郁闷上头，所以周日早早爬起来码字好好说一说。\n事情的结果及情况是这样的： 我的澳大利亚朋友在跟河北沧州一家阿里巴巴三星供应商交易过程中，前三笔预付款没任何问题，后面该供应商邮箱被黑，导致客户付了一笔20000美元给诈骗人员，目前供应商承认自己邮箱有问题被黑，虽然我代为交涉了几轮，但供应商根据自己的认知，认为主动权在手，付款不是通过信保的，所以平台不会管，坚持只赔一点意思一下，如果客户付尾款，就要自己处理货物。我最后协商到这2万美元货物对方只要分担一半就可以了，但他仍然无动于衷。朋友于是去找了阿里巴巴申诉，但目前平台没有任何回复。我咨询了阿里巴巴内部人士，如果没有高管介入，估计供应商客户经理是不会协助客户跟供应商沟通的，这个机制是有问题的。\n今天早上客户反过来安慰我了，感觉作为中国人有点难堪，我的同胞吃相有点难看。\n赚钱不容易，我真的知道，我一周上班六天，兢兢业业，早出晚归，我知道，我很知道。\n但有些钱，不是靠杀猪来赚的，君子有所为，有所不为。\nMaybe … but let’s see. Be good to know about Alibaba for the future. \nThank you so much for your help. I am sorry we haven’t had better success for your efforts as well.\n我目前在阿里国际站是有账户的，所以我没有瞎说，咨询的也是深圳大客户经理，更没有乱说。\n我的小人之心理解是如果阿里介入，那大家就没必要走信保了，这失去了阿里的商业价值，至于客户，阿里缺过客户吗？\n平台垄断之后，中国的制造企业每年拿真金白银纳贡，却拿不了什么流量，连国外的客户也每年争先恐后的参加中国的广交会，所以真的是官商双赢。\n大家都心知肚明，但无可奈何，只能去卷跨境电商了，还好垄断的是外国人，还装着讲规矩，\n马云该不该处理这2万美金，我一介平民，不认识他，估计提他就要被骂是骗流量，我不在乎。\n我在乎是我现在在做的外贸业务，做外贸的人越来越多，良莠不齐，中国越发达，信用反而变差了。\n马云做了阿里，实际上是给外贸打了样板，不能一边收着供应商的平台费，一边协助供应商用不正当手段赚钱。\n我顶多能做的提醒我众多国外客户，在阿里下单，前几笔最好走信保，平台的图片及资料很多都是假的，比AI还假。",
+  "credibility": 0.755,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1953057556101587899",
+   "author": "0123456789思维",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1758425323
+  }
+ },
+ {
+  "id": "zh-3498537158",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "BR",
+  "industry": "textiles",
+  "signals": [
+   "dp_da",
+   "no_obl_destination",
+   "house_bl"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Yarn to Brazil on D/P at sight with a forwarder's bill: cargo released without payment",
+   "zh": "进出口权的企业进出口代理业务?"
+  },
+  "lesson": {
+   "en": "D/P relies on the documents controlling the cargo. In Brazil they do not, so D/P gives no protection there.",
+   "zh": "D/P靠单据控货，而在巴西单据控不住货，所以D/P在当地没有保护作用。"
+  },
+  "lossUsd": 148658,
+  "text": "在外贸数据向好的同时，相关的贸易纠纷也持续发生。笔者承办的一起中国买家与中国货代公司纠纷案件也将于本月底开庭，趁此机会，笔者对目前公布的一些外贸领域典型案例进行梳理，分析其中的高发风险点，以期引导中方买家、卖家、货代、承运人注意规避相关风险。\n一、基本案情\n卖家：河北某纱线公司。\n买家：巴西Linhas Bonfio S/A。\n货代公司：深圳某国际货运代理公司。\n实际承运人：商船三井株式会社。\n合作方式：FOB新港。\n付款条件：D/P at sight。\n总价：148658.16美元。\n货物类别：纺织产品。\n河北卖家通过三份订单和销售确认书，向巴西买家合计销售148658.16美元的纺织产品，装货条件为FOB新港，付款方式为D/P at sight。合同确定后，河北卖家委托深圳货代公司安排海运，支付了运费、港杂费，深圳货代公司签发了3份无船承运人提单，载明：托运人为河北卖家，收货人、通知方为巴西买家。深圳货代公司进而委托商船三井株式会社负责货物的实际运输。货物到达巴西后，巴西买家在未提供提单正本的情况下提取了货物，未支付河北卖家货款。河北卖家钱货两空，沟通无果，遂向法院提起诉讼，要求深圳货代公司承担无单放货的违约责任。\n二、卖家主张\n深圳货代公司作为承运人，应承担无单放货的责任，包括货款、利息损失等。\n三、货代公司主张\n货物到达巴西海关后，按照当地规定货物交付给海关，深圳货代公司失去对货物的控制权，巴西买家直接向海关提货，不存在无单放货的行为，深圳货代公司不应承担卖家的损失责任。\n四、法院判决\n案件经过一审、二审，天津高院判决：深圳国际货代公司应赔偿河北卖家损失及货款利息，维持原判。\n五、案件点评\n本案争议焦点在于：深圳货代公司是否可以免责。",
+  "credibility": 0.665,
+  "kind": "story",
+  "startAt": "河北卖家通过三份订单",
+  "cutAt": "货物到达巴西后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/43353000/answer/3498537158",
+   "author": "索尔古德曼卢",
+   "badge": "律师执业证持证人",
+   "votes": 0,
+   "authority": "3",
+   "time": 1715700022
+  }
+ },
+ {
+  "id": "zh-2083140162738040959",
+  "reef": "release_without_payment",
+  "outcome": "near_miss",
+  "market": "AE",
+  "industry": "",
+  "signals": [
+   "telex_early",
+   "balance_overdue"
+  ],
+  "safe": [
+   "to_order_bl"
+  ],
+  "title": {
+   "en": "Two shipments to Dubai: the telex-released one was paid 50 days late, the to-order one on time",
+   "zh": "货放出去了款还没回:电放、海运单、指示提单,我按放货权排的序"
+  },
+  "lesson": {
+   "en": "Same buyer, same week: he paid promptly only for the cargo he could not collect without the bill. Judge each release method by who can stop the cargo.",
+   "zh": "同一个客户同一批货：只有不放单就提不走的那票他才按时付款。放货方式只看一条：谁能卡住货。"
+  },
+  "lossUsd": null,
+  "text": "先说一个我盯了很久才想明白的悬案。客户在迪拜，货两票一起走的，其中一票我按他要求做了电放，另一票为了防他拖着不付尾款，我把提单做成TO ORDER、发收货人指示抬头。结果电放那票，他凭一份提单复印件加保函就把货提走了，尾款拖到第五十天。指示提单那票他反倒老老实实付了，因为不放单他提不走。\n从那以后我对提单的看法变了。以前觉得“电放方便”，现在只认一个维度——这张纸在谁手里能卡住货。\n把三种放货方式按“发货人手里那点控制力”排个序，从强到弱：\n第一，指示提单（TO ORDER）。整套正本提单攥在你手里，你不背书、不寄单，目的港放不了货。这是唯一能真正拿捏的方式，但前提是你能控制整套三份正本，别有一票留在货代那边。\n第二，海运单（SEA WAYBILL）。它不是物权凭证，收货人不用凭单提货，但抬头写死了。适合老客户、集团内部调货，图快。它对货款没有任何保障，只是比电放多一层“抬头不可随意改”的确定性。\n第三，电放（TELEX RELEASE）。发货人发个放货电、给货代签个电放保函，目的港收货人就能提货。方便是真方便，风险也是真风险——你一旦发了电放，等于主动松手，尾款全凭对方自觉。\n这里我要说句不好听的：很多业务员把“客户催得急”当成改电放的理由，这是把回款风险往自己身上搬。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "客户在迪拜",
+  "cutAt": "结果电放那票",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2083140162738040959",
+   "author": "原产地证CO FE",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1789439333
+  }
+ },
+ {
+  "id": "zh-2099055772000859837",
+  "reef": "release_without_payment",
+  "outcome": "near_miss",
+  "market": "",
+  "industry": "machinery",
+  "signals": [
+   "telex_early",
+   "balance_overdue"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Salesperson telex-released before the balance arrived 'to help the customer'; four months to collect",
+   "zh": "北京外贸团队单证内训:把“纸面功夫”变成货权与回款的防线"
+  },
+  "lesson": {
+   "en": "Once the release instruction is sent, title is gone and all that remains is chasing. No release before the balance is in the account.",
+   "zh": "电放指令一发出货权就没了，只剩催款；尾款不到账绝不放单。"
+  },
+  "lossUsd": 200000,
+  "text": "北京一家做机电产品出口的企业，去年有一票货值二十多万美元的订单，货物按时上了船，提单也顺利签出。业务员为了“配合客户提货速度”，在尾款还没到账的情况下让货代做了电放。电放指令一发出去，货权就脱离了控制，客户提货后付款开始拖延，最后尾款追了将近四个月。单证员后来复盘时说了一句话：提单在手里的时候觉得就是一张纸，等它不在手里了，才知道那张纸是“房产证”。\n这个场景并不极端。外贸单证的问题往往不是“不会做”，而是不知道风险藏在哪一个勾选框、哪一个日期、哪一句信用证措辞里。针对北京外贸团队的单证实操短板，一天的集中训练如果只讲填制规范，收益有限；真正有价值的是把单证放回“货权、回款、合规”三个真实维度里去拆解。\n一、北京外贸团队的单证培训收益：从“会制单”到“会控单”\n很多北京外贸企业的单证岗并不缺基础操作能力，发票、箱单、报关单的格式早已烂熟于心。真正的损失来自那些“看起来做了”但方向错误的操作。一天的训练如果设计得当，最直接的收益是让团队在三个层面上发生转变。\n第一层：意识到单证是货权控制工具，不是行政手续。 正本提单、电放提单、海运单在法律属性上完全不同。正本提单是物权凭证，谁持有正本，谁就掌握提货主动权；电放则是发货人主动放弃正本，授权承运人放货给指定收货人；海运单甚至不是物权凭证，记名收货人凭身份证明即可提货。刘希洪老师在培训中反复强调一个铁律：电放只适用于两种情况——钱已全额到账，或者合作多年、知根知底的老客户。先收钱、再电放，顺序颠倒就是风险敞口。FOB条款下这个问题尤其尖锐，因为货代由买方指定，货代“听谁的”本身就是不确定项，无单放货的案例在FOB项下出现的频率远高于卖方控制运输的CIF或CFR。\n第二层：建立起“审证先于制单”的条件反射。\n 信用证被很多人默认为“最安全的收款方式”，但行业统计显示，全球信用证首次交单的不符点率长期在60%至70%之间。\n这意味着十笔信用证订单里有六七笔在第一次交单时就被银行挑出了问题。\n更隐蔽的风险是软条款：信用证里写着“检验证书须由买方指定人员签署”，或者“本证待买方取得进口许可证后生效”，付款的主动权实际上交回了买方手里。\n一天的训练不可能穷尽所有软条款类型，但可以让团队养成一个习惯：收到信用证的第一动作不是安排生产，而是逐条过“控制权清单”——哪些条款的满足条件掌握在自己手里，哪些掌握在买方或第三方手里，后者就是需要修改或加保兑的信号。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "北京一家做机电产品出口的企业",
+  "cutAt": "电放指令一发出去",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2099055772000859837",
+   "author": "北京世企联合co",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1793233971
+  }
+ },
+ {
+  "id": "zh-2071350698613150247",
+  "reef": "lc_refusal",
+  "outcome": "loss",
+  "market": "",
+  "industry": "metals",
+  "signals": [
+   "lc_soft_clause",
+   "lc_usance",
+   "lc_discrepancy_risk"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Copper under a 90-day letter of credit: 'acceptance certificate signed by the applicant's representative'",
+   "zh": "一笔被“软条款”吃掉的5000万:讲透大宗贸易的四个认知盲区"
+  },
+  "lesson": {
+   "en": "The buyer never signed the acceptance certificate, so the bank found a discrepancy and refused. The seller had glanced at the clause and thought it harmless.",
+   "zh": "买方拖着不签验收证明，银行即认定单证不符拒付；卖方当初扫了一眼觉得这条无伤大雅。"
+  },
+  "lossUsd": 7000000,
+  "text": "朋友去年栽在一单信用证上，金额不小，5000万。\n那单生意里，他是卖方。一单电解铜出口，合同签CIF，结算走90天远期信用证。货装船、交单议付，一路顺畅。可单据交到开证行，对方挑出一个“不符点”，拒付。\n根子出在信用证里一条看似无害的条款：要求受益人提交一份“由开证申请人授权代表签发的货物验收证明”。就这一条，把付款的主动权交到了买方手里。买方拖着不签，银行就有理由认定单证不符，拒付。\n这条款在圈子里有个名字，叫“软条款”。\n朋友复盘时说，签合同那天他扫了一眼信用证，觉得“验收证明”四个字无伤大雅，随手就签了。他那时没想明白一件事：信用证这东西，银行只认单据，不认货物。单据上的每一处措辞，都是钱。\n01\n信用证：银行只认单据，不认货物\n很多人做了多年贸易，始终没吃透信用证的三个特性：独立性、单据性、严格相符。\n独立性，指信用证独立于背后的贸易合同。货有没有问题、合同有没有纠纷，都不影响银行按信用证条款付款。\n单据性，说的是银行只凭单据办事，不碰货物本身。货是好是坏，银行不关心，它只看你交来的单据。\n严格相符最要命。单据表面的记载，必须和信用证条款严格一致，小到一个标点、一个拼写、一个日期，都可能构成“不符点”，给银行拒付的口实。\nUCP600 里写得很明白，银行只管单据，货物、服务、履约行为一概不碰。你签下的每一份信用证，说到底是一份“单据游戏规则”。软条款要命，在于它把规则的钥匙塞给了对方，你手里的单据，永远凑不齐“相符”这两个字。\n判断一单信用证能不能做，关键看单据链条能不能闭合，货值高低倒还在其次。\n02\n贸易术语：风险转移点，和费用承担点，是两回事\n还是拿朋友那单说。签的是CIF。做贸易的人里，不少人都没真正搞懂CIF这几个字母背后的意思，总以为CIF就是全程有人兜底，货送到手上才安心。\n按 Incoterms 2020，CIF 指成本、保险费加运费。卖方负责把货装上船，支付到目的港的运费和保险费，但货物的风险，在装运港货物装上船那一刻，就已经转移给买方了。\n风险和费用，在这里各管各的。货还在海上漂着，风险已经是别人的了。真在海上出了事，保险赔不赔、赔多少，看的是保险条款怎么签，跟“货还没到手”没半点关系。\n再把 FOB、CIF、DDP 摆在一起，差别更清楚：\nFOB，装运港船上交货，风险和费用都在装运港转移，最考验买方的物流能力；\nCIF，卖方多担运费和保险，风险却仍在装运港转移，最容易给人“全程保障”的错觉；",
+  "credibility": 0.665,
+  "kind": "story",
+  "startAt": "那单生意里",
+  "cutAt": "可单据交到开证行",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2071350698613150247",
+   "author": "",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1786628490
+  }
+ },
+ {
+  "id": "zh-2020436987694327293",
+  "reef": "lc_refusal",
+  "outcome": "loss",
+  "market": "TH",
+  "industry": "vehicles",
+  "signals": [
+   "lc_soft_clause"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Buses to Thailand: the credit required the buyer's receipt certificate and a registration confirmation",
+   "zh": "复盘去年10起信用证纠纷:哪些“软条款”最常被用来拒付?"
+  },
+  "lesson": {
+   "en": "A document only the buyer can issue was required for payment. When registration was delayed the buyer withheld it and the bank refused.",
+   "zh": "议付要提交只有买方才能出具的文件；挂牌延误后买方不出文件，银行拒付。"
+  },
+  "lossUsd": null,
+  "text": "这一案例的核心陷阱在于“交单地点”的设置。根据UCP600第6条，信用证必须规定可在其处兑用的银行。若中国的通知行未被指定为兑用银行，则仅承担通知义务，企业需将单据寄往开证行才算完成交单。而当交单地点设在进口商所在地，出口企业便承担了国际邮寄延误的全部风险。\n在实践中，一些长期处理外贸纠纷的律师团队，像徐宝同律师团队，在该领域有超过16年的实战经验，积累了丰富的应对技巧和经验。据其观察，此类案件的关键在于审证阶段——若发现交单地点为开证行所在国，应及时要求修改为受益人所在国银行兑用，否则一旦发生邮寄延误，信用证将形同废纸。\n二、买方签单陷阱：议付时提交进口方收货证明\n在另一典型案例中，中国出口商A公司向泰国B公司出口12台客车，信用证规定议付时须提交由B公司出具的收货证明及挂牌手续确认函。因泰国C公司办理挂牌手续延期，B公司拒绝出具第二批货物的挂牌确认函，议付行以“单单不符”为由拒付货款。\n这类条款的本质是将付款条件与买方的单方行为挂钩，完全背离了信用证的“独立性”原则。UCP600明确规定，银行处理的是单据，而非单据涉及的货物或履约行为。当信用证要求提交由买方出具或签署的文件时，卖方实际上丧失了议付的主动权——买方只需拖延签字，即可合法阻止付款。\n三、验货后付款条款：买方检验成付款前提\n山东某机械公司收到印度买方信用证，要求“PAYMENT SUBJECT TO BUYER'S INSPECTION CERTIFICATE”（付款需买方检验证明）。货物到港后买方以各种理由拖延验货，直至信用证过期失效。\n这类“验货条款”是信用证软条款中最具杀伤力的类型之一。买方通过控制检验环节，将银行信用降级为商业信用。一旦市场价格下跌或买方自身资金紧张，拖延检验便成为其“合法违约”的便捷通道。更隐蔽的做法是，信用证要求“检验证由申请人出具和签署并由受益人会签，其印鉴与开证行持有的记录相符”。这种条款不仅要求买方配合，还对签字格式提出苛刻要求，任何一个细节不符都可成为拒付理由。\n四、生效条件条款：信用证的“暂停键”\n在一则嵌套第三方银行付款承诺的案例中，孟加拉国I银行开立的信用证规定：信用证暂未生效，将在通知行收到T银行出具的承诺函后生效。这意味着，在T银行审批完成前，信用证始终处于“待激活”状态，卖方发货后若T银行延迟或拒绝出具承诺函，将面临货款两空的局面。\n这类“附条件生效”条款往往隐藏于信用证的特别指示中。",
+  "credibility": 0.665,
+  "kind": "story",
+  "startAt": "中国出口商A公司向泰国B公司出口12台客车",
+  "cutAt": "因泰国C公司",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2020436987694327293",
+   "author": "",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1774489757
+  }
+ },
+ {
+  "id": "zh-1906406331134501316",
+  "reef": "fake_buyer",
+  "outcome": "loss",
+  "market": "GB",
+  "industry": "machinery",
+  "signals": [
+   "advance_for_visitor",
+   "big_order_bait",
+   "slip_before_funds"
+  ],
+  "safe": [],
+  "title": {
+   "en": "'Purchasing manager' flying in to inspect the factory asked the seller to cover her hotel and flights",
+   "zh": "外贸人防骗手册:那些骗你货、骗你钱、还想骗你感情的套路"
+  },
+  "lesson": {
+   "en": "Itineraries, airport videos and selfies cost nothing to fake. A buyer who needs the seller to pay travel costs is not a buyer.",
+   "zh": "行程单、机场视频、自拍都能造假；需要卖方垫付差旅费的客户不是客户。"
+  },
+  "lossUsd": 1200,
+  "text": "做外贸久了你就会发现：\n下单不难，收款最难；客户不少，骗子更多。\n这年头，装得像样的骗子太多了——\n有人伪装“英企老板”骗你打款垫付，有人冒充大公司下大单骗你发货，有人只花几十块买个假水单让你货款两空。\n这篇文章不讲理论，讲真事。\n12种最常见外贸骗局，案例拆解+应对建议，看完你可能会后背发凉，但也一定会更清醒。\n 01｜“考察订单”骗局：免费来华？你来接人？\n关键词：假客户、假老板、假水单、真要钱\n案例如下：\n一个号称英国采购经理的“Evelyn Miller”，下了几十台封口机的订单，说她老板已经收了客户定金，要来中国考察工厂。她提前发了行程单、机场视频、自拍照——一切都很“真实”。\n结果呢？\n她在“北京机场”说银行卡刷不了，要我先帮她付酒店费和机票，3300元支付宝扫码。后来又来一波操作：理发、购物，还要我继续垫5000元，说她老板会打美金给我。我起初还真信了，直到我收到一张银行扣款截图……才知道那根本是用我老板卡做的在线支付！差点全军覆没。\n教训：\n・看似顺利的订单，背后可能就是一个连环局；\n・发视频≠本人到场，行程单≠真实身份；\n・凡是要求“先帮付”“后补偿”的一律警惕。\n 02｜“代付款”骗局：客户多打钱，还让你转账？\n关键词：洗钱、代付款、资金冻结\n表面看起来很美：\n客户打来一大笔美金，多说是“打错了”，拜托你把多余部分帮他转给他在中国的“另外一个供应商”。\n你一想，既然收到了钱，还能拿个小佣金，赚了。\n可过几天公安电话来了：这笔钱是从境外诈骗受害者账户转出的，现在你成了洗钱通道，“账户冻结”，甚至可能追刑责。\n一句话：你不是收钱，你是“出租了你的账户”。\n 03｜“老客户追加单”骗局：前面几单都没问题，但你还是被套了！\n关键词：D/P付款、货到付款、习惯性打折\n这一招最适合演“双簧”。\n骗子前几单付款都很爽快，搞得你特别信任他。等你发了几柜货、前面的款还没收齐，他突然说“产品不合格，要打个折”。\n你一想，前面有几个柜在港口，几个还在路上，再不打折他就不付了，滞港费你自己也扛不住……\n就这样，主动权完全交给了对方。\n 04｜“认证费”骗局：对方指定检测机构，还让你出钱？\n关键词：高门槛认证、检测单、骗资料\n这个套路多发生在东南亚、非洲、拉美，比如说客户要你提供“巴西质量证书”、“ANVISA认证”、“火灾等级检测”，还会说“费用我承担，先由你付，订单谈成就抵扣”。\n你去认证机构一查：\n要么这个机构根本不存在，要么是骗子的“托儿公司”，收费后直接消失。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "一个号称英国采购经理",
+  "cutAt": "结果呢?",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1906406331134501316",
+   "author": "",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1747302739
+  }
+ },
+ {
+  "id": "zh-2101624813274058957",
+  "reef": "open_account_default",
+  "outcome": "loss",
+  "market": "IR",
+  "industry": "furniture",
+  "signals": [
+   "sanctions_destination",
+   "low_deposit",
+   "balance_after_arrival",
+   "market_excuse",
+   "balance_overdue"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Iranian buyer: 20% upfront, balance 30 days after arrival, then eight months of 'the situation is bad'",
+   "zh": "伊朗客户拿时局当借口拖款8个月,9.6万美金欠款如何推进回款"
+  },
+  "lesson": {
+   "en": "'The situation' is sometimes real and always free to say. The buyer signed a letter admitting the debt and still did not pay.",
+   "zh": "“局势不好”有时是事实，但说出来没有任何成本；对方盖章承认欠款，依然不付。"
+  },
+  "lossUsd": 96581,
+  "text": "做中东、受特殊结算管制市场的外贸人，大概率听过一句话：现在局势不好，外汇拿不出来，钱付不了。 很多时候，这句话是客观现实，很多时候，它只是一个没有成本的拖延借口。浙江这家家具企业踩中的坑，非常有代表性。\n先还原完整案情： 浙江家具企业和伊朗贸易商初次合作，第一单5个柜子虽然付款慢，但是最终收齐货款。后面客户来国内参展，双方老板当面谈好新订单：预付20%，尾款货抵港之后30天结清。 货顺利到港，尾款迟迟不到账。客户一开始说是美伊冲突生意差，等到外部局势缓和，依旧不停找理由拖。对方很“稳妥”，出具了盖章的未付款函，白纸黑字认这笔欠款，但是就是不打款。企业自己来回沟通8个月，96581美元始终没能收回。\n拿到这个案子之后，核心研判逻辑其实很简单，三个维度：证据、主体能力、外部环境。 证据端没有瑕疵，没有质量纠纷，盖章确认函锁死债务；主体端，这家伊朗公司还在正常做生意，不是失联倒闭；环境端，伊朗确实有外汇管控、美元额度紧张，但是同行客户可以走替代通道付款。 结论很明确：客户不是付不出，是不想优先付这笔。属于典型认账拖款客户。 这类客户，单纯靠外贸销售反复发邮件、线上催款基本很难见效，需要组合动作：属地律师介入、线下面谈、把口头协商变成带违约条款的书面分期方案。\n整个回款分为三步，每一步都对应一个风控逻辑： 第一步面谈，核心目的不是立刻要钱，是戳破借口，摸清底线。线上沟通客户永远可以用各种理由搪塞，线下见面，对方很难无限度模糊回应。这次面谈客户总经理在境外，没能到场，但商务负责人的态度明显松动，不再一口咬定完全没有付款能力。\n第二步发正式催告函，建立规则感。\n商务函件可以被无视，但属地律师出具的催告文件，对方会认真评估后续风险。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "浙江家具企业和伊朗贸易商初次合作",
+  "cutAt": "货顺利到港,尾款迟迟不到账",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2101624813274058957",
+   "author": "盐汽水外贸日记",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1793846424
+  }
+ },
+ {
+  "id": "zh-1947260657050297266",
+  "reef": "abandon_squeeze",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "custom_goods",
+   "old_customer",
+   "market_excuse",
+   "discount_demand"
+  ],
+  "safe": [
+   "deposit_30"
+  ],
+  "title": {
+   "en": "Custom-moulded goods finished, then the old customer said 'our market plan changed'",
+   "zh": "近期真实案例:老外贸的多年利润,被老客户一把坑完了"
+  },
+  "lesson": {
+   "en": "Custom goods cannot be resold, so a 30% deposit does not cover the risk. The seller had to give a 20% discount to get them taken.",
+   "zh": "定制品无法转卖，30%预付款覆盖不了风险；最后让价20%客户才肯收货。"
+  },
+  "lossUsd": null,
+  "text": "“他也算是把多年来积累的信任变现了”，James苦笑。\n现在，一旦决定转行、退出市场或转投其他行业，临走前坑供应商最后一笔，已经成了一些黑心国外买家的普遍做法。\n此外，“滚动式拖欠货款”的案例也时有发生，货款越积越多，最后只剩供应商悔不当初。\n二、你以为是大饼，其实藏毒\n“我一直本本分分做生意，没想到被老客户上了一课。”Eric的这个订单比较复杂，要求独家开模定制。\n前期一切都很正常，只是在老客户的要求下，只收了30%预付款。Eric打样、修改、生产。货做好了，他拍了照片和视频，并通知客户支付尾款。\n但是，买家竟然反悔了，“市场计划有变，只能弃货。”\n货物全是特殊定制品，预付款完全无法覆盖成本，发货不给钱可以走信保，这都不发货，谁来承担损失？\n预付款比例没收够，Eric只能被迫吞下苦果，以20%的折扣，好不容易才让客户接受了商品。\n事实上，Eric已经算是幸运儿了。同样的招数，亏了不少的供应商，比比皆是。\n三、警惕每一次小让步\n外贸人要警惕温水煮青蛙：\n合作头两年，规矩分明。30%定金，70%见提单副本付款，雷打不动。\n第三年，客户第一次开口：“这次资金有点紧，尾款能不能晚两周付？”你想着是老客户，答应了。\n第四年，他又说：“30%定金有点高，最近订单多，20%行不行？”你算了算成本，勉强还能承受，又答应了。\n后来，“见提单副本付款”变成了“货到港30天付款”。客户说：“现在大家都是这样操作的，这是行业惯例。”\n你心里打鼓，但看着过往几年的订单记录，还是签了字。\n你不知道的是，你已经走上了一条下坡路。慢慢的，你变得无比被动。\n哪怕你很幸运，客户不是前两个案例里的坏人，还是能如期付款。\n但是，客户通过一次次“试探”，将库存、资金、汇率等风险，完美地全部转嫁给了你。\n越是老客户，越要守住底线。\n四、怎么避免被老客户坑？\n每次发生这样的事，评论区都有伙伴哀其不幸、怒其不争：\n“市场就是被这些不要订金的人做烂的”“自己卷自己，活该”“放账的最终结局就是丢了客户又丢了钱”……",
+  "credibility": 0.759,
+  "kind": "story",
+  "startAt": "Eric的这个订单比较复杂",
+  "cutAt": "但是,买家竟然反悔了",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1947260657050297266",
+   "author": "",
+   "badge": "",
+   "votes": 4,
+   "authority": "4",
+   "time": 1757049996
+  }
+ },
+ {
+  "id": "zh-2028493299535626744",
+  "reef": "balance_withheld",
+  "outcome": "dispute",
+  "market": "PH",
+  "industry": "electronics",
+  "signals": [
+   "balance_after_arrival",
+   "quality_claim",
+   "discount_demand",
+   "first_order"
+  ],
+  "safe": [
+   "deposit_30",
+   "signed_contract"
+  ],
+  "title": {
+   "en": "Dongguan wearables to the Philippines: 70% due 30 days after pickup, then 'quality issues' and a demand for half",
+   "zh": "广交会相识的菲律宾客户,提货后翻脸不认账——最后却主动求和解?"
+  },
+  "lesson": {
+   "en": "The contract set a seven-day window for written objections, which the buyer missed. That clause is what turned the dispute in the seller's favour.",
+   "zh": "合同约定提货后7日内书面提出异议，买方逾期未提；正是这一条让纠纷转向对卖方有利。"
+  },
+  "lossUsd": 88200,
+  "text": "案情简介\n债权方：东莞某电子有限公司\n债务方：菲律宾某公司\n拖欠金额：88200美元\n拖欠时长：1年\n双方在广交会相识，经过几轮洽谈菲律宾公司决定从东莞公司采购一批价值12.6万美元的智能穿戴设备。交易方式约定为30%预付款作为定金，70%提货验收后30天内支付，并标明检验标准以双方封样的样品为准，菲律宾公司应在提货后7日内完成检验并书面提出异议，逾期未提出异议的视为产品合格。\n东莞公司认为，30%定金能够覆盖大部分生产成本，而“提货后检验再付尾款”是菲律宾电子分销行业的常见做法，能够打消买方对产品质量的后顾之忧。\n收到定金后，东莞公司如约发货，不料菲律宾公司提货后迟迟未出具任何检验报告。\n30天付款期限届满后，东莞公司催促支付70%尾款，对方却以“产品存在质量问题需要进一步检测”、“终端客户反馈有瑕疵”为由拒绝付款，并单方面要求将尾款打折至50%。此后，菲律宾负责人开始拒接电话、已读不回。\n东莞公司无计可施，遂找到专业机构协助处理。\n案件评估\n我司接到咨询后，立即梳理债权资料，并对债务企业进行了初步调查，根据得到的信息出具了一份《案件评估报告》：\n（1）该案债权资料相对齐全，虽然双方就产品质量存在争议，但是由于债务方未在合同约定的时间内提供出异议，依法应视为产品合格。\n（2）债务企业主营电子产品分销，经营状况正常，完全具备还款能力。其拖欠行为属于典型的 “提货后杀价”——利用货物已在手、卖方远在中国的距离劣势，以模糊的“质量问题”为由要求打折，是菲律宾市场中常见的恶意拖欠手法。\n（3）该案逾期1年，虽然在诉讼时效内，但时间较长，存在一定的难度。\n催收结果\n第一阶段：专业律师函 + 合同条款锁定\n催收律师依法给债务方邮寄了一封催款函，并在函件中标明：根据合同约定，债务方已在提货后7日内未提出任何书面质量异议，依法视为产品合格，其现以“质量问题”为由拒付不成立。\n同时要求债务方在7天内支付88200美元欠款，否则将启动以下措施：\n（1） 向菲律宾信用信息局（CIBI） 及东南亚信用管理局（CRIF）提交负面违约记录；\n（2）按合同约定每日加收0.1%的逾期违约金；\n（3）保留向菲律宾贸工部（DTI）投诉其不正当商业行为的权利。\n第二阶段：供应链源头施压\n催收律师通过当地电子产品商会渠道，向债务方的主要上游供应商（包括多家中国出口商在马尼拉的代理）发送匿名信用风险提示，内容为：“温馨提示：某进口商近期在提货后未在约定期限内提出质量异议，却以质量问题为由拒不支付尾款，建议合作时严格约定异议期并采用全款预付或信用证方式。",
+  "credibility": 0.554,
+  "kind": "story",
+  "startAt": "双方在广交会相识",
+  "cutAt": "收到定金后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2028493299535626744",
+   "author": "oliver外贸日记",
+   "badge": "",
+   "votes": 2,
+   "authority": "2",
+   "time": 1776820943
+  }
+ },
+ {
+  "id": "zh-2100877160504468502",
+  "reef": "payment_diversion",
+  "outcome": "loss",
+  "market": "",
+  "industry": "sanitary",
+  "signals": [
+   "lookalike_email",
+   "account_change"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Email identical to a two-year customer except one letter in the domain; finance paid without phoning",
+   "zh": "企业邮箱被钓鱼攻击损失87万:一次外贸公司的真实教训与自查清单"
+  },
+  "lesson": {
+   "en": "Finance checked the email's content and nothing else. A single phone call would have caught it.",
+   "zh": "财务只核对了邮件内容，没有打电话；一个电话就能识破。"
+  },
+  "lossUsd": 120000,
+  "text": "厦门一家做卫浴出口的外贸公司，去年就经历过一次教科书式的教训。\n业务员小林收到一封“客户”的邮件——发件人名字、头像、签名和合作了两年的老客户一模一样，只有邮箱后缀差了一个字母。\n对方说收款账户变更，要求把一笔尾款打到新账户。\n\n\n财务按流程核对了邮件内容，没打电话核实，款打了出去。\n\n\n等真正的客户问“货款怎么还没到”，才发现钱进了骗子的账户。\n这单货值加上违约金、空运赶期的额外成本，损失接近 87 万。\n\n\n复盘时发现两个致命漏洞：\n\n第一，公司邮箱用的是免费个人邮箱，没有企业域名的统一管理，谁也说不清哪封邮件是真的、哪封是仿冒的；\n\n第二，客户往来邮件散落在各个员工私人邮箱里，离职一个人，客户资料就少一批，出了事连证据都调不出来。\n\n\n后来他们做了两件事：给全员开通了以公司域名为后缀的企业邮箱，所有对外邮件统一出口、统一归档；同时开启了邮件安全网关，仿冒域名的邮件在网关层直接被拦截标记。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "业务员小林收到一封",
+  "cutAt": "财务按流程核对了邮件内容",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2100877160504468502",
+   "author": "软件服务器专家",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1793670148
+  }
+ },
+ {
+  "id": "zh-1933840529545750226",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "LATAM",
+  "industry": "",
+  "signals": [
+   "dp_da",
+   "open_account"
+  ],
+  "safe": [],
+  "title": {
+   "en": "D/P 120 days to South America: the collecting bank released documents on acceptance 'by local practice'",
+   "zh": "国际贸易托收的实务案例"
+  },
+  "lesson": {
+   "en": "Usance D/P was treated locally as D/A. The buyer took the goods, then went bankrupt.",
+   "zh": "远期D/P在当地被当作D/A处理，买方承兑后提货，随后破产。"
+  },
+  "lossUsd": 180000,
+  "text": "国际贸易托收的实务案例\n 国际贸易托收的实务案例\n 某年2月，我国甲公司与南美洲乙公司签订了价值18万美元的出口合同，支付方式为D/P 120 days after sight。\n 甲公司委托我国C银行寄出单据后，直到当年8月仍未收到款项。随后，C银行应甲公司要求指示南美D代收行退单，但D回电称：“根据南美银行业的习惯做法，单据已凭进口商乙公司承兑放单。”\n 虽经多方努力，但进口商乙公司仍以种种理由拖延付款。\n同时，我国C银行一再强调D银行错误放单，造成出口商钱货损失，要求D代收行付款，但D代收行仅以“按本地银行习惯放单，不存在错误”应对。\n10月，D代收行告知中国C银行进口商乙已经宣布破产，并随附法院破产通知书，致使甲公司最终钱货两空。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "某年2月",
+  "cutAt": "甲公司委托我国C银行寄出单据后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1933840529545750226",
+   "author": "财税能量站",
+   "badge": "CPA 注册会计师资格证持证人",
+   "votes": 0,
+   "authority": "2",
+   "time": 1753843515
+  }
+ },
+ {
+  "id": "zh-2103515134589145848",
+  "reef": "fake_payment",
+  "outcome": "loss",
+  "market": "",
+  "industry": "furniture",
+  "signals": [
+   "overpay_refund",
+   "slip_before_funds",
+   "first_order"
+  ],
+  "safe": [],
+  "title": {
+   "en": "New buyer 'overpaid' and asked for the excess back; the transfer screenshot was fake",
+   "zh": "做外贸的老板注意啦,一定要警惕哪些外贸骗局?"
+  },
+  "lesson": {
+   "en": "A screenshot is not money. Refund nothing until the bank confirms the funds are in the account.",
+   "zh": "截图不是钱；银行确认到账之前，一分钱都不要退。"
+  },
+  "lossUsd": null,
+  "text": "下面给大家分享几个真实案例：\n案例一：\n东阳的商户沈先生（化名）经营家具生意，平时会在微信视频号发布产品宣传内容。前几天，一名陌生用户在沈先生视频的评论区留言，咨询家具采购事宜，随后该用户添加沈先生为好友，自称是商贸公司人员，经过详细沟通规格与报价，双方很快敲定了采购订单。\n在洽谈过程中，对方提出了一个“额外要求”：称自己办理外汇转账流程烦琐，打算多打一笔资金给沈先生，希望沈先生收到后，帮忙将多出的部分转回给他本人。沈先生未多加防备，便同意了帮忙转款的请求。接着，对方发来了一张大额转账成功的截图，告知沈先生款项已汇出。沈先生信以为真，没有向银行核实资金真实到账状态，就直接按照约定扣除订单货款，将多余的资金转到了对方指定的银行账户。\n转账完成后，沈先生再次核对账户，猛然发现对方声称汇来的那笔大额资金，实际上根本没有到账。当沈先生立刻尝试联系这名“客商”时，发现对方已彻底失联。此时，沈先生才幡然醒悟，自己遭遇了诈骗，蒙受了巨大的经济损失。\n案例二：\n前几天，东阳某外贸家具企业的视频号收到一条私信，对方自称是香港客商，要采购家具送给本地的妻子，并释放出后续还会继续复购的信号，显得诚意十足。双方谈妥订单与定金后，客商提出需用香港账户打款。财务便借用了朋友的香港账户。接着，对方发来一张转账截图，并特意反复叮嘱：这笔钱到账后的24小时之内千万不要动用，否则会触发银行风控。财务朋友的账户确实收到了银行发来的“账面到账”通知。\n紧接着，客商提出，扣除家具定金后，多出的那部分人民币希望帮忙转给他口中的“妻子”。\n财务见账户已显示“入账”，便答应代转。\n当天中午，对方以资金安全为由不停催促，财务未向银行核实真实的资金清算状态，便通过朋友的香港关联渠道，将余款转到了对方提供的银行卡中。",
+  "credibility": 0.757,
+  "kind": "story",
+  "startAt": "东阳的商户沈先生",
+  "cutAt": "转账完成后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/585278965/answer/2103515134589145848",
+   "author": "东阳公安",
+   "badge": "已认证机构号",
+   "votes": 2,
+   "authority": "4",
+   "time": 1794297089
+  }
+ },
+ {
+  "id": "zh-2045833379082409315",
+  "reef": "balance_withheld",
+  "outcome": "dispute",
+  "market": "EC",
+  "industry": "metals",
+  "signals": [
+   "balance_after_arrival",
+   "quality_claim",
+   "discount_demand",
+   "old_customer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Ecuador steel buyer wanted $70k off an $80k balance for 'delay' and 'defects' after using all the material",
+   "zh": "外贸客户不付尾款,应该怎么办?"
+  },
+  "lesson": {
+   "en": "The buyer had already used all the material, which undercuts a defect claim. Check the contract for what delay actually entitles him to.",
+   "zh": "材料已全部用完，质量异议自相矛盾；先回头查合同里延期到底约定了什么。"
+  },
+  "lossUsd": 80000,
+  "text": "直接贴一下留言：老师好。我是做钢材的，和厄瓜多尔客户合作两年多，去年底接了个订单，目前还剩8万美金尾款（货到付20%）。现在客户以“延期”为由要扣7万美金，又说“部分材料不合格但实际已经全部用掉了”，想把尾款完全赖掉。想请教您，这种情况下我该怎么应对？\n我直接说：这个客户是在耍无赖，但他留了两个漏洞，你可以利用。\n他的逻辑是这样的：\n用延期为由扣7万——这是主攻\n用材料不合格兜底——这是保险\n两个理由叠加，目标就是把8万尾款全部赖掉。但是他也知道，找不到合理的依据，所以先来个狮子大开口，要求扣掉7万，还愿意支付1万。\n但他在谈判中，提出要求的过程中犯了一个致命错误：材料已经全部用完了。\n这一点，其实是供应商整个反击的核心支点，后面重点展开。\n一、逐条拆解他的两个借口\n借口一：\"延期\"——扣7万美金\n第一，供应商必须马上回头查合同，比如客户的PO或者我方的PI，详细检查相应的索赔条款。\n1）合同里有没有写明延期罚款条款（Penalty Clause / Liquidated Damages）？\n2）如果有，罚款比例是多少？是否真的能支撑7万这个数字？\n3）如果没有这个条款，随意扣款有没有条款上的依据？\n第二，延期责任又没有明确的节点或者界限。\n1）延期是生产端的问题，还是货代/海关查验/海运/港口/清关的问题？\n2）有没有不可抗力（Force Majeure）的情形？\n3）当时有没有提前书面告知客户并得到确认？\n如果合同里没有明确的罚款条款，\"延期\"这个理由在法律上基本站不住脚。他最多可以主张实际损失，但要他自己举证损失了多少，因为谁提出问题就是谁来举证，而不是拍脑袋说扣7万，很多客户的确非常无赖且无耻，外贸人要警惕。\n借口二：\"部分材料不合格\"——但已全部用完\n这是他最大的漏洞，也是供应商最有力的反击点。\n在国际贸易中，有一个基本原则：货物一旦被使用，视为默认接受（Acceptance by Use）。\n如果货物真的有质量问题，正确的处理流程应该是：\n1）收货时提出异议，拒绝接收或签署保留意见；\n2）发现质量问题后立即停止使用，保留实物证据；\n3）委托第三方机构出具质量检验报告；\n4）在合同约定的索赔期限内书面通知卖方。\n好比我去楼下超市买了一箱苹果，如果是烂的，我估计直接就拿去退货甚至索赔。我不可能过了三个月然后跑过去说，我几个月前买了一箱苹果，有部分是烂的，我都吃完了，现在我要提出索赔，这逻辑不成立。\n他一条都没做，反而把货全用完了，现在再回头说不合格，说延期，说品质不行，从而提出索赔，这在法律上叫自相矛盾。",
+  "credibility": 0.756,
+  "kind": "story",
+  "startAt": "我是做钢材的",
+  "cutAt": "现在客户以",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/56104097/answer/2045833379082409315",
+   "author": "毅冰",
+   "badge": "",
+   "votes": 1,
+   "authority": "4",
+   "time": 1780544687
+  }
+ },
+ {
+  "id": "zh-442131235",
+  "reef": "tainted_funds",
+  "outcome": "loss",
+  "market": "IR",
+  "industry": "materials",
+  "signals": [
+   "sanctions_destination",
+   "rmb_private_account",
+   "third_party_payer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Iranian order paid through domestic personal cards; two receiving cards frozen by police in two cities",
+   "zh": "链通解冻之---伊朗外贸解冻案"
+  },
+  "lesson": {
+   "en": "Where buyers cannot pay through the normal banking system, the money arrives through underground exchange and brings its history with it.",
+   "zh": "对方无法通过正规银行体系付款时，钱经地下换汇进来，也把它的来历一并带来。"
+  },
+  "lossUsd": 130000,
+  "text": "原创链通解冻团队北京链通律师事务所\n案例背景：\nL先生主要从事**材料销售，今年3月伊朗客户向其购买价款总额约数百万的材料。在确认订单收款后，L先生将全部货物由大连海关清关，经港口运输至买家。过了一段时间后，L先生发现自己用于该笔交易的两张收款卡都被山东两个不同的地市GA冻结，被冻前卡内资金有进有出，直至冻结时一张卡内剩余余额70多万；另一张卡内冻结余额20多万。\n因L先生长年从事外贸交易，交易对手方所在国多为伊朗、东南亚小国等受制裁或本身外汇管理规范不健全的地区，无法在正常的国际金融体系向其支付外币，一般都是对方会想办法支付到国内个人银行卡、再支付到L先生的账户。L先生经咨询很多做外贸的同行包括一些中小企业，在没有其他办法但又想生意开展下去，只得同意用个人卡来收取货款。\n委托律师：\n在这种不规范的结汇下，很多外贸商家都遇过账户被冻的情形。L先生自然也不例外，之前在南方地区也曾被冻过，都自己成功处理了；对解冻需要准备哪些材料、如何联系冻结机关等都不陌生，自行踏上了山东解冻之旅；可在多次提交材料和本人也来做过笔录的前提下，其账户仍迟迟未解封。相反，经催问后，被冻结机关明确告知账户里的大笔涉案额要被划扣掉的。此后，L先生又多次和警官协调未果，得到的答复始终是一样的。外贸生意人都不容易、都是辛苦钱，哪甘愿冒大笔资金要被划扣的风险呀，于是决心向专业人士求助，在10月中旬找到了链通解冻团队。\n律师介入：\n链通解冻团队介入后，因客户资金随时面临被划扣的风险，我们第一时间向L先生提供了需要准备的材料清单、梳理对照L先生之前给警官已提交的书面材料进行分析汇总、并在了解理清基本信息后，与警官多次沟通案件意见。\n此外，了解到警官态度后，经团队分析研讨、快速拟制了法律意见及相关配套文件，及时向承办机关传递了整体的书面材料及法律意见。",
+  "credibility": 0.665,
+  "kind": "story",
+  "startAt": "L先生主要从事",
+  "cutAt": "过了一段时间后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/442131235",
+   "author": "北京链通律所",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1638843133
+  }
+ },
+ {
+  "id": "zh-397789534",
+  "reef": "tainted_funds",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "collect_and_forward",
+   "old_customer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Collected payments for a known customer for a commission; payers recalled them as fraud and the account was closed",
+   "zh": "哭了!帮客户代收货款,账户居然被冻结?"
+  },
+  "lesson": {
+   "en": "A previous good order does not make the next request legitimate. A commission for moving money is the price of your account.",
+   "zh": "以前合作过不代表这次请求正当；帮忙过账的佣金，买的是你的账户。"
+  },
+  "lossUsd": null,
+  "text": "What？帮忙代收个款还涉及到诈骗洗钱了\n没错！代收代付这种骚操作要不得，否则很容易把自己搭进去！\n最近，就有PanPay用户因为代收代付导致账户被关闭\n事情经过大概是这样的 \n客户B请求外贸人A帮忙代收几笔货款 ，并结汇成人民币代付给国内的供应商，同时许诺A高额佣金。因为此前和客户B有过生意往来，A并没多想，还觉得只是顺手帮个小忙，就能赚到钱，岂不美哉？\n在得到客户B“绝对是真实贸易款项”的承诺后，A抱着侥幸心理答应了。然后凭借伪造的贸易材料帮客户B代收了几笔款，一切看起来都相当顺利。但常在河边走，哪有不湿鞋？果不其然，问题很快就出现了。\n某日，A又完成一次“代收”和“代付”之后，付款方却接二连三地发起了RECALL报文，理由是欺诈，要求撤销交易。PanPay合规部门随后立即冻结了A的账户，并对A进行了询问调查。\nA很快就承认了其代收的行为，并表示这笔代收款项早就按客户B的要求支付到指定的国内账户，已无法退还。\n但此时A再次联系客户B想要了解情况时，B却一直不回复消息；又由于这笔交易不属于A公司的订单，所以也无法和付款方直接联系进行协商。\n既不能退款，也无法协商，RECALL就这样“尴尬”地僵持着，最后PanPay合规部门只能关停A的账户。",
+  "credibility": 0.666,
+  "kind": "story",
+  "startAt": "客户B请求外贸人A帮忙代收几笔货款",
+  "cutAt": "但常在河边走",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/397789534",
+   "author": "",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1628476506
+  }
+ },
+ {
+  "id": "zh-343698585",
+  "reef": "tainted_funds",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "rmb_private_account",
+   "third_party_payer"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Wave of frozen cards for sellers paid in RMB by third-party money changers",
+   "zh": "个人做外贸,国外客户给我银行卡付人民币,突然被冻结了,怎么处理?"
+  },
+  "lesson": {
+   "en": "The third party paying RMB is usually a money changer whose other funds are under investigation; everything that passes through is frozen.",
+   "zh": "代付人民币的第三方多是换汇方，其资金被公安锁定后，经它走账的钱全部被冻。"
+  },
+  "lossUsd": null,
+  "text": "近期以来，境内对私银行卡收人民币货款，银行卡被公安机关冻结案例越来越多，出现大面积“冻结潮”，和国家今年集中严打网络赌博 、电信诈骗、杀猪盘、网络色情、传销资金盘等违法犯罪活动有关。\n没有收美金的账户，很多外贸人不得不选择认为方便的收款方式：即外国客户通过第三方代付人民币到国内银行卡，导致银行卡资金被冻结，原因是代付人民币的第三方是专门从事换汇业务，交易涉及诈骗，赌博，洗钱不明来路等因素被公安机关锁定，因此通过这个账户走账的资金，都会被冻结。\n如果银行卡资金被冻结了，该怎样去解冻和去处理呢？\n*证明真实交易、真实经营（非常关键）：\n>1.保留于采购商打款沟通信息痕迹，如微信、QQ、邮件记录，建议多用文字表述，少于语音。\n>2.保留合同协议、交易记录（或聊天、邮件等下单依据）、交易流水灯交易真实证明。\n>3.准备营业执照、经营场所照片、场地租赁合同等真实经营证明。\n*主动沟通联系，降低涉赌集团嫌疑：\n>4.主动联系冻结所在地公安机关, 通过电话, 短信等形式沟通,了解涉案金额、冻结原因及解冻需求.\n>5.及时咨询银行、律师和有关部门的意见建议.\n>6.做好前期准备后,在往冻结所在公安机关沟通.\n*事实求是,不要害怕\n>7.如果被冻结所在地公安采取人身强制设施，不用慌张，解释身份，强制没有参与违法犯罪行为\n>8.如果冻结所在地公安机关要求在笔录等书面文件，务必仔细核对相关表述。",
+  "credibility": 0.78,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/343698585",
+   "author": "",
+   "badge": "",
+   "votes": 25,
+   "authority": "4",
+   "time": 1610432690
+  }
+ },
+ {
+  "id": "zh-683010856",
+  "reef": "abandon_squeeze",
+  "outcome": "dispute",
+  "market": "TR",
+  "industry": "hardware",
+  "signals": [
+   "balance_against_copy",
+   "return_consent_destination",
+   "goods_at_port_unpaid",
+   "terms_loosened",
+   "balance_overdue"
+  ],
+  "safe": [
+   "deposit_30"
+  ],
+  "title": {
+   "en": "Valves to Turkey, 30/70 against bill copy: buyer offered $5k and asked for credit once the cargo landed",
+   "zh": "减损为主要目的----COVID-19期间土耳其拒收货物解决案件之二"
+  },
+  "lesson": {
+   "en": "Once cargo is at a Turkish port the buyer knows the seller's options are slow and costly, and bargains from there.",
+   "zh": "货到土耳其港口后，买方清楚卖方的退路又慢又贵，于是开始谈条件。"
+  },
+  "lossUsd": 51000,
+  "text": "减损为主要目的----COVID-19期间土耳其拒收货物解决案件之二\n一、基本案情\n 2021年10月，浙江的一家出口企业公司向土耳其公司出运1票货物(水暖阀门)，双方签订了合同，交易金额USD7.3万美元。双方合同约定支付方式为：买方支付30%预付款作为定金,剩余70%货款见提单copy支付。随后国内出口方收到预付款2.2万美元后出运货物，货物装船后，国内卖方向国外买方出具了装运提单copy，提示土耳其买方尽快付款，但土耳其买方未能按约定付款美元5.1万，在卖方与买家公司多次沟通，土耳其买家曾许诺会尽快支付少部分货款5千美元，请求卖家将剩余款项给与若干账期销完后再付，但卖方考虑买方再次违约风险，拒绝了买家无理要求。在双方沟通了20多天后，由于货物已经到港卸货，货柜已经将产生了滞期费用，浙江卖家无奈通过商会朋友的介绍找到了我司，希望我司尽快帮其收回剩余货款。\n 二、调查进展\n 接到浙江客户委托后，我们立即派出了索赔律师对案件展开了调查和追讨，律师通过当地海关信息发现这个土耳其进口商以前曾用同样的手段通过海关拍卖获得了若干个货柜的货物。最初通过邮件、电话等方式，均联系不到土耳其买家公司，律师立即安排对债务人公司进行了上门拜访，找到了该公司的董事，土耳其公司董事确认所欠债务金额，但声称由于COVID-19原因，货物销售不畅，资金周转困难，暂无力支付剩余货款5.1万美元，为了尽快提货，他申请先支付USD1万元要求先放单，提货后每月支付USD5000.00直至货款支付完毕。在我们与浙江卖家沟通后，浙江公司同意了买方还款计划，但等了一周后，买方公司仍迟迟不付款。\n综合以上情况，鉴于土耳其进口方曾有严重违约历史和目前的货物已经卸港口产生超期费用，水暖阀门属于大路货（普通日用品），而且不是买方的定制商品，为了避免货物在当地港口滞期而产生更多的损失，我们索赔律师建议浙江公司可考虑将货物尽快办理退运或转卖第三方客户。\n 按照土耳其海关当地政策规定，如出口商转卖或退运货物，必须提供土耳其原始买方的授权证明。我们索赔律师找到买方，要求他出具了书面“货物拒收声明”，与此同时，浙江公司的业务员也联系到了土耳其的新买方，最终货物被成功转卖土耳其的新买家。我们浙江的客户对此最终结果表示十分满意。",
+  "credibility": 0.755,
+  "kind": "story",
+  "startAt": "2021年10月,浙江的一家出口企业",
+  "cutAt": "但土耳其买方未能按约定付款",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/683010856",
+   "author": "跨国法律追债顾问",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1708413968
+  }
+ },
+ {
+  "id": "zh-2066266743799134091",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "BR",
+  "industry": "",
+  "signals": [
+   "nominated_forwarder",
+   "no_obl_destination",
+   "telex_early"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Brazil via the buyer's forwarder: goods released, and the export-finance lender sued the factory",
+   "zh": "做外贸出口,钱货两空的风险到底有多大?有没有真实案例可以看看?"
+  },
+  "lesson": {
+   "en": "The factory had borrowed against the shipment and had to repay the lender although the buyer never paid. The forwarder claimed a telex release was agreed but had nothing in writing.",
+   "zh": "工厂用这票货做了融资，客户没付款也得还垫款；货代称发货人同意电放，却拿不出书面证据。"
+  },
+  "lossUsd": 150000,
+  "text": "外贸出口钱货两空的风险，我不跟你讲概率。概率对没踩过坑的人来说是数字，对踩中的人就是100%。我直接给你拆一个真实判例——一单亏了95万，工厂、物流、融资方全输了，没人全身而退。\n案件还原：一个柜，三方输\n案子发生在浙江。一家工厂通过外贸公司出口一个柜的货到巴西，货值约15万美金。\n工厂为了周转资金，通过一家信保公司做了出口信用融资。信保公司提前给工厂垫付了大部分货款，约定等巴西客户付了钱再还给信保公司。同时，这单做的是FOB条款，货代是客户指定的。\n问题就出在这。\n巴西客户拿到提单之后，直接把货提走了。但钱没付。\n信保公司垫出去的钱收不回来，转头就起诉工厂，要求归还垫款。工厂懵了，说我也没收到客户的钱啊，凭什么让我还？信保公司说合同是你签的，客户付不付钱是你的事，我垫给你的钱你得还。\n货代也有责任。客户指定的货代，在没收到正本提单的情况下就把货放了，这叫“无单放货”。货代辩称是发货人自己同意电放的，但拿不出书面证据。\n三方对撕，最后闹上法庭。\n法院判下来的结果：\n・工厂败诉，归还信保公司垫款本金加利息，大概55万。\n・货代因无单放货承担部分责任，赔了工厂约20万。\n・工厂自己承担剩余损失，加上打官司的律师费、差旅费、时间成本，以及退运无望的货值损失，合计95万打了水漂。\n・信保公司虽然赢了官司，但执行困难，垫款到现在没完全追回来。\n一个柜的货，三方全输。\n这单到底死在哪儿了？\n很多人看这个案子，第一反应是“客户太坏”。但坏人一直都有，问题是你有没有防坏人的机制。这单的死因至少有四个：\n第一，付款条款形同虚设。\n预付款比例太低就敢发货，尾款用赊销，等于把主动权完全交给客户。提单电放之后，客户可以不付钱直接提货。巴西市场无单放货是出了名的高发区，老外贸都知道，但新手往往没人提醒。\n第二，融资方的钱没那么好拿。\n信保融资看起来帮你解决了资金周转问题，但本质上是你把自己的信用押给了信保公司。\n客户不付钱，信保公司不找客户，找你。\n因为合同是你签的。\n很多工厂以为信保融资就是“出了事有人兜底”，这是最大的误解。",
+  "credibility": 0.755,
+  "kind": "story",
+  "startAt": "案子发生在浙江",
+  "cutAt": "巴西客户拿到提单之后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/2047761711126646997/answer/2066266743799134091",
+   "author": "出海诊断老狼",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1785416381
+  }
+ },
+ {
+  "id": "zh-2070798965604344189",
+  "reef": "fake_payment",
+  "outcome": "near_miss",
+  "market": "",
+  "industry": "electronics",
+  "signals": [
+   "delivery_address_mismatch",
+   "first_order"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Sample paid by PayPal but 'ship it to our forwarder's warehouse in China'",
+   "zh": "有时候,客户付款了,骗局才刚刚开始"
+  },
+  "lesson": {
+   "en": "Shipping to an address that is not on the payment record removes seller protection, and the payment can be reversed. Ship only to the address on the transaction.",
+   "zh": "发到付款记录以外的地址就失去卖家保护，款项可被撤回；只发往交易记录上的地址。"
+  },
+  "lossUsd": null,
+  "text": "文 | Tess\n公众号 | Tess外贸Club\n01\n一家国外公司发邮件给我，说对我们的AI鼠标感兴趣。\n我发了报价，对方进一步表示，希望先购买几个样品，让我做一份样品PI。\nPI发过去以后，对方提出，可以通过PayPal付款，也可以通过阿里国际站的信保订单付款。\n同时，他告诉我，他们在中国还有其他货物，让我们收到样品费以后，直接把鼠标寄到他们在中国的货代仓库。等其他产品全部到齐，再由货代统一发往国外。\n整个过程看起来都很正常。\n客户愿意付样品费，愿意通过第三方平台交易，在中国有合作货代，要求不同供应商集中发货，这些情况在外贸中都很常见。\n但我还是给他回了一封邮件，明确提出：\n如果通过PayPal付款，我们只能把样品寄到PayPal交易记录中显示的收货地址。\n如果希望把样品寄到中国货代仓库，可以让货代直接用人民币向我们付款。收到货款以后，我们再通过国内快递把样品寄到货代仓库，运费到付。\n邮件发出去以后，对方消失了。\n02\n说结论，这是一个骗子。\n他熟悉PayPal和阿里国际站信保的运作规则，也知道很多外贸业务员只要看到客户愿意付款，就会放松警惕。\n所以，他故意提出通过PayPal或者阿里国际站付款，就是为了让卖家相信，这笔交易是真实的、安全的。\n一些业务员会想：客户都愿意付款了，还能有什么问题？\n他们不知道，PayPal和阿里国际站信保里的钱，即使平台已经显示“付款成功”，也不代表卖家能拿到钱。\n只要买卖双方发生纠纷，平台就会要求双方提供证据。\n买家可以说自己没有收到货，也可以提出这笔付款未经本人授权，卖家则需要证明，自己已经按照交易约定完成了交付。\n如果对方通过PayPal付款，PayPal交易记录中的收货地址在国外，但我却把货寄到中国某个货代仓库，那么我能够提供的证据，只是一张中国境内的快递单。\n它只能证明，中国有一家仓库收到了我们的鼠标。\n但是，这家仓库与国外买家是什么关系？买家是否正式授权这家仓库收货？货物最终有没有交到买家手里？\n我证明不了。\n一旦对方提出“没有收到货”或者“付款未经授权”，我的实际发货地址与PayPal交易记录中的地址不一致，卖家保护就很可能失效。",
+  "credibility": 0.757,
+  "kind": "story",
+  "startAt": "一家国外公司发邮件给我",
+  "cutAt": "但我还是给他回了一封邮件",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2070798965604344189",
+   "author": "Tess外贸Club",
+   "badge": "",
+   "votes": 2,
+   "authority": "4",
+   "time": 1786497154
+  }
+ },
+ {
+  "id": "zh-71349661790",
+  "reef": "sample_harvest",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "free_samples",
+   "big_order_bait",
+   "sample_freight_seller"
+  ],
+  "safe": [],
+  "title": {
+   "en": "'We will place many orders, do not worry about small sample costs'",
+   "zh": "你做外贸的这些年有被骗过吗?"
+  },
+  "lesson": {
+   "en": "A buyer who will not pay for samples or freight but wants many of them is collecting samples. Most sellers fall for it two or three times.",
+   "zh": "不肯付样品费和运费却要很多样品的，就是骗样品；多数外贸人会被骗两三次。"
+  },
+  "lossUsd": null,
+  "text": "这是最基础的骗子，外贸从事两三个月可能都会知道，经常会有这样的邮件进入邮箱。但是刚入门阶段是真的不知道，我刚从事外贸时，那时候天天无所事事，不知道干啥，突然来这样一封邮件，很激动，以为是个大客户我就要有订单了，那时候我并不知道邮件密码，我还去问老板邮件密码是什么？老板看了直摇头，告诉我，这个是钓鱼邮件，记住以后不要点这个链接会中毒。\n之后收到类似的链接其实我也点了链接，没有中毒过，但是要切记，不要输入密码，最好链接也不要点。\n另外很多营销广告邮箱都会提示不要输入账号密码，所以这类风险稍微小心还是很容易规避的。\n2.样品骗子\n我在一篇回答过提到过样品骗子\n有兴趣的朋友可以看看，这类骗子的特点主要就是告诉你他可以下很多很多订单，没办法付样品费用，又要很多样品，说你会挣很多钱，不要在乎这么小的样品费用。\n很多外贸人都可能被骗两三次，之后就会增加辨别能力，遇到这样的客户很容易就相信他说的话，所以首先就是要冷静，想想他说的是真的吗？可以问他的公司名和网址和对公司产品的了解，销售业绩，以此判断是否真的需要这个产品。\n这类客户大部分说不出具体的需求，只知道说i will buy a lots of your goods,so you need send sample i need,otherwise i will buy from other factory,you will lose the opportunity and money.\n如果真的是能说出需求的客户，可以根据他的要的需求量设置一定的金额或者和公司申请，比如加运费300元以内的样品我们可以免费给你，只要及时回复告诉我们样品测试情况。\n3.人设诈骗\n人设诈骗是外贸人的“杀猪盘”，我昨天就遇到了这类骗子。\n这类骗子会把自己包装成精英人设，来自欧美国家的说英文，来自新加坡马来西亚会说自己是华人，当然大概率是中国内地人，然后说话像上面这位咬文嚼字。\n他们通常说自己已经实现财富自由，从事船长，炒股，公司老板这样工作，一天挣2000美金以上，然后不会吝啬夸奖，会让你发照片，夸你美丽，你随便说一句话就会说你很有思想，你很不一样。\n其实就和杀猪盘一样，可能会骗你炒股，给你一个网站，让你往里打钱。\n22年我遇到一个自称是美国的大公司的人，然后还发我公司照片，这个公司是真实的大公司，那时候也有点上头和无聊，和他聊天还和他通电话，练习下英语，让他买产品，他说Don't talk me about products,talk me about yourselves,他不和我聊产品，只打造精英人设，发自己吃西餐的照片，发自己女儿照片。",
+  "credibility": 0.755,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/4143432634/answer/71349661790",
+   "author": "阿白",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1735969394
+  }
+ },
+ {
+  "id": "zh-2082768293526496386",
+  "reef": "fake_buyer",
+  "outcome": "near_miss",
+  "market": "AE",
+  "industry": "",
+  "signals": [
+   "big_order_bait",
+   "first_order"
+  ],
+  "safe": [],
+  "title": {
+   "en": "'Trading company based in Dubai' opens with dozens of SKUs and a large annual volume",
+   "zh": "外贸风险100讲|第38讲:中东骗子:为什么很多骗局都喜欢从“大订单”开始?"
+  },
+  "lesson": {
+   "en": "A professional first email with a long list and big numbers is designed to switch off suspicion. Verify the company before quoting, sampling or stocking.",
+   "zh": "第一封邮件就很专业、清单很长、数量很大，是为了让你放下怀疑；报价打样备货之前先核实公司。"
+  },
+  "lossUsd": null,
+  "text": "不是中东客户不能做，而是有些骗局，特别喜欢从“大订单”开始。\n做外贸的人应该都有这种感觉：一个陌生客户上来就问几十个产品、要完整报价，还告诉你自己每年采购量很大，你的第一反应通常不是怀疑，而是兴奋。\n“这个客户可能是真的。”\n然后开始报价、做样品、查库存、和工厂谈价格。\n而一些外贸骗局，恰恰就是从这里开始的。\n我曾经看到过一种非常典型的沟通模式。\n客户第一次发邮件的时候，非常专业。\n“Dear John, we are a trading company based in Dubai. We are interested in your products and would like to establish a long-term cooperation with your company.”\n附件里是一份采购清单，几十个SKU，数量也不小。\n业务员回复：\n“Thank you for your inquiry. Please find our quotation attached.”\n客户很快回复：\n“Your price is acceptable. Can you offer better price for annual quantity?”\n接下来双方开始反复谈价格。\n客户说：\n“First order will be around USD 180,000. If everything goes well, we can place monthly orders.”\n做到这里，很多业务员已经开始兴奋了。\n因为180,000美元的订单，和普通询盘完全不是一个概念。\n但真正值得警惕的，往往不是订单金额，而是接下来发生的事情。\n客户突然说，这不是普通贸易订单，而是一个当地大型项目。\n“我们的最终客户是政府项目。”\n“这个项目有长期采购计划。”\n“你们需要先完成供应商注册。”\n业务员问：\n“Where should we register?”\n客户回复：\n“You need to contact our nominated certification company. They will issue the supplier approval certificate.”\n对方很快又发邮件：\n“Supplier registration fee is USD 2,800.”\n这时候，业务员通常会犹豫。\n于是去问客户：\n“Why do we need to pay this fee?”",
+  "credibility": 0.665,
+  "kind": "story",
+  "startAt": "客户第一次发邮件的时候",
+  "cutAt": "这时候,业务员通常会犹豫",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2082768293526496386",
+   "author": "",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1789350657
+  }
+ },
+ {
+  "id": "zh-2065719125259851705",
+  "reef": "open_account_default",
+  "outcome": "loss",
+  "market": "IN",
+  "industry": "",
+  "signals": [
+   "old_customer",
+   "telex_early",
+   "goods_at_port_unpaid"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Eight-year customer pressed for release when the cargo landed; the seller gave way and lost 340,000",
+   "zh": "合作8年老客户,一句话让外贸人亏掉34万!这份外贸高风险国家清单,务必收藏好!"
+  },
+  "lesson": {
+   "en": "Do not make an exception because the customer is old. If you must release, collect enough first to cover cost.",
+   "zh": "不要因为是老客户就破例；实在要放货，至少先收到能覆盖成本的款项。"
+  },
+  "lossUsd": 48000,
+  "text": "你是否还会大包大揽地无所顾忌，满口答应？！\n04\n外贸人守住利润的4个核心建议\n（附高风险国家清单）\n那么，外贸人该怎么做，才能确保自己的货款安全？\n答案只有一个：守住底线，永远不要拿金钱去考验人性。\nMike有以下4点建议给到各位外贸人小伙伴：\n01/ 坚持底线，不因“老客户”破例\n无论合作多久、关系多好，都要明确付款规则。\n尤其是一些外汇短缺、信誉不佳、被制裁、身处地缘冲突下的国家订单，必须坚持发货前收齐尾款（比如： “钱货两空”！给还在做印度市场的外贸人，提个醒…）。\n像这种“货物到港、买家催放”情况，实在扛不住压力，实在想放货，至少收到足够比例（依据成本、利润情况）的款项后再放货。\n讲到这里，Mike穿插植入一些硬核干货，帮助外贸人更好地把控外贸订单风险。这里重点罗列出一些外贸订单付款高风险国家，仅供各位外贸业务员小伙伴参考：\n⚠️外贸订单高风险国家\n①恶意拒付、拖欠货款、弃货高发：尼日利亚、印度（ “钱货两空”！给还在做印度市场的外贸人，提个醒…）、土耳其、巴西、刚果（金）、海地、阿富汗、洪都拉斯、肯尼亚、乌干达、坦桑尼亚、孟加拉国（ 出口这个南亚大国，最糟糕的局面出现了！）\n②外汇短缺、付款受阻、极易长期拖款：黎巴嫩、埃塞俄比亚、加纳、津巴布韦、巴基斯坦、阿尔及利亚\n③受制裁/局势长期动荡、资金存在冻结风险，严禁赊账：俄罗斯（ 堵死俄结算通道！33家俄银行遭交易禁令）、白俄罗斯、伊朗（ 做外贸，伊朗市场订单还能接吗？附实操解析）、朝鲜、缅甸、叙利亚、也门、古巴、苏丹、利比亚、中非共和国、委内瑞拉、索马里\n针对以上高危国家，无论新老客户，优先采用全款前T/T结算，不要接受OA（赊销）（ 2025，外贸账期成了“迫不得已”的选择？）、D/P、D/A等延期付款方式。\n不少大额坏账，都是盲目信任合作多年老客户，放松“风控底线”酿成的。\n注：以上清单仅基于Mike这十几年外贸一线实战经验汇总，未必全面，也不代表列出国所有采购商都存在信用问题，正规企业依旧具备稳定履约能力，提高风险意识，正常合作就好，切勿“因噎废食”。\n02/ 不要轻易“先寄提单正本”\n提单是货权凭证，一旦寄出，你就失去了对货物控制权。尤其是在那些凭提单复印件就能提货的国家（拉美、西非是重灾区），风险就更大了。\n先收齐尾款，再寄提单，这样才安全。\n如果已经被卡在了港口，若能够联系代理抓紧修改提单（有的改不了），改成“To order”指定收货人，保留控货权，也不失为一种“补救措施”。",
+  "credibility": 0.665,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2065719125259851705",
+   "author": "Mike外贸说",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1785285969
+  }
+ },
+ {
+  "id": "zh-1923053338250941590",
+  "reef": "release_without_payment",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "telex_early",
+   "house_bl"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Forwarder arranged a telex release with the carrier and changed the shipper name; court held it liable",
+   "zh": "货代\"无单放货\"致47万货款打水漂!法院这样判...外贸人必看!"
+  },
+  "lesson": {
+   "en": "A forwarder that collects freight and directs the transport is the carrier in law, not a middleman. Check who is named as shipper on the bill.",
+   "zh": "全程收运费、指挥运输的货代在法律上是承运人而非中介；务必核对提单上的发货人是谁。"
+  },
+  "lossUsd": 65000,
+  "text": "工厂按老外要求发货，约定\"见款放单\"，结果货到港竟被神秘提走！货代坚称无辜，法院判决却出人意料...这起案件暴露了外贸交易中一个致命陷阱！\n一、事件回顾：47万货物不翼而飞\n广东某工厂接到海外订单，交易流程看似稳妥：\n付款约定：老外付清全款后工厂才交提单\n运输安排：委托货代全程操作（拖车+报关+海运）\n突发变故：\n货物到港后老外拒付尾款\n更诡异的是：未出示正本提单，3个柜子竟被提走！\n货值损失高达47万元！\n工厂拒付剩余运费，货代反手起诉；工厂愤而反诉索赔货值，双方对簿公堂。\n二、法庭激辩：谁该为\"无单放货\"买单？\n货代喊冤：\n\"我只是中介，提单是船公司出的\"\n\"要告也该告船公司\"\n法院火眼金睛发现关键细节：\n操作猫腻：\n货代实际与船公司约定电放（无需正本提单）\n提单发货人（SHIPPER）竟被篡改为某贸易公司（非工厂）\n身份认定：\n货代全程收取运费、指挥运输链条\n实为多式联运经营人，而非简单代理人",
+  "credibility": 0.757,
+  "kind": "story",
+  "startAt": "广东某工厂接到海外订单",
+  "cutAt": "突发变故",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/1923053338250941590",
+   "author": "大信格略律所",
+   "badge": "",
+   "votes": 2,
+   "authority": "4",
+   "time": 1751271860
+  }
+ },
+ {
+  "id": "zh-2059762210780582325",
+  "reef": "fake_payment",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "slip_before_funds",
+   "telex_early"
+  ],
+  "safe": [],
+  "title": {
+   "en": "'The transfer failed on a name error, we are fixing it, please release the bill first', then a recall",
+   "zh": "外贸老板的钱是怎么一步步被\"坑\"没的"
+  },
+  "lesson": {
+   "en": "Money that has 'arrived but with an error' has not arrived. Releasing the bill at that point lets the buyer recall the transfer.",
+   "zh": "“钱到了但户名有误”就是没到；这时放单，买方可以直接申请撤汇。"
+  },
+  "lossUsd": null,
+  "text": "最近在几个外贸业务群里混着，然后我就发现一个问题，这些老板（其实大部分是SOHO或者工厂的老板）他们不太关注自己在收款结算业务环节的损耗或者成本，以及风险。\n本次我就从自己的经验来讲述外贸老板的钱是如何一步步被坑没得：\n一、首先是TT电汇\n这个在跨境支付业务叫做收款业务，在银行侧叫做收汇业务。大部分外贸老板认为这是一个最低风险的收款方式。但是我这边并不这么认为，那么让我来分析一下哪些环节存在问题：\n1、买家付款后，银行告诉你钱到了，但是户名有误或者账号不对等问题；这个时候买家会告诉你，他们很快去修改，只要你先给提单；但是只要你给了提单，买家就有可能直接发起召回的申请。\n2、买家找了第三方代付给你货款，问你是不是可以用个人银行卡收。我遇到的这种情况下，大部分老板认为无所谓，只要是货款就愿意收。然后买家通过第三方代理直接付了人民币，并且把货提走；然后你的卡就被冻结了——原因就是这些第三方其实大多是给电诈行业做洗钱的，他们给到买家的价格非常低。\n二、单证结算业务\n单证结算业务其实就是大部分人知道的信用证和托收业务，尤其是信用证业务，大部分人在学习的时候都会听说信用证是最安全的业务，原因是银行在兜底。但是我这边不得不泼个冷水，但凡是有规则的业务，就会有漏洞：\n1、信用证的软条款：这个内容里面我们遇到很多买家要求部分产品的认证由买家指定的机构出具，并不是完全的第三方；或者要求买家先把提单正本寄给他们等等。\n这样子，买家就会意味着面临着丢货的风险或者失去业务的控制权。\n如果这样子，要么货权丢失，要么买家掌握议价的权利，这样子老板就为了订单不得不重新议价。",
+  "credibility": 0.667,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2059762210780582325",
+   "author": "",
+   "badge": "",
+   "votes": 2,
+   "authority": "3",
+   "time": 1783865579
+  }
+ },
+ {
+  "id": "zh-1914638865135826099",
+  "reef": "fake_payment",
+  "outcome": "near_miss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "slip_before_funds",
+   "old_customer",
+   "balance_overdue"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Old customer paying late sent a bank slip; nothing had arrived, and the seller refused to ship until it did",
+   "zh": "外贸行业有哪些骗局?"
+  },
+  "lesson": {
+   "en": "The seller held to 'no funds, no shipment' and a second slip came with real money. A slip cannot be judged by its look; ask your bank to check with the clearing bank.",
+   "zh": "卖方咬定不到账不发货，对方才发来新水单且款真的到了。水单从表面看不出真假，要请银行向清算行查询。"
+  },
+  "lossUsd": null,
+  "text": "比如买家要求付款方式做D/P，最初的几单客户都是守信用的，单据到对方银行，会及时赎单，但后来付款节奏越来越慢，可货柜还是一个接一个地订，经常是前面的柜子还没到港，这边又发新货柜。突然，客户说货物有问题，要求打折，不接受就一拍两散。\n此时出口商已经泥足深陷，只能忍痛打折以减少损失。\n所以，即使是老客户，也一定要警惕他的“习惯性”拖欠！\n10.假水单骗局\n疫情发生以来，老客户虽然仍在订货，但付款开始越来越不准时，每次都要三催四请，状况百出。催多了，买家扔过来一张水单，但公司财务查账发现并没有货款到账。买家推说是银行的问题，出口商则咬定不到账不发货，最终买家发来了一张新的水单，同时货款也到账了。\n这其中到底是银行的问题，还是买家的问题，大家可以琢磨琢磨。\n这里要提醒大家，其实很多国家的汇款水单从表面根本看不出是真是假，拿到水单后先核对自己的账户名和账户是否一致，如果一段时间后还未到账，验证水单真假的最简单有效的办法就是请我们的银行向清算行查询，当然，这个一般是要收费的，如果你很急，不妨试一试。\n如果外贸人担心对客户的质疑会引起客户的反感，不妨用财务部作为借口，表明财务部要确认到款，才可以签字放货，这样就不会影响业务员和客户之间的关系。\n11.信用证骗局\n有些国家（如孟加拉）要求进口必须走信用证，但他们的某些银行信用真是一塌糊涂，各种违规操作：\n放不放款是买家说了算，银行与买家串通，在没有不符点的即期信用证交单情况下，拖延付款时间，或在客户没有办理付款手续的情况下放单，客户提货或看货后向出口商提出质量索赔，被迫出口商降价，导致经济损失。\n所以在接信用证订单时，务必做好信用证的审证工作，保证没有不符点。如发现不符点，交货之前必须改证，尤其是交货期，使之符合信用证的规定，即使客户提出接受不符点交单，也不能接受，坚持改证后发货。此外，需要给发货、交单留出充足的时间。\n12.代转账骗局\n这是目前最严重的，非常多的骗局方式，基本上无解。这个骗局属于多方配合缜密的团伙作案。一个骗子以采购商的身份过来询盘、下单。这个过程都很正常，但付款的时候会多打款，一般高出货值很多倍。并且是从第三方账户中打过来的。很多外贸企业觉得只要款到就安心了，那这风险在哪里呢？\n骗子在打了多余货款之后，开始找借口，举个例子，例如会说他在中国国内的某个供应商没有美金账号，需要通过你中转代付。\n让你把多余的钱打到另一个账户。\n往往外贸企业觉得就是顺手帮客户一个小忙，就爽快答应了。",
+  "credibility": 0.787,
+  "kind": "story",
+  "startAt": "疫情发生以来,老客户虽然仍在订货",
+  "cutAt": "但公司财务查账发现",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/266218761/answer/1914638865135826099",
+   "author": "外贸业务充电站",
+   "badge": "",
+   "votes": 32,
+   "authority": "4",
+   "time": 1749265477
+  }
+ },
+ {
+  "id": "zh-2030244165641032897",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "US",
+  "industry": "",
+  "signals": [
+   "under_invoice",
+   "borrowed_exporter"
+  ],
+  "safe": [],
+  "title": {
+   "en": "US customs document holds in 2026: thousands of containers stopped and most sent back",
+   "zh": "货柜被扣、退运自费、10万押金赎货——2026年美国海关5H查验,正在吃掉你的利润"
+  },
+  "lesson": {
+   "en": "The hold checks documents before the cargo: invoice value, origin, importer of record. Shared or shell importers and low declared values are what trigger it.",
+   "zh": "这类查验先查文件再查货：发票货值、原产地、进口商资质。共用或空壳进口商、低报货值是主要触发点。"
+  },
+  "lossUsd": null,
+  "text": "5H的全称是“Entry Processing Hold”，是CBP（美国海关及边境保护局）在ACE系统中的一个处置状态码。翻译成人话就是：海关认为你的申报文件有问题，先把货扣住，审核完了再决定放不放。\n传统查验是抽查，开柜翻货，查的是“货对不对”。5H不一样，它是先查文件——商业发票、原产地证、进口商资质（Bond信息）、HS编码，一项一项核对。文件过不了，货连被开箱的机会都没有，直接判退运。\n一句话总结：5H查的不是货，是货代有没有足额缴税、申报是否真实。\n这套机制早在2026年2月就全面启动了。数据显示，仅2月一个月，就有3826个中国出口货柜触发5H查验，退运率高达82%。在洛杉矶、长滩等核心港口，2月份的查验率飙升至31.2%，较1月份暴涨3.2倍。\n更可怕的是，CBP现在几乎不给补救机会。货柜一旦被标记为5H，系统状态立刻冻结，无法提柜、无法转运。港口堆存费、滞箱费、滞期费按天累加，几天下来就是数千甚至上万美元。\n有卖家被要求交10万元押金才能办理退运；有物流商一次性被退运300多条柜子；还有货代因为扛不住退运成本，直接关门停业。\n这不是查验，这是行业级风暴。\n二、为什么被查的都是“便宜货代”的客户？\n很多人想不通：我老老实实发货，为什么我的柜子被退了？\n答案很简单：你选的货代，之前一直在帮你“少缴税”。\n过去几年，跨境电商圈流行一种玩法叫“低申报”。货代为了打价格战，帮客户把货值报低——应缴税2000美元的货，只申报300-500美元，省下来的1500-1700美元关税，一部分“让利”给卖家，剩下的自己吃掉。\n卖家以为自己是捡了便宜，实际上是在“替货代埋雷”。\n因为5H查验的核心逻辑就是：查你之前有没有低申报。\n海关系统已经接入了AI全量审核，申报货值比市场均价低30%就会直接预警。系统还能比对历史交易数据、同类商品市场价格、进口商过往申报记录。一旦被判定为低申报，不仅这批货被扣，还可能被纳入黑名单，后续每批货都要被查。\n我亲眼见过一个案例：某家居卖家2万美金的货物，货代建议申报6000美金。结果被海关扣查，不仅补缴了税款差额，还被罚了货值的30%，物流延误直接导致链接权重暴跌。\n“便宜”的货代，把风险留给了你，把利润装进了自己的口袋。你省下的那点运费，根本不够赔一次查验损失。\n三、合规货代 VS 问题货代，怎么一眼看穿？",
+  "credibility": 0.755,
+  "kind": "explainer",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2030244165641032897",
+   "author": "Mike-欧美物流",
+   "badge": "",
+   "votes": 0,
+   "authority": "4",
+   "time": 1776828757
+  }
+ },
+ {
+  "id": "zh-2061393338192942294",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "US",
+  "industry": "home",
+  "signals": [
+   "under_invoice"
+  ],
+  "safe": [],
+  "title": {
+   "en": "781 cartons of kitchen cabinets declared at $500 and valued at $123,554 were forfeited",
+   "zh": "781箱货物在美国被扣押?又一批来自中国货物,低价申报偷逃关税出事儿了!"
+  },
+  "lesson": {
+   "en": "Customs valued the goods itself and took the whole shipment. The declared value has to survive comparison with the real price.",
+   "zh": "海关自行估价后没收了整批货；申报货值必须经得起与真实成交价的比对。"
+  },
+  "lossUsd": 123554,
+  "text": "\"大批国内货物因低报逃税在美被查扣？\"\n出品 | 直击跨境 作者 | 陈烈\n文章分类：直击跨境出海\n这是直击跨境的第1184篇原创文章，本文2117字，阅读约2.1分钟。\n781箱中国货物低报逃税在美被扣押？\n又有781箱来自中国货物，被曝因为通过伪造报关信息、低报货值的方式规避海关监管、偷逃关税后，被美国海关与边境保护局（CBP）依法没收涉案货物。\n这起申报价值仅500美元的货物，经过CBP贸易专家最终评估，这批货物实际价值达到123554美元（约合83.76万元人民币）。\n▲图源网络，侵删\n就在2026年7月1日，美国海关与边境保护局突发发布了一则“一批来自中国的货物申报信息与实际货物完全不符”的通报称：在6月23日，位于美国弗吉尼亚州第二大城市当地港口——诺福克港查获一批来自中国的厨房橱柜货物，评估价值约12.36万美元。\n接着，该批实际价值为123554美元橱柜经CBP认定涉嫌通过伪造报关信息、低报货值的方式规避海关监管、偷逃关税后，正式被美国海关与边境保护局依法扣押没收。\n来自CBP官方通报内容显示，美国海关等相关执法人员在5月18日当天查验了来自中国的相关货运集装箱，该箱报关申报信息显示装载10件厨房橱柜及691件金属饰品、家居摆件等，但是经过核查实际装载了781箱厨房橱柜。\n由此货证严重不符，这就是核心问题所在了！\n▲图源网络，侵删\n此次CBP在诺福克口岸查获的这批非法进口、未如实申报的中国产厨房橱柜货物实际价值超12万美元，但其真实申报金额仅仅为500美元，由此申报货值与实际货值相差200多倍。\n不过有业内人士分析，涉案货主也不是不想走正规渠道正常申报依法申报和缴纳相关税费，而是这背后是美国对中国橱柜产品长期存在的贸易监管压力。\n这背后也不排除美国为了打压中国木制橱柜和浴室柜及其零部件行业发展，但是这无形之中将让美国消费者承担更高的消费成本。\n▲图源网络，侵删\n当前相关国内橱柜等外贸企业和跨境卖家拓展美区市场面临的死循环就是，要么按照美国针对中国产木制橱柜可以征收的反倾销和反补贴（AD/CVD）关税只能为美国“免费打工”，要么铤而走险低价申报又会被美国海关与边境保护局（CBP）以“故意低报、逃避关税”为由直接没收货物充公。\n早在2025年7月4日，来自中国贸易救济信息网站消息，2025年7月3日，美国商务部发布公告称，对进口自中国的木制橱柜和浴室柜及其零部件作出第一次反倾销快速日落复审终裁：若取消现行反倾销措施，将会导致中国涉案产品以262.18%的倾销幅度继续或再度发生。",
+  "credibility": 0.665,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2061393338192942294",
+   "author": "直击跨境",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1784254599
+  }
+ },
+ {
+  "id": "zh-2037833946398974262",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "US",
+  "industry": "electronics",
+  "signals": [
+   "under_invoice"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Fined about 14 million yuan for under-declaring; tablets bundled with the product were left out of the value",
+   "zh": "低报货值,这家企业被美国重罚1400万元!"
+  },
+  "lesson": {
+   "en": "Accessories and free items count toward declared value. Customs now cross-checks payment records and related-party sales.",
+   "zh": "配件和赠品也要计入申报货值；海关现在会交叉核对付款记录和关联交易。"
+  },
+  "lossUsd": 1900000,
+  "text": "・故意向美国海关（CBP）提交不准确的发票；\n・少报从中国制造商处采购设备的真实成本；\n・在申报进口设备总价值时，未将包装设备中配套平板电脑的成本计入，导致实际应缴关税和其他进口税款被大幅降低。\n至于说美国海关是怎么查到其存在这些瞒报低报的情况。\n说来也有意思——又是被前员工举报。\n美国司法部的通报明确写道，这起案件源于Echelon前员工根据《虚假申报法案》“告密者条款”（qui tam）提起。\n而目前，随着Echelon认罚210万美元，以和解该项指控，这名前员工也将获得其中的42万美元作为奖励！\n警惕，美国低申报被查案例越来越多！\n说实话，就出口到美国的产品因低申报被查问题，在行业里也不算什么新鲜事了，而且今年开年以来美国先是爆发了5H查验，近期又爆发一轮的9H查验事件，更是闹得行业都有种麻木的感觉了。\n但不管怎么说，越来越多的类似案件曝出、低报瞒报的事件被倒查、涉事企业被重罚，也还是给行业敲响了警钟。\n首先，无论是跨境电商企业还是外贸出口企业都好，合规出口是一定要注意的。\n尤其在当前美国海关越来越多使用数据分析和AI稽查，实际成交价、支付记录、关联公司交易等信息均可被交叉验证的情况下，别的不说，起码货值申报必须经得起推敲，千万不要再幻想海关会查不到。\n其次，就这起案件来说，本身也有一个很重要的警示——配件、赠品等的申报也得注意合规、规范。\n如上文说的Echelon 案件中“平板电脑未计入总值”就是很典型的情况，很多跨境卖家也是习惯性的把充电器、支架、说明书、配套App硬件等视作“免费赠品”就不申报，实际上这却是一种高危操作。\n再者，就是美国司法部最后提及的前员工举报问题。",
+  "credibility": 0.666,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2037833946398974262",
+   "author": "WL123跨境电商",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1778637520
+  }
+ },
+ {
+  "id": "zh-2028048922887595167",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "US",
+  "industry": "",
+  "signals": [
+   "brand_logo",
+   "disguise_destination"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Hong Kong customs raided 20 logistics firms and took about 110,000 counterfeit items bound for the US and Europe",
+   "zh": "涉案超1.2亿元,突击20家物流公司,中美两地海关接连查获大批仿牌!"
+  },
+  "lesson": {
+   "en": "Routing branded copies through Hong Kong does not hide them; both ends are checking the same flows.",
+   "zh": "仿牌货经香港转口并不能隐藏，两端海关盯的是同一条货流。"
+  },
+  "lossUsd": null,
+  "text": "近日，中美两地海关同时通报了两起仿牌查扣事件。\n其中在国内的是由香港海关发出通报，称对20家物流公司突击搜查，查获仿牌产品多达11万件；\n在海外的，是由美国海关（CBP）发出通报，称查获一批从中国香港运抵的仿牌产品，价值估达920万美元（约人民币6300万元）。\n中美两地海关接连查获仿牌\n两起通报，不知道涉事方是否为同一批人，但时间线真的很接近。\n首先是香港海关4月9日发出的通报，称在3月9号-27号期间执行的“破晓”行动中，侦破37宗相关案件，检获约11万件仿牌货物，估计市值共约6400万元。\n具体而言，香港海关在行动中，透过情报分析和深入调查，一共锁定约20间位于新界区的物流公司，并进行突击搜查，检获包括手表、手机配件、手袋、衣服和鞋履等在内的仿牌货物。\n同时在跟进调查中，香港海关确认，查获的仿牌货物，除了部分会于本土销售，其余“大部分会通过转口运往欧美地区”。\n此外，在这此次行动中，还有3人被捕，其中包括1名公司董事。\n再说美国海关（CBP）隔一天后，在当地时间4月9号发出的通报。\nCBP的通报显示，在当地时间4月3号，肯塔基州路易斯维尔的CBP官员在两批从中国香港运抵纽约的快递货物中查获了1588件仿牌珠宝，按正品零售价计算价值超过920万美元。\nCBP表示，这批货物的目的地是纽约的某处住宅，包含691对耳环、522条手链、197条项链和178枚戒指，每件珠宝都带有卡地亚、香奈儿、迪奥、芬迪、古驰、路易威登、蒂芙尼、梵克雅宝和圣罗兰等品牌的商标。",
+  "credibility": 0.665,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2028048922887595167",
+   "author": "WL123跨境电商",
+   "badge": "",
+   "votes": 0,
+   "authority": "3",
+   "time": 1776304667
+  }
+ },
+ {
+  "id": "zh-2018369259676398300",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "US",
+  "industry": "garments",
+  "signals": [
+   "brand_logo"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Seller of look-alike branded boots was sued in the US, had funds frozen and lost by default",
+   "zh": "跨境电商涉外纠纷:账户冻结、百万赔偿、店铺关停,中国卖家如何自救?"
+  },
+  "lesson": {
+   "en": "The brand owner got a court order freezing the shop's funds before the seller knew of the case. Not answering led to a default judgment of $6.86M.",
+   "zh": "品牌方先拿到法院禁令冻结店铺资金，卖家事先毫不知情；不应诉的结果是缺席判赔686万美元。"
+  },
+  "lossUsd": 6860000,
+  "text": "1. 知识产权侵权：最频发、最致命（占纠纷 70%+）\n真实案例：长沙某家居卖家在亚马逊卖 “仿 UGG 雪地靴”，被美国品牌方起诉，法院直接发 TRO 禁令，冻结店铺所有资金（约 80 万人民币），并要求下架所有商品。卖家不懂英文、不懂美国法律，未应诉，最终被缺席判决赔偿 686 万美元（约 4800 万人民币），店铺永久关停，国内账户也被监控划扣。\n常见类型：\n・商标侵权：使用未授权商标、关键词侵权、店铺名侵权\n・专利侵权：外观设计、实用新型、发明专利（尤其 3C、家居、工具类）\n・版权侵权：图片、视频、文案、包装设计抄袭\n・批量诉讼：国外律所 “一对多” 起诉，一次告几百个中国卖家，成本极低、威慑极强\n致命后果：\n・账户资金被冻结、划扣\n・商品下架、店铺封禁\n・巨额赔偿（动辄几十万、上百万）\n・列入平台黑名单，无法再开店\n2. 平台规则纠纷：账户说封就封\n真实案例：株洲某 3C 卖家在亚马逊销售手机配件，因 “关联账号”“刷单”“虚假评论” 被平台判定违规，直接封店、冻结所有资金（约 120 万）。卖家申诉多次无果，平台不提供详细证据，维权无门。\n常见场景：\n・账号关联、IP 异常、二审不过\n・刷单、刷评、操纵排名\n・产品安全、认证缺失（如 CE、FCC、FDA）\n・侵权、假货、描述不符\n・资金提现失败、平台无故扣款\n痛点：平台规则复杂、英文沟通难、申诉周期长、成功率低，卖家往往 “叫天天不应”。\n3. 跨境交易纠纷：货款、货物、物流全是坑\n真实案例：长沙某服装卖家通过独立站卖给欧洲客户，客户收到货后以 “质量问题” 为由拒付货款，并在 PayPal 发起争议。卖家提供了质检报告，但 PayPal 因 “跨境证据不足” 直接判卖家败诉，货款被退回，货物也无法追回，损失 30 万。\n常见纠纷：\n・买家拒付、恶意退款、信用卡撤单（Chargeback）\n・货款被第三方支付平台冻结、划扣\n・货物丢失、损坏、延误（海外仓、物流商责任）\n・合同违约、定金不退、尾款拖欠\n4. 海关与合规纠纷：货物被扣、罚款、刑事风险\n真实案例：湖南某电子产品出口欧洲，未做 CE 认证，被欧盟海关扣押，货物没收 + 罚款 50 万，同时被列入欧盟 “黑名单”，后续出口全部受阻。\n常见风险：\n・未办ODI 境外投资备案，资金非法出境，被外汇局处罚\n・产品认证缺失（CE、FDA、UKCA、PSE 等），海关扣货\n・走私、偷税、虚假申报，面临刑事追责（走私普通货物罪）\n・数据出境不合规，违反 GDPR，罚款最高营业额 4%",
+  "credibility": 0.666,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2018369259676398300",
+   "author": "易女士",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1773997652
+  }
+ },
+ {
+  "id": "zh-2091820559189405890",
+  "reef": "compliance_docs",
+  "outcome": "loss",
+  "market": "FR",
+  "industry": "electronics",
+  "signals": [
+   "battery_no_docs"
+  ],
+  "safe": [],
+  "title": {
+   "en": "E-bike kits to France declared 'no battery'; lithium cells found at inspection, the exporter fined and the carrier charged $31,000",
+   "zh": "光某公司诉纳某公司、朱某海上货运代理合同纠纷案——危险品瞒报罚金的性质与金额调整"
+  },
+  "lesson": {
+   "en": "Asked directly whether the goods held batteries, the exporter said no. Misdeclared dangerous goods bring a maritime fine, the carrier's per-container penalty and port charges, and the shipper pays them.",
+   "zh": "货代专门问过是否带电池，出口商答没有。危险品瞒报会招来海事罚款、船公司按柜收取的违约金和港口费用，最终都由发货人承担。"
+  },
+  "lossUsd": 41000,
+  "text": "光某公司诉纳某公司、朱某海上货运代理合同纠纷案——危险品瞒报罚金的性质与金额调整\n出口电动车套件谎报“无电池”，不料查出锂电池，遭巨额罚款和索赔！法院最终如何裁决？\n案情回顾\n2022年7月，豪某公司准备出口一批电动自行车套件到法国，委托纳某公司负责订舱和报关。订舱时，纳某公司特意询问：“这批货里带电池吗？电池属于危险品。”豪某公司回复：“没有。”\n于是，纳某公司向光某公司顺利订下一个20尺柜的舱位，光某公司再向某船公司完成订舱。订舱单上清楚写着：如发生货物错误申报，发货人（或其代理）须承担由此产生的一切损失。\n然而，事情很快出现意外。蛇口海事局在查验时发现，这批货物中竟夹带了锂电池，属于第9类危险货物（UN编号3480）。2022年9月1日，海事局对豪某公司开出7万元罚单，原因是“夹带危险品”。\n更麻烦的是，货物因被查处滞留在港，不断产生滞箱费、堆存费等额外费用。某船公司也依据其官网公布的瞒报罚则——每个集装箱3万美元违约赔偿金，向光某公司收取了31000美元的瞒报罚金。\n光某公司在向某船公司支付这笔高额罚金及相关费用后，将纳某公司及相关负责人朱某告上法庭，要求他们连带支付总计216234.10元的瞒报罚金及其他相关损失。\n裁判结果\n广州海事法院经审理认为，某船公司虽在其网站公布了瞒报罚金标准，但其作为企业并非行政机关，其向货运代理企业收取罚金没有直接法律依据。",
+  "credibility": 0.756,
+  "kind": "story",
+  "startAt": "2022年7月,豪某公司准备出口",
+  "cutAt": "然而,事情很快出现意外",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2091820559189405890",
+   "author": "郭天喜律师",
+   "badge": "",
+   "votes": 1,
+   "authority": "4",
+   "time": 1791509332
+  }
+ },
+ {
+  "id": "zh-18747029214",
+  "reef": "compliance_docs",
+  "outcome": "loss",
+  "market": "",
+  "industry": "electronics",
+  "signals": [
+   "battery_no_docs"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Shenzhen forwarder declared UN3480 lithium batteries as general cargo; opened at the terminal and fined 100,000 yuan",
+   "zh": "瞒报谎报“不可取”!又一货代谎报危货锂电池被查,罚10万元!"
+  },
+  "lesson": {
+   "en": "Joint port and maritime checks open containers declared as general cargo. Lithium batteries need dangerous-goods booking and documents, whatever a cheap forwarder promises.",
+   "zh": "港口与海事联合执法会开箱查验按普货申报的柜子；锂电池必须按危险品订舱并备齐文件，不论便宜货代如何承诺。"
+  },
+  "lossUsd": 14000,
+  "text": "近日，深圳交通运输执法公布了一起典型案例“货代公司涉嫌将危险货物谎报为普通货物托运的违法行为”。深圳某货代公司涉及锂电池瞒报，被调查拟处10万元罚款。\n近年来，我国锂电池生产和出口量大幅增长，但锂电池的海运风险比较大，在运输时可能会发生起火、冒烟及爆炸等事故，一旦发生事故容易引起连锁反应造成不可逆转的严重后果和巨大的经济损失。\n2024年以来，深圳市交通运输行政执法支队港航大队持续加大对港口码头区域危货堆场的执法巡查力度，依法查处1宗港口作业委托人将危货锂电池谎报为普通货物托运案件。\n2024年11月7日上午，执法支队港航大队与南山海事局在妈湾集装箱码头开展联合执法行动，对危货堆场一委托作业货名为“普货锂电池”的集装箱进行开箱检查。经海事部门送检，核实为9类UN3480危货锂电池。\n根据德%2A海运有限公司的陈述，港航大队于2024年12月23日下午对深圳市%2A%2A国际货运代理有限公司（货代公司）法定代表人董某进行调查询问。\n董某表示，其司是本趟海运业务的托运人，集装箱是由其司提出进港还重委托作业的，仓租费、吊柜费、贴危标费等货物装卸作业及堆场仓储费用均由其司承担。",
+  "credibility": 0.666,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/18747029214",
+   "author": "哦哟喂",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1737039084
+  }
+ },
+ {
+  "id": "zh-2058503579808404705",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "DE",
+  "industry": "garments",
+  "signals": [
+   "brand_logo"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Yiwu exporter's container of look-alike branded T-shirts seized at Hamburg: goods confiscated and fined",
+   "zh": "千万别碰三种产品"
+  },
+  "lesson": {
+   "en": "Altering a logo slightly does not get copies past European customs, which now scans against brand databases. The buyer is blacklisted too.",
+   "zh": "把商标稍作改动也过不了欧洲海关，海关现在会比对品牌数据库；连带的进口客户也会被列入黑名单。"
+  },
+  "lossUsd": null,
+  "text": "2018年，义乌一个朋友找我喝酒。\n喝到第三杯，他哭了。\n他做了一批仿大牌的T恤。发到欧洲。货柜在汉堡港被海关扣了。\n整柜。查封。罚款。货没了。钱也回不来。\n他问我：\"Kingson，我做错了什么？\"\n我说：你没做错生意。你选错了产品。\n做了20年外贸，我见过太多人因为选错产品，一夜回到解放前。\n今天跟你聊聊，外贸人千万别碰的3种产品。\n我对每一句话负责。\n第一种：仿大牌、假货、擦边球\n很多人觉得，仿一点点，没关系。\n把LOGO改一改。字母换个位置。撑死胆大的。\n我告诉你，2024年欧洲海关查获的仿冒服装，同比增长了40%。\n以前海关抽查。现在是AI扫描。\n集装箱一过X光，系统自动比对品牌数据库。根本不用人工。\n你以为是运气不好。其实是概率问题。\n一次不出事，两次不出事。五次呢？十次呢？\n只要出一次，你的公司、你的账户、你的客户关系，全部清零。\n而且不只是你倒霉。你连带着客户一起倒霉。\n客户在目的港被海关约谈。他的公司上了黑名单。以后再进口，通道全卡。\n我见过一个英国客户，因为供应商供了一批\"擦边球\"货，被海关罚了6万英镑。\n他后来发邮件跟我说：\"Kingson，我再也找不到敢接我货的物流了。\"\n你觉得客户会记住谁？当然是记住你。\n仿牌这条路，不是赚钱，是赌命。赌赢了，赚快钱。赌输了，什么都没了。而且你永远不知道，什么时候输。\n第二种：你没控制权的\"过手货\"\n什么叫过手货？\n就是你既不生产，也不掌握原料。你只是从工厂拿货，转手卖给客户。\n看起来没风险对吧？错。\n最大风险在你身上。\n2020年，我接过一个运动卫衣的单子。\n工厂不是我自己的。我只是牵了个线。\n客户要280克抓绒。工厂说没问题。我信了。\n货到了客户手里，他一称：只有240克。\n客户发来视频。电子秤上的数字，清清楚楚。\n退货。赔款。客户没了。\n我找到工厂，工厂老板说：\"克重差一点很正常嘛，又不是不能穿。\"\n\"差一点很正常\"——这句话，我听到就想吐。\n你没办法控制工厂。你就没办法控制质量。\n但客户不管你这些。\n客户只认你。货是你卖的。出了问题，找你。\n不是工厂赔。",
+  "credibility": 0.552,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2058503579808404705",
+   "author": "brucejore",
+   "badge": "进出口贸易行业 从业人员",
+   "votes": 0,
+   "authority": "2",
+   "time": 1783565498
+  }
+ },
+ {
+  "id": "zh-684090932",
+  "reef": "fake_buyer",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "fee_upfront",
+   "big_order_bait"
+  ],
+  "safe": [],
+  "title": {
+   "en": "'Government tender' won, then the supplier had to pay a lawyer to sign and a registration fee; the buyer vanished once paid",
+   "zh": "危险!2024年最新骗局,很多外贸人已踩坑!"
+  },
+  "lesson": {
+   "en": "A real tender does not make the supplier pay the buyer's lawyer or registration costs. Urgency ('we will switch supplier') is part of the script.",
+   "zh": "真正的招标不会让供应商替买方付律师费或注册费；“赶不上交期就换别家”的催促正是套路的一部分。"
+  },
+  "lossUsd": null,
+  "text": "A公司业务满心欢喜地弄投标资料。过了一个礼拜，终于等来了签合同的通知，只是需要签署的合同跟普通合同不一样，客户说是“联邦高等法院认可”的合同，或须委托当地律师代为签署。\n签合同的前置条件是供应商需交纳律师费并在政府登记，交付注册费。\n经理犹豫了一下，请示在国外出差的老板。在此期间，客户不断催促A公司，说赶不上交期，换别家了。老板权衡了一下数额，能承受，奔着以小博大的目标，大笔一挥，批了。\n等公司交完上述各种费用后，再也无法联系上该买家。\n09\n低开发票不可取\n很多人觉得客户要求低开发票逃税是人之常情，为了加固合作关系，在不影响自己收汇退税的情况下，帮忙配合一下也没关系。但其实风险很高，一不小心就容易钱货两失。\n低开发票简单讲就是：简单来说，就是进出口发票货值不一样，出口是正常的，进口发票也是公司提供的，只不过金额更低。\n出口商被要求协助提供低面额发票，一般是为了帮助进口商逃避进口关税。\n但这样其实是违法的。低开发票面临极大的法律风险，没抓到不代表没事的。\n而且贸易风险高，进出口发票金额不一致的“黑白合同”不受任何一国的法律保护。\n当货到港时，如果进口商商誉不佳，拿着低价发票主张货权，与货代勾结赖掉尾款，此时出口商协助进口商逃税在先，追偿尾款的诉求将难以得到当地法律的支持。\n另外，就是会被进口国纳入黑名单。\n一般而言，进口发票会在海关处电子存档备案。一旦两国海关上线EDE（电子报关通关）系统，出口商作为逃税帮凶将被列入进口国海关黑名单。如信誉受损不利于企业在该国市场的长久发展。还会损坏行业整体利益。\n低开发票影响的不仅仅是中国制造的商誉，更将成为一颗随时可能被进口国引爆的“炸弹”。\n因为低开发票而导致整个行业遭遇反倾销立案调查，最后造成整个行业被进口国征收巨额反倾销税的例子，不胜枚举。\n那么，有哪些国家客户爱低开发票呢？印度、巴基斯坦、印尼、孟加拉国等比较常见，特别是印度，他们要是要求要低开发票，千万不要答应。那像欧、美、日、韩等发达国家，他们对信用比较看重，一般不喜欢逃税。\n外贸汇款\n风险规避小提示\n01\n不要有侥幸心理\n在与非洲买家贸易往来时，不要接受风险高的支付方式，远期L/C或货到付款的D/A、D/P等付款方式。最好是100％T/T预付，或T/T预付50%货款，尾款在发货前T/T支付。\n一些非洲小银行开出的L/C也是不可接受的，必须经过第三国且资信佳的银行保兑，最好采用跨国银行在当地的分支机构出具的信用证。",
+  "credibility": 0.667,
+  "kind": "story",
+  "startAt": "A公司业务满心欢喜",
+  "cutAt": "等公司交完上述各种费用后",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/684090932",
+   "author": "外贸营销探索者",
+   "badge": "",
+   "votes": 2,
+   "authority": "3",
+   "time": 1709009992
+  }
+ },
+ {
+  "id": "zh-2052402194360561703",
+  "reef": "release_without_payment",
+  "outcome": "near_miss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "old_customer",
+   "bait_small_orders",
+   "balance_against_copy",
+   "telex_early",
+   "market_excuse",
+   "balance_overdue"
+  ],
+  "safe": [
+   "deposit_30"
+  ],
+  "title": {
+   "en": "Middle East customer paid three orders promptly; on the fourth, $120,000, asked to release first 'for two weeks' and took three months",
+   "zh": "被赖过账,说说外贸收款那些真实的坑"
+  },
+  "lesson": {
+   "en": "'Balance against B/L' only protects you while you hold the originals. The seller got the money only by flying out and sitting in the buyer's office for two days.",
+   "zh": "“见提单付款”只有在你还握着正本时才有保护；卖家最后是飞过去在客户办公室门口坐了两天才把钱要回来。"
+  },
+  "lossUsd": null,
+  "text": "做外贸这么多年，什么事最让人睡不着觉？\n不是找不到客户，不是价格谈不拢，是货发出去了，钱收不回来。\n这种感觉，没经历过的人体会不到。你盯着物流信息，货到港了，客户签收了，然后……人消失了。\n说来有点丢人，我不是被赖过一次，是被赖过好几次。有些钱后来追回来了，有些到今天还挂在账上，当交学费了。\n今天闲着没事，就把这些年踩过的坑说说。你自己判断，觉得有用就记着，觉得没用就当听个故事。\n第一个坑：30%定金 + 70%见提单付款，听着很安全吧？\n这是外贸最常见的付款方式了。刚入行的时候，前辈跟我说\"这个条款很安全\"，我信了。\n前几年我有个中东客户，合作过两三次，每次都痛快打款。第四单的时候金额大了一点，12万美金。他照常付了30%定金，我安排生产，做完装柜，提单扫描件发过去。\n然后他说：\"Simple，我这边资金周转出了点问题，能不能先放货，两周之内付清尾款？\"\n两周变一个月，一个月变三个月。中间无数次催，电话打过去要么不接，要么就是\"下周一定付\"。\n最后我是怎么解决的？飞过去的。自己买机票飞过去，在他办公室门口坐了两天。钱要回来了，但来回机票加住宿花了将近两万块人民币。\n教训是什么？\n\"见提单付款\"这五个字，关键在于你什么时候放提单原件。扫描件发过去之后，如果客户在目的港有一定关系，有些国家凭扫描件+担保函就能提货。不是每个国家，但有些能。\n后来我的做法是：提单原件走银行，不直接给客户。他付完尾款，银行放单。麻烦一点，但安全。\n第二个坑：信用证，看着最安全，坑起来最狠\n做过信用证的人都知道，理论上这是最安全的付款方式——银行担保嘛。\n但信用证这东西，魔鬼在细节里。\n有一年我做了一单南美的信用证，金额不大，四万多美金。单据做好了交给银行议付，银行审了三天，回来跟我说：\"不符点，拒付。\"\n什么不符点呢？信用证上写的装运港是\"Ningbo, China\"，我提单上写的是\"Ningbo\"，没写China。\n就这俩字，四万多美金差点打水漂。\n后来虽然通过客户那边确认接受不符点把钱收回来了，但如果客户不配合呢？银行完全可以合法拒付。\n信用证的坑在于：\n它不保护你的货，它保护的是单据。单据上每一个字母、每一个标点都要跟信用证条款完全一致。差一个字母，银行就有理由不付钱。\n后来每次做信用证，我都会拿着信用证条款，一个字一个字地核对所有单据。甚至标点符号都要对。\n是的，你没看错，标点符号。\n第三个坑：老客户突然要求做OA\nOA就是赊账，先发货后付款，账期30天、60天、90天不等。",
+  "credibility": 0.756,
+  "kind": "story",
+  "startAt": "前几年我有个中东客户",
+  "cutAt": "两周变一个月",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2052402194360561703",
+   "author": "Simple外贸批发",
+   "badge": "",
+   "votes": 1,
+   "authority": "4",
+   "time": 1782111333
+  }
+ },
+ {
+  "id": "zh-2095903004205508489",
+  "reef": "lc_refusal",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "first_order",
+   "lc_discrepancy_risk"
+  ],
+  "safe": [],
+  "title": {
+   "en": "First-time exporter shipped against a Middle East letter of credit without reading it; the consignee name was one letter off and the bank refused",
+   "zh": "信用证来了别急着高兴,先看看单据这一关你过不过得去"
+  },
+  "lesson": {
+   "en": "A letter of credit guarantees payment only for documents that match it exactly. Read the credit before production and have every document checked against it.",
+   "zh": "信用证只担保“单据完全相符”时付款；排产前就要逐条审证，每份单据都要对照信用证核对。"
+  },
+  "lossUsd": null,
+  "text": "一句话结论：信用证不是银行担保你收到钱，是担保“单据没问题就能收到钱”——单据做错了，货再好也收不到钱。前提是开证行资信可靠、国家外汇环境正常。\n前两天有个客户给我打电话，声音都急了。第一次做出口，中东的客户给他开了一张信用证，他一看有银行兜底，货生产完就发运了，压根儿没细看信用证条款。结果银行审单的时候发现，提单上的收货人名称跟信用证要求差了一个字母，直接被算成不符点，客户那边银行拒付。\n他问我：就差一个字母，至于吗？\n至于。这就是信用证运作的逻辑。\n很多人以为信用证是“银行担保付款”，其实不准确。银行审的是单证相符，不是货好不好；银行只审单据表面，不负责核实货物真实情况。你要的货不对，那是收货以后买家跟你打官司的事；单据跟信用证对不上，银行有理由不付钱，这一步它连货都不看。\n所以老外贸圈有句话：信用证业务，卖的是单据，不是货物。\n几个最容易踩的不符点，都是小地方：\n一是单据上的信息对不上信用证。品名、数量、金额、唛头，信用证怎么写你就得怎么写，多一个字母、少一个单词，都可能被挑成不符点。尤其注意拼写，上一段那个客户的教训就是差一个字母。另外别忘了“单单一致”：发票、提单、装箱单之间的品名、数量、金额也得互相对得上，单据之间互相矛盾同样是不符点。\n二是交单期和效期过期。",
+  "credibility": 0.552,
+  "kind": "story",
+  "startAt": "第一次做出口",
+  "cutAt": "结果银行审单的时候发现",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2095903004205508489",
+   "author": "进出口找瀚而普",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1792975132
+  }
+ },
+ {
+  "id": "zh-1965405430290313339",
+  "reef": "compliance_docs",
+  "outcome": "loss",
+  "market": "",
+  "industry": "",
+  "signals": [
+   "cert_not_mentioned"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Small European order needed CE; testing cost more than the profit, so the seller shipped without it and the container was held at port",
+   "zh": "外贸出口到不同的国家和地区分别需要什么认证证书?"
+  },
+  "lesson": {
+   "en": "When the buyer says a certificate is needed, it is the market's entry rule, not the buyer being difficult. Price it in or decline the order.",
+   "zh": "客户说需要认证，那是市场准入规则，不是客户刁难；要么把费用算进报价，要么不接这单。"
+  },
+  "lossUsd": null,
+  "text": "做外贸这些年，我见过两种人被“认证”折磨疯。\n一种是觉得认证就是“形式主义”，能省则省；另一种是刚接单就想去做全套认证，结果钱花光了，订单黄了。\n我自己踩过坑。2015年那会儿接了个欧洲客户的小订单，对方说：“需要CE认证。” \n我一查报价——整整要两万多人民币。 当时利润才一万，我当即决定“先出货再说”。 \n结果货刚上船，人家QC抽查发现没CE标志，整柜被扣港口。 那一刻我才明白：有时候不是客户在刁难你，而是国家在刁难客户。\n一、出口欧盟：CE 是“门票”，不是“装饰贴纸”\nCE 是“Conformité Européenne”的缩写，意思是“符合欧盟安全要求”。 \n只要是进入欧盟市场的产品，几乎都要贴CE标志。它不是政府审批，而是自我声明 + 检测报告支撑。 \n但你别以为能随便贴。 \n很多工厂贴完CE连标准号都不知道。万一客户抽查没检测报告，你那张“CE贴纸”，比假发票还危险。\n我见过有家同行卖灯具给德国客户，没通过EN标准的安规测试，客户直接退货，损失十几万。 \n出口欧盟不做CE，就像没带身份证去机场。你可能能混进去，但走不远。\n二、出口美国：FCC、FDA、UL，哪个都能要你命\n美国的认证是出了名的“分工细”。 \n电子产品要FCC，食品和医疗要FDA，家电类可能还得UL安全认证。 \n我有个朋友做美容仪器的，FDA认证整整搞了一年。 \n他说那感觉就像在跟美国政府谈恋爱—— 每天都在补资料，每次都被拒绝，但又不敢分手。\n最坑的是，很多中间商会把“FDA认证”当营销点。你上网一搜，全是“FDA registered”“FDA approved”字样。其实 registered 只是注册，approved 才是真正审核通过。 \n所以美国认证的原则是：别信别人说有，要看证书号。\n三、出口英国：Brexit 之后改贴 UKCA\n英国脱欧之后，CE不香了，要改贴UKCA（UK Conformity Assessed）。\n 听起来挺新，但本质就是英国版CE。",
+  "credibility": 0.757,
+  "kind": "story",
+  "startAt": "2015年那会儿接了个欧洲客户的小订单",
+  "cutAt": "结果货刚上船",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://www.zhihu.com/question/378825836/answer/1965405430290313339",
+   "author": "Master蔡浩",
+   "badge": "",
+   "votes": 2,
+   "authority": "4",
+   "time": 1761369170
+  }
+ },
+ {
+  "id": "zh-2073055391794123676",
+  "reef": "compliance_docs",
+  "outcome": "loss",
+  "market": "",
+  "industry": "electronics",
+  "signals": [
+   "cert_not_mentioned"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Bluetooth products to the EU with ordinary CE (LVD and EMC) but no radio-equipment certification; held at port, sent back, over 30,000 yuan lost",
+   "zh": "CE-RED无线指令"
+  },
+  "lesson": {
+   "en": "Anything with a radio transmitter, Bluetooth included, needs CE under the radio equipment directive; an ordinary CE report is void for it. Check the certificate type, not just that one exists.",
+   "zh": "带无线发射功能（包括蓝牙）的产品需要CE-RED认证，普通CE报告对它无效；要核对证书类型，而不只是有没有证书。"
+  },
+  "lossUsd": 4300,
+  "text": "做外贸和跨境电商多年，今年踩了入行以来最不值、最憋屈的合规大坑，直接亏损3万+。 复盘整个事故，我发现绝大多数中小卖家、工厂业务员，至今还分不清 普通CE（LVD+EMC） 和 CE-RED无线指令 的区别。 很多人一味贪便宜、凭老经验办事，最后导致货物欧盟扣货、原路退回、订单违约赔付，损失远比省下的几百块认证费多得多。 今天结合我的真实翻车经历，系统讲清楚两者的核心差异、高频误区以及2026年最新合规要求，帮大家彻底避开这个高危坑。\n一、我的真实翻车经历：省几百，亏三万 上个月我一批带蓝牙功能的数码产品发往欧盟，为了节省成本，没有做专项合规认证，只做了常规的普通CE（低电压LVD+电磁兼容EMC）。 以往行业很多人侥幸通关，我也默认“有CE报告就能清关、上架亚马逊、Temu”。 结果货到欧洲港口直接被扣，海关合规核查判定：无线射频产品，普通CE报告无效，不符合欧盟市场准入要求。 后续产生一系列连锁损失：\n・货物滞留高额仓储费、滞港费\n・整柜货物原路退回的国际运费\n・海外客户订单违约赔偿金\n・延误档期导致的客户流失、店铺权重受损 短短半个月，纯亏损3万多，完全是可以百分百规避的纯冤枉钱。 事后我彻底摸清了核心逻辑：带无线发射功能的产品，普通CE直接作废，唯一合规方案是CE-RED指令认证。\n二、硬核科普：普通CE vs CE-RED 本质区别 很多卖家有一个致命认知误区：CE是统一证书，一套报告通用于所有电子产品。 事实是：CE不是单一认证，是欧盟一系列指令的统称，不同产品对应完全不同的合规标准，混用直接违规。\n1.普通CE（LVD+EMC） 适用对象：无任何无线射频功能的普通电器 比如常规灯具、风扇、普通电源、小家电、有线设备等。 测试范围仅包含两项：电气安全、电磁兼容，只保障产品基础使用安全，不涉及任何射频合规。\n2.CE-RED（2014/53/EU 无线电设备指令） 适用对象：所有主动发射/接收无线信号的产品 覆盖市面上绝大多数跨境爆款：蓝牙耳机、蓝牙音箱、智能手表、WiFi摄像头、无线充电器、遥控设备、带蓝牙/2.4G的户外储能电源、IoT无线模块等。",
+  "credibility": 0.666,
+  "kind": "story",
+  "startAt": "上个月我一批带蓝牙功能的数码产品发往欧盟",
+  "cutAt": "结果货到欧洲港口直接被扣",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2073055391794123676",
+   "author": "暴怒战神",
+   "badge": "",
+   "votes": 1,
+   "authority": "3",
+   "time": 1787034980
+  }
+ },
+ {
+  "id": "zh-2080961292366627923",
+  "reef": "customs_seizure",
+  "outcome": "loss",
+  "market": "",
+  "industry": "electronics",
+  "signals": [
+   "brand_logo",
+   "under_invoice"
+  ],
+  "safe": [],
+  "title": {
+   "en": "Exporter declared 'lids' through cross-border e-commerce; inspection found 200 phones bearing a registered brand: confiscated, fined and sued",
+   "zh": "跨境出口贴牌他人商标,侵权!"
+  },
+  "lesson": {
+   "en": "Misdescribing goods to slip branded items through adds a false declaration to the infringement. The brand owner can then sue for damages as well.",
+   "zh": "用错误品名夹带品牌商品，等于在侵权之外又加上一条虚假申报；品牌方还可以另行起诉索赔。"
+  },
+  "lossUsd": null,
+  "text": "案情简介\n A公司系第62***号（以下简称案涉商标）等注册商标权利人，案涉商标核定使用范围为第9类，涵盖网络路由器、智能手机、穿戴式行动追踪器等商品类别，且均在注册有效期内。2024年4月，海关查获B公司拟出口到境外的手机，经查验，该批手机使用了案涉商标标识。后海关向A公司发送《确认知识产权状态通知书》，经A公司申请，海关扣留了该批手机。\n 经查，B公司以跨境电商方式向海关申报出口“盖子”等货物，但其实际出口货物中包含使用案涉商标的手机200余台。据此，海关对B公司作出“没收侵权货物并处以罚款”的行政处罚决定。\n A公司主张，自家品牌知名度高，而B公司作为国内企业，理应知晓该商标归属，却仍出口销售侵权产品，严重侵害其注册商标专用权，故诉至法院，请求判决B公司赔偿经济损失15万元。\n法院审理\n 本案系侵害商标权纠纷。A公司作为案涉注册商标权利人，在商标有效期内依法享有注册商标专用权，应受法律保护。根据《中华人民共和国商标法》规定，销售侵犯注册商标专用权的商品，属侵犯注册商标专用权的行为。\n 本案中，被控侵权商品与A公司注册商标核定使用的商品类别属于同种商品，B公司出口销售侵权商品的行为，已经构成对A公司的注册商标专用权的侵害，应当依法承担停止侵权、赔偿损失等法律责任。鉴于A公司未举证证明其因B公司的侵权行为所遭受的实际损失或B公司因侵权行为所获得的利益，法院综合考虑A公司商标的知名度、B公司侵权行为的性质、后果，以及A公司为制止侵权行为所支付的合理开支等因素，综上酌定B公司赔偿A公司经济损失（含维权合理开支）3万元。判决已生效。\n鹏法君说法\n 商标是企业的无形资产，承载着品牌信誉和市场价值。本案中，B公司未经许可擅自出口销售贴有案涉商标的手机，攀附A公司品牌，不仅侵害了A公司的注册商标专用权，还容易误导消费者，损害A公司多年累积的品牌信任与声誉，理应依法承担赔偿责任。\n 鹏法君提醒，法律坚决打击侵犯注册商标专用权的行为。\n任何企图攀附他人商标“搭便车”、损害权利人的合法权益的行为，都将受到法律的严肃追究。\n广大从事进出口贸易的企业，要强化知识产权合规意识，切莫企图通过贴牌攀附他人品牌谋取不当利益，否则将承担民事赔偿、行政乃至刑事责任。",
+  "credibility": 0.552,
+  "kind": "report",
+  "source": {
+   "kind": "zhihu",
+   "url": "https://zhuanlan.zhihu.com/p/2080961292366627923",
+   "author": "知产财经",
+   "badge": "",
+   "votes": 0,
+   "authority": "2",
+   "time": 1788919888
+  }
+ }
+]

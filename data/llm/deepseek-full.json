@@ -1,0 +1,4635 @@
+{
+ "web-250a55a6": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": "服装",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "IT",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "email_anomaly",
+     "evidence": "自己当天给意大利客户发送的一份电子邮件,遭到了黑客的非法入侵",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "account_change",
+     "evidence": "邮件里的收款人姓名和收款账户均遭到篡改",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "cert_not_mentioned",
+     "evidence": "Italy requires CE",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.6
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-b578322f": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": "两轮电动车动力电池",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "TZ",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": true,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "lookalike_email",
+     "evidence": "注册了一个与企业官方邮箱仅差一个字母的高仿邮箱",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.97
+    },
+    {
+     "id": "overpay_refund",
+     "evidence": "“客户把他们的邮箱、邮件和相关的付款证明发给我们,我们才发现他付款付错了账户",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "account_change",
+     "evidence": "冒充企业名义向非洲客户发出收款账号已变更的虚假指令",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "brand_logo",
+     "evidence": "故事要从两个月前说起:一笔10万美元的货款落入“高仿邮箱”陷阱,惠州警方连夜紧急止付,全额追回",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "battery_no_docs",
+     "evidence": "Product contains a lithium battery; no UN38.3 or MSDS mentioned",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.7
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-70a3663c": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "桂圆干",
+   "industry": "agri",
+   "quantity": "八吨",
+   "market": "MY",
+   "incoterm": null,
+   "payment": "10% deposit, balance within one week after arrival",
+   "depositPct": 10,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "第一次合作时,林伟订了两吨,货到了之后验得仔细,付款也爽快,还夸老周的货“成色好,味道正”",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "林伟是马来西亚的老客户,三年前经人介绍认识的。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "老周一直觉得,这个马来西亚华人做生意规矩,讲信用,所以这次林伟说要八吨,老周连定金都没多要,只收了10%,剩下的货到港后一周内结清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "只收了10%,剩下的货到港后一周内结清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到港后一周内结清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "另外,让他三天内付款,逾期的话,每天按千分之五付违约金",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "货收到了,但质量跟样品差太多,我们最多只能按每公斤18块结算,总价62万",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "62万已经是我们能给的最高价了,你要是同意,我们马上打款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "他的厂子不大,十几号工人,旺季时忙得脚不沾地,淡季时就在厂里喝茶、看行情",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "他要么给全款,要么退货,退货我就亏运费,还可能卖不出去",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "第一次合作时,林伟订了两吨,货到了之后验得仔细,付款也爽快,还夸老周的货“成色好,味道正”。从那以后,每年都要订几吨,慢慢成了老客户。老周一直觉得,这个马来西亚华人做生意规矩,讲信用,所以这次林伟说要八吨,老周连定金都没多要,只收了10%,剩下的货到港后一周内结清。",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "剩下的货到港后一周内结清",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "林伟的公司叫‘南洋贸易有限公司’,在吉隆坡注册,还在营业。",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-1bf08e4a": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "套筒扳手、棘轮工具",
+   "industry": "hardware",
+   "quantity": "一个高柜工具",
+   "market": "AE",
+   "incoterm": null,
+   "payment": "30%定金,70%见提单副本七天内付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "fee_upfront",
+     "evidence": "为了追钱,律师费、公证认证、跨国沟通又是一笔",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "70%见提单副本七天内付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到付款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "客户指定的一家宁波小 货代",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "telex_early",
+     "evidence": "订单约定70%见副本付款,系统就在\"发提单副本、电放、放正本\"每一步卡一道:尾款未到账,发货单上的放货状态死死锁在\"未放行\",任何放货指令都录不进去、也出不了门,业务员私下答应客户也没用",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "订单约定70%见副本付款,系统就在\"发提单副本、电放、放正本\"每一步卡一道:尾款未到账,发货单上的放货状态死死锁在\"未放行\",任何放货指令都录不进去、也出不了门,业务员私下答应客户也没用",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "电话开始不接",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "市场不好",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "originals_held",
+     "evidence": "正本提单还压在老韩抽屉里",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "open_account",
+     "evidence": "70%见提单副本七天内付清",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "市场不好,这批工具我最多再给你五万,不要拉倒",
+     "quoted": true,
+     "confidence": 0.99,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-8b4f1324": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "家具",
+   "industry": "furniture",
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": "预付10%定金,见提单副本付款",
+   "depositPct": 10,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "对方抛出72万美金大额订单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "first_order",
+     "evidence": "通过某国际论坛结识尼日利亚某公司",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "fee_upfront",
+     "evidence": "尤其是尼日利亚这类 关税 政策 复杂的市场, “高关税 骗局 ” 易让企业陷入两难",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "虽付款条件比湖南公司“30%预付”的常规要求宽松,但看着对方“实力证明”,湖南公司最终还是同意了10%的定金。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "预付10%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "先给正本提单,提货后一个月付尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "telex_early",
+     "evidence": "先给正本提单,提货后一个月付尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "尾款无着落",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "货物到港前3天,尼日利亚公司负责人失联",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "货物已到港,尼日利亚公司却不清关",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "虽付款条件比湖南公司“30%预付”的常规要求宽松,但看着对方“实力证明”,湖南公司最终还是同意了10%的定金",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_confirmed",
+     "evidence": "• 优先选“高安全付款方式”: 尽量 100% T/T 预付,或“30%预付+70%发货前T/T” ,也可 “不可撤销即期 信用证 +欧美第三国银行保兑” (尼日利亚本地银行信用风险高)",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "今天,我们通过湖南某公司的经历,看看一份 信用报告 如何打破僵局,守住货款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "见提单副本付款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "originals_held",
+     "evidence": "此时交出提单又怕对方赖账",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-0ab2747d": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "balance_withheld",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "精密轴承套圈",
+   "industry": "machinery",
+   "quantity": null,
+   "market": "AT",
+   "incoterm": null,
+   "payment": "30%预付款+70%尾款,末批交货后30天内付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "balance_overdue",
+     "evidence": "但5.88万欧尾款?一分没到!",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "你们产品质量有问题!表面粗糙度超标!给我造成了1.2万欧损失!",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付款+70%尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "open_account",
+     "evidence": "70%尾款,末批交货后30天内付清",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "末批交货后30天内付清",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "要求尾款直接砍到4.5万欧!",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-dd465f0f": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "木质家具",
+   "industry": "furniture",
+   "quantity": "一宗",
+   "market": "KR",
+   "incoterm": "FOB",
+   "payment": "凭提单复印件向买家主张货款",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "fee_upfront",
+     "evidence": "(备案的提单及承运人是需要交纳保证金的,这使得提单相对安全",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "collect_and_forward",
+     "evidence": "货代从船公司取得船东单后直接就可以将其寄给国外的代理人,国外货代收到船东单后即可从船公司提货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "卖家拿到提单后依据约定凭提单复印件向买家主张货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "卖家备齐货后依据买家指示向青岛货代A订舱并交货",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "house_bl",
+     "evidence": "国内出口商得到的是货代签发的提单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "但直到货到目的港也未见收货人付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "6. 投中信保,对冲风险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "to_order_bl",
+     "evidence": "5. 使用以开证行为收货人的指示提单也是可取的,这样可以让银行紧紧控制货物权,防止无单放货的风险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "carrier_bl",
+     "evidence": "该种贸易方式下通常产生两套提单:船东单和货代单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "originals_held",
+     "evidence": "虽然提单还在自己手上",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-75523ca3": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion",
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "电子",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "ES",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "email_anomaly",
+     "evidence": "电脑及所属邮箱已遭黑客攻击",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "account_change",
+     "evidence": "收款银行更改为境外某银行,要求根据所附账户支付货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "telex_early",
+     "evidence": "承运人依法应当凭正本提单放行货物,或是在电放操作模式下凭托运人电放指示、通知或保函放行货物",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "cert_not_mentioned",
+     "evidence": "Spain requires CE",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.6
+    },
+    {
+     "id": "old_customer",
+     "evidence": "收货人西班牙S公司与科技公司之间存有长期货物出口销售贸易业务往来",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "尚未收到西班牙S公司货款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "originals_held",
+     "evidence": "一式三份全套正本提单由科技公司持有",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "carrier_bl",
+     "evidence": "签发已装船正本提单",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a0946711": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "sample_harvest",
+   "abandon_squeeze",
+   "compliance_docs",
+   "customs_seizure"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "BR",
+   "incoterm": "CIF",
+   "payment": "T/T",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "free_samples",
+     "evidence": "应客户要求,用对方的UPS到付账号寄了一个免费样品",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "他们只收了客户15%的订金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "见空运提单COPY件后付清所有余款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "结果到港后客户又提出货收到了再付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "straight_bl",
+     "evidence": "空运提单不是物权证明,客户只要证明自己是提单上的收货人就可以提货。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "他却不回复我了",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "结果到港后客户又提出货收到了再付款,这怎么能同意呢?然后,客户就说不要货了",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "剩下70%的货放了很久之后,只能亏本打折出售",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%订金,70%发货前付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "空运提单这是某客户外贸生涯的第一坑客户是意大利的,前期谈判都很顺利,付款方式也蛮好:30%订金,70%发货前付清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "to_order_bl",
+     "evidence": "再次,提单不要做记名提单,最好做指示提单,TO ORDER 或者 TO ORDER OF SHIPPER,如果客户不提货,我们可以退运或转卖",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "客户以急需货为由让我们先发部分空运,剩下的走海运,见空运提单COPY件后付清所有余款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "sample_freight_seller",
+     "evidence": "等运费账单送来时,他却拒付了",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-bff8fa76": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "工具",
+   "industry": "hardware",
+   "quantity": "245件",
+   "market": "BR",
+   "incoterm": null,
+   "payment": "O/A",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "”宋宝声告诉记者,以往不敢接的新客户、大订单现在都敢接了",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "first_order",
+     "evidence": "公司营销副总宋宝声介绍说,以往,为保证交易的安全性,公司要求绝大部分新客户都采取预付货款的方式,这相对减弱了公司出口商品的竞争力",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "国际贸易中,出口企业采用赊销方式出口商品,面临着一系列收汇风险,倘若国外进口方或其银行发生破产、无力偿付、拖欠等信用问题不能按时支付货款,出口方货款将遭到损失",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "应付款日到来时,巴西客户却以资金短缺等理由,迟迟不肯付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "资金短缺",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "向中国出口信用保险公司山东分公司提出索赔",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-0a9f9ad0": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "MY",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "market_excuse",
+     "evidence": "这是福州分行深化涉诈涉赌资金链治理、筑牢金融反诈防线的生动缩影,也是警银协同守护企业资金安全的标杆战例",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "email_anomaly",
+     "evidence": "企业邮箱被诈骗分子非法篡改",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "account_change",
+     "evidence": "收到冒充“客户”发送的马来西亚收款账户信息",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-c3c87ee3": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "abandon_squeeze",
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "五金产品",
+   "industry": "hardware",
+   "quantity": null,
+   "market": "IN",
+   "incoterm": null,
+   "payment": "D/P",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "collect_and_forward",
+     "evidence": "单据寄出满一个月仍未收回货款,我方开户行收到境外代收行通知,买家明确拒绝赎单,全套单据留存代收行,银行等待卖家下达单据处置指令,本文讲解完整处理步骤与风险要点",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "若客户因资金周转困难无力付款,仅有两种可行方案,一是在目的港寻找新买家就地转售货物,二是办理货物退运回国",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "dp_da",
+     "evidence": "采用 D/P 付款交单结算",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "lc_discrepancy_risk",
+     "evidence": "非洲市场 存在买家与当地银行恶意串通拒付的情况,银行刻意挑出单据不符点拒绝承付,拖延至货物被海关低价拍卖,买家借机低价购入货物,该类风险需要提前警惕",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "货物长期滞留存在海关罚没风险",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "如果是国际市场同类产品价格大幅下跌,客户为规避亏损选择违约,可与对方协商降价",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "谈判可回顾过往良好合作经历,表达对市场行情波动的理解,争取协商解决问题",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "若协商无果且损失金额较大,可通过出口信保、贸促会、商务部、外交渠道等途径向买家追责,也可依托国内官方机构对接当地政府协助协调",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "单据寄出满一个月仍未收回货款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-cde369fd": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": "电子",
+   "industry": "electronics",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "定金",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "email_anomaly",
+     "evidence": "境外B公司的电子邮箱存在漏洞,被人入侵后篡改了收款信息",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "account_change",
+     "evidence": "收款账户被人篡改,并不是其公司的账号",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "王先生迟迟没有收到货款定金,随即与境外B公司进行核实",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "境外B公司已经将定金打入邮件发送的指定账户,并提供了打款截图及汇款账号截图",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-3d2e69d3": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "玻璃器皿",
+   "industry": "hardware",
+   "quantity": null,
+   "market": "GR",
+   "incoterm": null,
+   "payment": "O/A",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "“以前遇到长账期、大额订单,首先想到的是风险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "“以前遇到长账期、大额订单,首先想到的是风险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "custom_goods",
+     "evidence": "2023年深化期:投保额超300万美元,中国信保开始对企业外贸团队开展定制化培训,企业风险管理理念进一步强化",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "突然以各种理由恶意拖欠货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "中国信保发挥了关键作用——接到报案后，迅速启动全流程介入，从取证核实到跨境追讨，凭借专业的理赔追偿服务推进问题解决，最终帮助安华玻璃成功获得约9.7万美元赔付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "记者了解到,中国信保今年还为其免费提供10份海外买方资信报告和1份提单报告,帮助企业精准甄别高风险客户,主动避开合作陷阱",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "一家希腊客户在收到价值10万美元的货物后，突然以各种理由恶意拖欠货款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a7e5ec78": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "机械",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "在此之前,双方已经交易多次",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "原本应该到期支付的余款迟迟没有音讯",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "今(17)日,记者从我国政策性出口信用保险机构——中信保重庆分公司了解到,海外疫情仍然严峻,叠加部分国家地区货币贬值、市场动荡等因素,渝企出口面临的海外信用风险有所攀升",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "向中国信保重庆分公司报损",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "open_account",
+     "evidence": "原本应该到期支付的余款",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-232378b6": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "fee_upfront",
+     "evidence": "该留学中介向其推荐了一个声称可以帮忙兑换外币的中间人侯某,对方自称手里有大量美元且正好近期有兑换人民币的需求,二人交易可以省去不少手续费,于是商定兑换25万美元",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "对方联系姚先生，称已将25万美元转入姚先生的银行账户，并将转账支票截图发给姚先生。姚先生在银行App查看账面余额后信以为真，立即在对方的催促下将180多万转入对方提供的银行卡内。可没过多久，姚先生惊然发现自己银行账户内的25万美元居然被“撤回”了",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "cheque_payment",
+     "evidence": "并将转账支票截图发给姚先生",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "third_party_payer",
+     "evidence": "警方提示:有留学、出境旅游、外贸等换汇需求的,务必遵守我国外汇管理制度,选择正规金融机构办理跨境业务",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "可没过多久,姚先生惊然发现自己银行账户内的25万美元居然被“撤回”了,且中间人侯某也联系不上,姚先生意识到可能被骗了,赶紧报警",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-93b306de": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "abandon_squeeze",
+   "open_account_default",
+   "lc_refusal",
+   "release_without_payment",
+   "compliance_docs",
+   "customs_seizure"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "IN",
+   "incoterm": "FOB",
+   "payment": "T/T + L/C + D/P + D/A + O/A",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "vetting",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "一、客户背调:大单诱惑面前,先查底子",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "first_order",
+     "evidence": "✅ 首单优先方案:30%–50% 预付款,尾款见提单副本付清再放单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "合作稳定的老客户,也不要无条件放宽付款条件",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "警惕一上来就说百万大单、长期返单,但是不愿意付定金、只想先看样、要求赊销的客户",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "可以根据历史回款记录适度调整,但不要直接改成货到付款、月结",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "✅ 首单优先方案:30%–50% 预付款,尾款见提单副本付清再放单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "可以根据历史回款记录适度调整,但不要直接改成货到付款、月结",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "dp_da",
+     "evidence": "很多老外贸的共识:常规 D/P、D/A 托收, 不建议做印度客户 ,风险极高中华人民共...",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_soft_clause",
+     "evidence": "✅ 大额订单:选择知名银行开立的 即期不可撤销信用证(L/C) ,仔细审证,警惕软条款,比如 “以客户现场检验合格才付款” 这类陷阱条款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_weak_bank",
+     "evidence": "印度本地部分小银行信用证兑付稳定性偏弱,尽量选国际大行保兑",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "尽量不要做 FOB + 客户指定货代",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "straight_bl",
+     "evidence": "谨慎记名提单(Consignee 直接写买家名字),优先做指示提单,方便控货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "但不少外贸同行兴冲冲拿下订单,最后却遭遇尾款拖欠、客户拒收、滞港费暴涨、想退运却退不回来的窘境",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "但不少外贸同行兴冲冲拿下订单,最后却遭遇尾款拖欠、客户拒收、滞港费暴涨、想退运却退不回来的窘境",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "❌ 避开:货到港再付尾款、放账、D/A 远期托收,非常容易被恶意挑质量问题压价、拒付",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "❌ 避开:货到港再付尾款、放账、D/A 远期托收,非常容易被恶意挑质量问题压价、拒付",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "另外注意印度外汇管制,卢比汇率波动大,合同优先约定美元等硬通货结算,提前沟通汇款时效,预留汇率波动缓冲空间",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "under_invoice",
+     "evidence": "以关税太高、GST 上涨为由,要求低报货值:低报属于走私风险,一旦被海关查到,卖家也会被牵连,绝对不要配合",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "✅ 首单优先方案:30%–50% 预付款,尾款见提单副本付清再放单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "同时建议投保出口信用保险,一旦发生拖欠、拒收,降低损失",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "to_order_bl",
+     "evidence": "谨慎记名提单(Consignee 直接写买家名字),优先做指示提单,方便控货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "third_party_inspection",
+     "evidence": "质量标准:明确验收标准、检测项目、异议期限,约定 出货前第三方验货(SGS 等) ,出货前拍照、视频留证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_confirmed",
+     "evidence": "印度本地部分小银行信用证兑付稳定性偏弱,尽量选国际大行保兑",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "一、客户背调:大单诱惑面前,先查底子",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-66cbbad6": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_payment",
+   "fake_buyer",
+   "open_account_default",
+   "payment_diversion",
+   "lc_refusal",
+   "release_without_payment",
+   "sample_harvest"
+  ],
+  "deal": {
+   "product": "电子",
+   "industry": "electronics",
+   "quantity": null,
+   "market": null,
+   "incoterm": "FOB",
+   "payment": "T/T + L/C + O/A",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "对新客户、陌生客户及大额订单,必须收取足额预付款,严禁零预付先发货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "first_order",
+     "evidence": "对新客户、陌生客户及大额订单,必须收取足额预付款,严禁零预付先发货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lookalike_email",
+     "evidence": "随后注册高度仿冒的邮箱,伪装成工作人员向境外客户发送“临时账户变更通知”,诱导货款转入诈骗账户",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "email_anomaly",
+     "evidence": "黑客通过木马程序潜伏在企业邮箱后台,监控往来 邮件 与订单细节",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fee_upfront",
+     "evidence": "在敲定意向后,不以产品价格为由,反而以资质审核、渠道入驻保证金、 服务 费等名目要求卖家先行支付前置费用,收款后立刻失联",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "advance_for_visitor",
+     "evidence": "骗子抛出匹配度极高的订单,沟通顺畅但不支付定金,反而以预付海运费、产品认证费、清关保证金等名目,要求卖家先行垫付各类费用,积少成多骗取资金",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "套路一:虚假水单与伪造转账凭证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "cheque_payment",
+     "evidence": "套路二:境外支票延时转账诈骗",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "account_change",
+     "evidence": "随后注册高度仿冒的邮箱,伪装成工作人员向境外客户发送“临时账户变更通知”,诱导货款转入诈骗账户",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "骗子通过伪造官网、资信 报告 及荣誉资质,打造“优质长期采购商”人设,甚至谎称是 中国信保 高级会员,以此骗取赊销或长账期合作",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "骗子精准利用跨境转账的 时间 差及外贸人“见单放心”的惯性思维,诱导卖家零预付、全款铺货或提前发货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_soft_clause",
+     "evidence": "其开具的信用证格式正规,但暗藏大量软条款、模糊表述及隐性限制条件,开证行多为境外小众或缺乏公信力的银行",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_weak_bank",
+     "evidence": "避坑核心: 接到信用证订单后,务必专业审核全部条款,重点排查软条款与模糊项,同步核验开证行资信",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "套路六:指定货代无单放货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "telex_early",
+     "evidence": "全程严控提单流转,绝不提前放单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "一旦出现拖欠或跑路,熟人介绍人无赔付能力,损失全由卖家承担",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "一旦货物发出,骗子即刻撤回转账或失联,导致卖家货款两空",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "导读:做外贸久了会发现:真正压垮订单的从来不是价格内卷、客户压价,而是防不胜防的诈骗和套路",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "骗子精准利用跨境转账的 时间 差及外贸人“见单放心”的惯性思维,诱导卖家零预付、全款铺货或提前发货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "骗子通过伪造官网、资信 报告 及荣誉资质,打造“优质长期采购商”人设,甚至谎称是 中国信保 高级会员,以此骗取赊销或长账期合作",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "second_channel_confirm",
+     "evidence": "避坑核心: 建立“电话核实 + 官方主邮箱确认 + 盖章纸质文件”的三重核验机制",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-59b6b48c": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": "FOB",
+   "payment": "L/C",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "nominated_forwarder",
+     "evidence": "FOB贸易方式,国内出口企业接受国外进口客商指定,将货物交该指定货代。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "house_bl",
+     "evidence": "交易中应收取一切和货物有关的信息,列如订单回单、集装箱装箱记录等,最重要是获取提单,至少获取货代提单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "致使国内出口企业收货款不能",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-99089837": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "五金、灯具、箱包、餐具、饰品、袜子等小商品",
+   "industry": "electronics",
+   "quantity": "23个柜",
+   "market": "JO",
+   "incoterm": null,
+   "payment": "10%订金,货到后结清尾款",
+   "depositPct": 10,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "他突然下了一笔大单,单笔金额超17万元,品类覆盖五金、灯具、箱包、餐具、饰品、袜子等小商品",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "每笔都爽快付10%订金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到后很快结清尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "货一发出,人就消失了。 电话不接,邮件不回,WhatsApp已读不回。 整整15天联系不上",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "电话不接,邮件不回,WhatsApp已读不回。 整整15天联系不上",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "他先找了几家商户,下了三五笔小单,每笔都爽快付10%订金,货到后很快结清尾款",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "因为之前合作顺利",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "货到后很快结清尾款",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a44c884a": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "lc_refusal"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "L/C",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "lc_soft_clause",
+     "evidence": "本文深入探讨出口企业在外贸信用证交易中面临的常见风险类型,包括软条款陷阱、欺诈性单据、银行信用波动、汇率变动等,并通过真实的贸易纠纷案例,帮助外贸B2B企业负责人及业务经理识别风险,并提出切实可行的风险防范策略,例如严格信用证审核、引入保兑行、购买出口信用保险、供应商管理建议等",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "、欺诈性单据、银行信用波动、汇率变动等,并通过真实的贸易纠纷案例,帮助外贸B2B企业负责人及业务经理识别风险,并提出切实可行的风险防范策略,例如严格信用证审核、引入保兑行、购买出口信用保险、供应商管理建议等",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_confirmed",
+     "evidence": ",包括软条款陷阱、欺诈性单据、银行信用波动、汇率变动等,并通过真实的贸易纠纷案例,帮助外贸B2B企业负责人及业务经理识别风险,并提出切实可行的风险防范策略,例如严格信用证审核、引入保兑行、购买出口信用保险、供应商管理建议等",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-4612ed64": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "lc_refusal",
+   "customs_seizure",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "服装",
+   "industry": "garments",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "L/C",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "overpay_refund",
+     "evidence": ",客户多付滞港费 3 万",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "lc_soft_clause",
+     "evidence": "坑 5:信用证\"软条款\"没看出来 → 客户永远可以拒付",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "货到港了,客户说\"我们不付钱了,你把货拉回去\"",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "客户要求\" 降价 30% \",否则退货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "to_order_bl",
+     "evidence": "真实案例 : 客户写提单收货人\"To Order of XXX Bank\"(凭 XXX 银行指示)",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "cert_ready",
+     "evidence": "玩具 HS 编码涉及 3C 认证 (中国) 和 CE 认证 (欧盟)",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "rules"
+  }
+ },
+ "web-ba0141bd": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "US",
+   "incoterm": null,
+   "payment": "账期 60 天",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "同类避坑清单:第一,新客户一律前 T/T 或信用证,放账额度按合作时长阶梯提升,别一步到位给 60 天",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "货出完两个月后,邮箱里收到的不是水单而是一封律师函——品牌申请破产保护,供应商货款进入破产清偿序列",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "账期 60 天",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "第二,年出货额超过一定规模的客户必须投保出口信用险,费率低、杠杆高,是外贸最划算的保险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "合作两年的美国中小品牌",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "货出完两个月后,邮箱里收到的不是水单而是一封律师函",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-0f75fd98": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "lc_refusal"
+  ],
+  "deal": {
+   "product": "工具",
+   "industry": "hardware",
+   "quantity": "500 台",
+   "market": "AE",
+   "incoterm": null,
+   "payment": "L/C",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "lc_soft_clause",
+     "evidence": "信用证中的软条款是出口商面临的最常见风险之一,通常会导致拒付、发货延迟或财务损失",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-2c54ba94": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "工具",
+   "industry": "hardware",
+   "quantity": null,
+   "market": "BR",
+   "incoterm": null,
+   "payment": "L/C",
+   "depositPct": 100,
+   "hasBattery": false,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "nominated_forwarder",
+     "evidence": "指定中方货代在目的港控货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "telex_early",
+     "evidence": "使用**电放提单(Telex Release)**需谨慎,务必确认货款到账后再通知放货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "信用风险扩散: 买方可能借此压价或拖欠其他订单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "信用风险扩散: 买方可能借此压价或拖欠其他订单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "坚持“见款放单”:收到全款前绝不寄出正本提单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "4. 投保信用保险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "Deposit 100%",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e39cebaf": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "服装",
+   "industry": "electronics",
+   "quantity": "107箱",
+   "market": "GB",
+   "incoterm": "CIF",
+   "payment": "付款交单 (D/P)",
+   "depositPct": 20.34,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "dp_da",
+     "evidence": "结汇方式付款交单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "国泰公司未收到涉案货物货款的《未收汇证明》",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "carrier_bl",
+     "evidence": "再查明,敬海公司与英属洋际公司的代理协议书载明:敬海公司作为其在上海和宁波港的代理,负责海运进出口货物运输事宜,船公司提单的发放由敬海公司负责,海运费由英属洋际公司在香港或目的港安排支付",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "cert_not_mentioned",
+     "evidence": "United States requires FCC",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.6
+    },
+    {
+     "id": "straight_bl",
+     "evidence": "收货人O公司",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "originals_held",
+     "evidence": "国泰公司持有货物的全套正本提单",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-6a3a2a92": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "LATAM",
+   "incoterm": "FOB",
+   "payment": "O/A",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "尽量避免长期使用FOB条款,尤其是新客户、小客户、高风险地区客户,降低货权失控概率",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "open_account",
+     "evidence": "这类纠纷多发于FOB指定货代、赊销订单、海外老客户合作场景,维权周期长、举证难度大、损失难以追回",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "这类纠纷多发于FOB指定货代、赊销订单、海外老客户合作场景,维权周期长、举证难度大、损失难以追回",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "telex_early",
+     "evidence": "长期合作老客户、赊销订单,货主放松警惕,提前电放、寄单,极易出现客户拒付尾款、无单放货跑路问题",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "全款未到账前,坚决不寄正本提单、不做电放、不出具放货保函",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.8
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Latin America",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "rules"
+  }
+ },
+ "web-76d91c98": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "customs_seizure"
+  ],
+  "deal": {
+   "product": "手机、平板电脑等",
+   "industry": null,
+   "quantity": "4897台",
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "brand_logo",
+     "evidence": "标注有醒目的“OPPO”“VIVO”“Lenovo”商标标识的手机、平板。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "under_invoice",
+     "evidence": "这些货物并非出口申报时所述的“开关、玩具”",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-aacd4096": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "compliance_docs"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": "DDP",
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "cert_ready",
+     "evidence": "很多做中东 DDP 专线的货主容易混淆,沙特 SABER 与阿联酋 ECAS 认证不能直接通用,分属两个独立监管体系,不能一证双清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-0cbff8a1": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_payment",
+   "lc_refusal",
+   "customs_seizure"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": "L/C",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "slip_before_funds",
+     "evidence": "除了这种直白的骗局,更具迷惑性的是伪造银行水单、付款凭证等手段,伪造文件看似正规完备,不少外贸新人信以为真发出货物,最终却发现客户失联,货款彻底无法追回",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lc_discrepancy_risk",
+     "evidence": "曾有国内企业出口价值106万美元的发电机组,采用即期信用证结算,货物发出后,开证行既未提出单据不符点,也迟迟不履行付款义务,导致企业货款长期无法回笼",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "除了这种直白的骗局,更具迷惑性的是伪造银行水单、付款凭证等手段,伪造文件看似正规完备,不少外贸新人信以为真发出货物,最终却发现客户失联,货款彻底无法追回",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "拉各斯等主要港口常年拥堵,清关流程不透明,货物滞留港口数月仍处于审核状态的情况屡见不鲜,持续产生的滞港费会不断压缩企业利润,让商家苦不堪言",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "下面就让宏鹏发外贸综合服务带你了解安全合作准则:一是坚持TT全款到账后再发货,拒绝低比例预付款等不合理要求",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-90ba1bca": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "customs_seizure",
+   "sanctions_funds"
+  ],
+  "deal": {
+   "product": "无人机",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "RU",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": true,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "sanctions_destination",
+     "evidence": "Destination: Russia",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "battery_no_docs",
+     "evidence": "Product contains a lithium battery; no UN38.3 or MSDS mentioned",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.7
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-49cfff63": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "设备",
+   "industry": "machinery",
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": "OA60天赊销",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "slip_before_funds",
+     "evidence": "多次声称已经完成付款，还发来模糊不清的转账截图，却始终无法提供银行到账凭证",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "open_account",
+     "evidence": "剩余大额 尾款 按照 OA60 天的赊销方式支付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "直至最后彻底失联",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "big_order_bait",
+     "evidence": "言语间满是对后续长期合作的承诺",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "始终没有收到这笔大额尾款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "只用了短短几天的线上沟通，就爽快敲定了合作意向",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-c24ebdf3": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "建材",
+   "industry": null,
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": "30%预付+70%见装柜视频后付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "广东 公司因轻信尼日利亚客户\"账户冻结\"说辞先放货,18.5万 美元 被拖欠两年半",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "18.5万美元 尾款 ,一拖就是 两年半",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付+70%见装柜视频后付清",
+     "quoted": false,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "old_customer",
+     "evidence": "妥妥的老客户关系",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "先放货吧,解冻立马付",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "先放货吧,解冻立马付",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-9e1aec7e": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "工程机械 专用橡胶密封套件",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "30%预付T/T，剩余70%尾款凭海运提单副本电汇支付",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "承诺货物入库 30 日内结清 72450 欧元尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.93
+    },
+    {
+     "id": "telex_early",
+     "evidence": "请求先安排电放 提货",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.96
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "货物提走满 30 天, 塞浦路斯公司却 未按约定付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "部分密封件硬度不达标",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30% 预 付款 T/T",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.99
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "若 7 日内未结清,我方将向 当地 法院提交 欧盟 督促令申请,塞浦路斯适用欧盟统一督促令程序,流程简易、成本低,文书生效后自动录入企业公开商业征信,会在信用报告留下永久负面标记,直接影响银行信贷审批、大型项目资信审查",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "建议:合同中约定14天内书面提出异议+指定检测机构,逾期视为质量合格",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "剩余 70% 尾款 凭 海运 提单 副本电汇 支付",
+     "quoted": true,
+     "confidence": 0.97,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "对方称 工厂 生产线急需备货,仓库 库存 缺口巨大,请求先安排电放 提货 ,承诺货物入库 30 日内结清 72450 欧元尾款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货物入库 30 日内结清 72450 欧元尾款",
+     "quoted": true,
+     "confidence": 0.92,
+     "by": "llm"
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "终端工厂项目暂缓回款滞后",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e159d395": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "polo",
+   "industry": "garments",
+   "quantity": "3批(2个20呎GP,1个40呎GP)",
+   "market": "AE",
+   "incoterm": "FOB Shanghai",
+   "payment": "30%预付定金,70%尾款在交货前付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "要求上海公司先行电放",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "迪拜客户仍欠尾款3000多美元,迄今未还",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "第三个订单到货后,迪拜客户借口资金紧张,拖延付款,同时出具保函,要求上海公司继续生产发货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "old_customer",
+     "evidence": "前两个订单正常收款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "前两批货物付款相对及时,以此建立双方信任,这是前期放线钓鱼的常见做法",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "迪拜客户借口资金紧张,向上海公司出具所谓的《保证函》,要求上海公司先行电放",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "按FOB Shanghai条件向迪拜公司出口",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "迪拜客户共回签4份PI(形式发票)",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "前两个批次的货款见提单付清(压5000美元定金)",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "Shipping charges of 3rd container of USD.XXX we are liable to pay to the shipping agent in Dubai at the time of releasing the container.",
+     "quoted": true,
+     "confidence": 0.5,
+     "by": "llm"
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "70%尾款在交货前付清",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-eec68318": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "面料",
+   "industry": "hardware",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "D/A 90天",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "随着越南成衣订单回流, 越南公司 接到来自 欧洲 品牌 的大单,遂向 浙江公司 下了一笔总价值48万美元的面料采购订单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "cheque_payment",
+     "evidence": "浙江公司 收到预付款后 按约生产 发货 , 越南公司 承兑汇票后顺利提走全部货物",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "尾款支付方式从“见提单副本 付款 ”改为“D/A 90天”",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "鉴于此次单量较大, 越南公司 以资金周转和抢占生产窗口期为由,恳请将尾款支付方式从“见提单副本 付款 ”改为“D/A 90天”",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "鉴于此次单量较大, 越南公司 以资金周转和抢占生产窗口期为由,恳请将尾款支付方式从“见提单副本 付款 ”改为“D/A 90天”,并出示了所谓的终端品牌订单佐证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "dp_da",
+     "evidence": "当 D/A 90天到期后",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "拖欠时长:4个月",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "面料存在轻微手感差异",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "剩余70%尾款,共计33.6万美元",
+     "quoted": false,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "双方 有超过两年的合作历史",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "此前, 越南公司 通过100% 前 T/T 或30%预 付款 +70% 尾款 见 提单 副本的方式,累计下了约8笔小额 订单 ,总金额未超过15万美元,回款一直较为准时,双方建立了初步信任。\n随着越南成衣订单回流, 越南公司 接到来自 欧洲 品牌 的大单,遂向 浙江公司 下了一笔总价值48万美元的面料采购订单。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e0515df4": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "balance_withheld",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "小型挖掘机+配套工具",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "预付30%,尾款70%收货调试后30天内付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "overpay_refund",
+     "evidence": "你名下那些设备我都查到了,拖下去只会多付利息、砸自己招牌",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "拖欠11.06万美元 尾款 长达5个月",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "你们设备有小瑕疵,影响我效率了",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "想 砍价 要 折扣",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "预付30%",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "open_account",
+     "evidence": "约定预付30%,尾款70%收货调试后30天内付清",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "尾款70%收货调试后30天内付清",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "全部石沉大海",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a799c59d": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "电梯",
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": "15% deposit, 85% balance within 45 days after shipment",
+   "depositPct": 15,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "阿联酋公司应在电梯出厂 发货 日起的45天内支付剩余85%的尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "只收取15%的预付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "直到约定截止日期,对方都未做出任何付款响应",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "因此,提醒所有 外贸人 , 交易前预先对合作方进行资信背调是必不可少的环节 ,根据具体的授信额度调整赊销比例,能够有效降低风险、减少损失",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "临沂公司破例 只收取15%的预付款",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "双方签字盖章的合同",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e4cb757f": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "铝合金型材",
+   "industry": null,
+   "quantity": null,
+   "market": "EG",
+   "incoterm": null,
+   "payment": "三成定金, 尾款到港前付清; 后请求先放货后付款",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "先放货后 付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "眼见内部追款5个月,19.95万美元一分都没要回来",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "外汇管制不影响合同项下的支付责任,拖延理由不成立",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Egypt",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Egypt",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "鉴于过去数次良好的合作",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "请求先放货后 付款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "先放货后 付款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "先放货后 付款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "三成定金",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "按照 合同",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-8588d979": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "工具",
+   "industry": "hardware",
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": "赊销",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "双方交易一直使用赊销的方式进行交易",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "债务方称:当前其公司现金流存在问题、资金周转困难,无法确定何时能够支付款项",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "拖欠时长:18个月",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "负责人失联",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "阿联酋公司是浙江公司合作多年的 老客户 。双方交易多次,一直各负其责,十分愉快。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货物显示签收后,阿联酋公司却迟迟 未完成 付款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-699e2ec4": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": "定制瓷砖",
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "30%预付款+70%发货前电汇(T/T)",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "production",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "本案中,山东公司与南非公司约定的交易方式为“30%预付款 + 70%发货前电汇(T/T)”,虽优于赊销,但仍存在买方拖延付款、货物积压的风险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "申请延期15天",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "custom_goods",
+     "evidence": "该批瓷砖为南非公司专属定制,无法转售给其他客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "拖欠金额:89600 美元",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "南非兰特兑美元 汇率 波动大、资金周转紧张",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "后期出现回复延迟、态度敷衍,甚至刻意回避沟通的情况",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "出于长期合作考量同意延期",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "合同签订后",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "发货前电汇",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "债务公司在营、本地经营12年,无破产、逃废债务迹象",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-55af4b26": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "电子产品",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "IN",
+   "incoterm": null,
+   "payment": "60 天月结",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "60 天月结",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "2024 年 8 月全面停付。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "债务方后续提出交期延误、 产品 质量问题,声称遭受终端索赔,要求大额扣减货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "对 285 万美金本金大幅压价",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "调取债务方本地信用报告,结合当地专业意见评估:",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "cert_not_mentioned",
+     "evidence": "India requires BIS",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.6
+    },
+    {
+     "id": "old_customer",
+     "evidence": "自 2022 年起,安徽企业向印度公司供应 电子产品 ,前期履约回款正常。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "2023 年起 付款 周期持续拉长, 60 天月结逐步延长至一年。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "双方全程无书面合同,交易条款、账期约定仅口头达成。",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-08067984": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "PVC 发泡板",
+   "industry": null,
+   "quantity": "多批",
+   "market": "IN",
+   "incoterm": null,
+   "payment": "OA",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "对新客户或信用评级不明的客户,优先采用预付款+尾款见 提单 副本(如30% T/T in advance + 70% T/T ag ai nst B/L copy)的付款方式,或者在交易中保留对货物的控制权(如采取 信用证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "对方是长期合作的大客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "open_account",
+     "evidence": "本案采用纯赊销(OA)方式",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "对于确需给予信用账期的老客户,也应根据其实际信用表现设定合理的赊销额度和账期上限,做到“动态监控、有进有退”",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "对新客户或信用评级不明的客户,优先采用预付款+尾款见 提单 副本(如30% T/T in advance + 70% T/T ag ai nst B/L copy)的付款方式,或者在交易中保留对货物的控制权(如采取 信用证 +全套正本提单控制),确保货款未到账前物权不转移",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "拖欠金额:247833.05美元",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "直至印度公司失联",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "对新客户或信用评级不明的客户,优先采用预付款+尾款见 提单 副本(如30% T/T in advance + 70% T/T ag ai nst B/L copy)的付款方式,或者在交易中保留对货物的控制权(如采取 信用证 +全套正本提单控制),确保货款未到账前物权不转移",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "credit_insurance",
+     "evidence": "条件允许时,建议购买出口信用保险,将不可控的国家风险与买方信用风险适度转移,在发生拖欠时能够获得一定比例的赔付,有效缓冲损失冲击",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "货物先行出运、货款事后结算",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "每次货物交付后,对方都会留一部分尾款未支付",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-b445e586": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "五金",
+   "industry": "hardware",
+   "quantity": null,
+   "market": "MY",
+   "incoterm": null,
+   "payment": "30%定金+70%见提单付款；后改为先放货月底结清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "先放货承诺月底结清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "telex_early",
+     "evidence": "先放货",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "被连续拖延6个月",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "2025年9月出货后,对方以\"资金紧张\"为由请求先放货承诺月底结清,东莞基于信任同意,结果被连续拖延6个月,期间多次让步甚至给5% 折扣 ,确认 欠款 12850 美元 仍拒不支付",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "2025年9月出货后,对方以\"资金紧张\"为由请求先放货承诺月底结清,东莞基于信任同意,结果被连续拖延6个月,期间多次让步甚至给5% 折扣 ,确认 欠款 12850 美元 仍拒不支付",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "专家接案后寄送追款函无果,随即调查发现债务方高度依赖银行授信,精准援引马来西亚《2010年信用报告机构法》,警告7日内不付将上报CCRIS及CTOS征信平台",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "东莞公司跟马来西亚客户合作好多年",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "30%定金+70%见 提单 付款",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "资金紧张,先放货,11月底一定结",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "先放货,11月底一定结",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a65af706": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "自行车",
+   "industry": null,
+   "quantity": null,
+   "market": "KR",
+   "incoterm": null,
+   "payment": "原为出货前全款结清，后调整为收货后支付上一笔订单部分货款",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "first_order",
+     "evidence": "在外贸企业经营 管理 中,客户风控体系往往存在明显短板:企业普遍重视新客户资信审核,却对长期合作老客户放松管控,默认“合作久=无风险”",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "open_account",
+     "evidence": "收货后支付上一笔 订单 部分货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "收货后支付上一笔 订单 部分货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "账款逾期时长达到 29 个月",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "长期失联、拖延",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "quality_claim",
+     "evidence": "针对债务方提出的质量问题、人员受伤、金额争议等抗辩理由",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "本案交易双方为 深圳 贸易企业与 韩国 本土 自行车 贸易商, 9 年稳定合作周期内,前期交易风控规范,严格执行预付全款模式,账款流转健康",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "9 年稳定合作周期内",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "将 “ 出货前全款结清 ” 调整为 “ 收货后支付上一笔 订单 部分货款 ”",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "未通过书面 合同 变更,仅以口头方式松动 付款 条件",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-03cda406": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds",
+   "payment_diversion",
+   "fake_buyer"
+  ],
+  "deal": {
+   "product": "不锈钢锅",
+   "industry": null,
+   "quantity": "6500只",
+   "market": "TH",
+   "incoterm": null,
+   "payment": "全额货款（通过外汇公司）",
+   "depositPct": 100,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "lookalike_email",
+     "evidence": "“不知道什么时候邮箱被黑了, 骗子建了个假邮箱,和真的只差了一个字母 ,我和客户也没注意,一直和骗子对接",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "email_anomaly",
+     "evidence": "1. 钓鱼链接",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "visit_staging",
+     "evidence": "最后和我说商旅卡过期了,出关需要支付5千延期费,需要我帮忙",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "overpay_refund",
+     "evidence": "客户联系他说,其他供应商没有美金账户, 多打的钱麻烦黄先生帮忙转交",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "brand_logo",
+     "evidence": "除此之外,香港银行佣金骗局、土耳其海关骗局、假冒知名公司等骗局,也没有销声匿迹,各位外贸人一定要擦亮眼睛,提高警惕",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "third_party_payer",
+     "evidence": "客户通过外汇公司支付了全额货款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "客户通过外汇公司支付了全额货款,黄先生随后准备发货。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-19f3e4f2": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "bank transfer",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "合作多年的老客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "lookalike_email",
+     "evidence": "使用一个高度仿冒其公司的邮箱联系客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "account_change",
+     "evidence": "声称原收款账户变更",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-87620b9c": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "fake_buyer",
+   "abandon_squeeze",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "五金建材; 小家电",
+   "industry": "hardware",
+   "quantity": "6个柜",
+   "market": "NG",
+   "incoterm": null,
+   "payment": "30%预付款,尾款装船前付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "对方当场敲定 6 个柜订单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "first_order",
+     "evidence": "把实地资信核验作为新客户开发的前置环节,坚守安全结算条款,拒绝提前垫付资金,才能规避商业欺诈,守住货款安全",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fee_upfront",
+     "evidence": "对方以政府项目中标需要缴纳履约保证金为由,要求支付 12 万美金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "advance_for_visitor",
+     "evidence": "只要对方提出预付保证金、临时借款、疏通清关关系等资金要求,立刻暂停合作,启动风险排查",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "连续三年合作,该买家付款零逾期,订单体量逐年递增",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "转口贸易 与灰色 清关 普遍,货物到港后压价、 弃货 的商事 纠纷 高发",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "disguise_destination",
+     "evidence": "转口贸易 与灰色 清关 普遍,货物到港后压价、 弃货 的商事 纠纷 高发",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "剩余 尾款 在装船前足额付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30% 预 付款 执行",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "连续三年合作,该买家付款零逾期",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "后续实地走访核实,这家小型企业在尼日利亚南部布局了完整的建材线下分销网络,订单稳定性极强。",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "资金转出之后,采购企业所有联系方式全部中断",
+     "quoted": true,
+     "confidence": 0.98,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-c496b153": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": "汽车产品",
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "第三方打款至个人账户",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "third_party_payer",
+     "evidence": "国外的客户委托第三方向我的账号打了一笔5万元的货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "做外贸生意多年的资深商家向记者介绍,在对外贸易往来的过程中,由于不同客户所在国家的外汇政策不同,所以在交易过程中也会遇到比较复杂的情形,如交易时可能需要第三方的货代参与处理交易,因此资金方面也面临着较多的风险,时有账户因交易资金的问题出现被冻结的情形",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "由于此前也与这家客户合作过",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "rmb_private_account",
+     "evidence": "谢女士便提供了收款的个人账户。在11月13日下午,谢女士收到一笔5万元的货款。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-9ffea302": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": "电子",
+   "industry": "electronics",
+   "quantity": "两整柜",
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "email_anomaly",
+     "evidence": "从今年 6 月开始,这位老板的企业邮箱就出现异常:自己收不到往来业务邮件,唯独下属账号能正常接收消息",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "rmb_private_account",
+     "evidence": "不仅伪造全新收款银行账户,还制作带假冒公章、仿冒员工签名的电子版授权书,整套流程以假乱真,完全骗过海外合作客户,买家稀里糊涂就把大额货款转入了骗子私人账户",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "account_change",
+     "evidence": "不仅伪造全新收款银行账户,还制作带假冒公章、仿冒员工签名的电子版授权书",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "当海外客户对陌生收款账号产生质疑、回邮求证时,所有确认邮件都会被黑客全程拦截,真实供需双方完全失联",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "brand_logo",
+     "evidence": "顺着线索层层核对才发现,早就有黑客悄悄入侵企业邮箱,利用技术手段拦截双方所有业务沟通邮件,还高仿企业身份伪造邮件内容,套路国外买家",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "lookalike_email",
+     "evidence": "注册 仅有一个字母之差 的高仿镜像邮箱",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "原本坐等近 11 万美元货款到账,可迟迟没收到回款",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "常年稳定对接欧洲海外客户",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-41afd6a4": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": "LED显示屏",
+   "industry": "electronics",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "50% deposit, balance before shipment",
+   "depositPct": 50,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "account_change",
+     "evidence": "印尼的买方在交易过程中，收到了“电子厂业务员”发出的邮件，要求变更信息，把余款34500美元汇至中国建设银行广东江门支行。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "email_anomaly",
+     "evidence": "如果诈骗分子入侵了企业邮箱，以企业的身份向客户发送银行账户更改信息，恐怕就防不胜防了。记者昨日从长沙县商务局了解到，今年3月份，长沙县一家电子设备厂不幸“中招”",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "考虑到长期建立起来的客户关系，电子厂无奈只得发货。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "3月7日，印尼的买方向该厂汇出货款的一半作为定金。",
+     "quoted": true,
+     "confidence": 1,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-93a76c2a": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "open_account_default",
+   "abandon_squeeze",
+   "customs_seizure"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "大额订单强制配套出口信用 保险 ,对冲突发经营风险",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "合作 6 年的海外老客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "逾期时长: 4 个月",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "buyer_silent",
+     "evidence": "对方直接切断联络,拒接来电、不回复 邮件",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "货物抵达 目的港 后长期搁置,滞港时长接近 4 个月,滞港费用持续攀升",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "针对乌干达、 尼日利亚 这类高风险国家订单,优先采用款到发货或者高比例预付款 结算",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "本土竞品 销售 同 品牌 货品,其被限制在当地市场销售,货物无法正常 清关 售卖",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "实地信息核查显示,买方处于正常存续经营状态,不存在资金破产问题",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-facbff33": {
+  "model": "deepseek-v4-pro",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": "钢材",
+   "industry": "metals",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "rmb_private_account",
+     "evidence": "2020年11月19日,赵先生的中行卡收到了老外安排打来的人民币货款,当天晚上他把钱转入稠州银行,导致两张卡都被山东寿光警方冻结",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ }
+}

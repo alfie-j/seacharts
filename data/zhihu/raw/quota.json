@@ -1,0 +1,75 @@
+{
+ "request": {
+  "kind": "quota"
+ },
+ "fetchedAt": 1795975555,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": [
+   {
+    "APIID": "global_search",
+    "APIName": "全网搜索",
+    "TotalQuota": 10,
+    "TotalUsed": 9,
+    "RemainingQuota": 1
+   },
+   {
+    "APIID": "zhihu_search",
+    "APIName": "知乎搜索",
+    "TotalQuota": 10,
+    "TotalUsed": 10,
+    "RemainingQuota": 0
+   },
+   {
+    "APIID": "hot_list",
+    "APIName": "热榜",
+    "TotalQuota": 2,
+    "TotalUsed": 0,
+    "RemainingQuota": 2
+   },
+   {
+    "APIID": "question_discovery",
+    "APIName": "问题发现",
+    "TotalQuota": 10,
+    "TotalUsed": 0,
+    "RemainingQuota": 10
+   },
+   {
+    "APIID": "zhida_openai",
+    "APIName": "直答",
+    "TotalQuota": 2,
+    "TotalUsed": 0,
+    "RemainingQuota": 2
+   },
+   {
+    "APIID": "tools",
+    "APIName": "小工具",
+    "TotalQuota": 2,
+    "TotalUsed": 0,
+    "RemainingQuota": 2
+   },
+   {
+    "APIID": "knowledge",
+    "APIName": "知识库",
+    "TotalQuota": 10,
+    "TotalUsed": 0,
+    "RemainingQuota": 10
+   },
+   {
+    "APIID": "user_data",
+    "APIName": "知乎用户数据",
+    "TotalQuota": 1000,
+    "TotalUsed": 0,
+    "RemainingQuota": 1000
+   },
+   {
+    "APIID": "creator",
+    "APIName": "创作能力",
+    "TotalQuota": 10,
+    "TotalUsed": 0,
+    "RemainingQuota": 10
+   }
+  ]
+ }
+}

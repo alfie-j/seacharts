@@ -1,0 +1,264 @@
+% Sea Chart (海图) product plan book, English.
+% Compile with XeLaTeX (needs the fonts Noto Sans and Noto Sans CJK SC):  xelatex planbook-en.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Noto Sans}
+\xeCJKDeclareCharClass{Default}{"2018,"2019,"201C,"201D}
+\setCJKmainfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{amssymb}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,backgrounds}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{quiet}{HTML}{59636E}
+\definecolor{rule}{HTML}{C9CFD6}
+\definecolor{accent}{HTML}{1F6FD1}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\linespread{1.12}
+\emergencystretch=2em
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.5em}
+\setlist{itemsep=0.25em,topsep=0.3em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\todo}{\item[$\square$]}
+\newcommand{\done}{\item[\rlap{$\square$}\hspace{0.12em}\raisebox{0.1ex}{\footnotesize$\checkmark$}]}
+
+\begin{document}
+
+{\LARGE\bfseries Sea Chart (海图)}\par
+\vspace{0.2em}
+{\large Zhihu-grounded risk charts for exporters}\par
+\vspace{0.4em}
+{\color{quiet}Product plan book \textperiodcentered{} Zhihu Hackathon S3 \textperiodcentered{} Track: AI × 出海 \textperiodcentered{} Team ACE \textperiodcentered{} December 2026}\par
+\vspace{0.8em}
+
+Sea Chart reads an exporter's deal papers, marks the places on the route from inquiry to payment where other exporters lost money on the same terms, and backs every warning with the Zhihu posts of the people it happened to.
+
+\section{Project at a glance}
+
+\begin{tabularx}{\linewidth}{@{}P{3.2cm}L@{}}
+\toprule
+Project & Sea Chart (海图) \\
+Competition & Zhihu Hackathon S3 \textperiodcentered{} Greater Bay Area Co-Creation Season (知乎黑客松 S3 \textperiodcentered{} 湾区共创季) \\
+Track & AI × 出海 \\
+Team & ACE \textperiodcentered{} Alfie John, Chou Jui-ting \\
+Contact & \href{mailto:alfiejessonj@gmail.com}{alfiejessonj@gmail.com} \\
+Live demo & \href{https://seacharts.netlify.app/}{seacharts.netlify.app} (public, no sign-in) \\
+Repository & \href{https://github.com/alfie-j/sea-chart}{github.com/alfie-j/sea-chart} \\
+Form & Web application, English and Chinese, works on desktop and phone \\
+Status & Working demo, non-commercial; no pricing \\
+\bottomrule
+\end{tabularx}
+
+In one line: a general AI model can tell an exporter that a deal looks risky; Sea Chart shows them the real exporters on Zhihu who signed the same terms, what they lost, and what they would do differently.
+
+\section{The problem}
+
+Small exporters rarely lose money for lack of translation; they lose it on terms they accepted weeks before the loss. A buyer names his own forwarder, asks for a telex release, pays the balance ``after arrival'', or pays from a third party in another country. Each looks harmless on the day.
+
+\textbf{Users.} Sales staff and owners at small and mid-sized Chinese export firms, many in the Greater Bay Area, who handle overseas inquiries over email and WhatsApp without a trade-finance department behind them.
+
+\textbf{The pain, in their own words.} Zhihu holds hundreds of first-hand accounts from these exporters. From 1,404 Zhihu and web items collected through the open platform, we annotated 63 Zhihu posts as cases. They cover 13 recurring hazards; the most common are:
+
+\begin{tabularx}{\linewidth}{@{}Lr@{}}
+\toprule
+Hazard & Cases on Zhihu \\
+\midrule
+Cargo released without payment (forwarder or telex release) & 11 \\
+Goods seized or held at customs & 8 \\
+Open account or credit terms not paid & 7 \\
+Tainted funds: payments that freeze the seller's account & 6 \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Why it is still hard.} The lessons exist, but they are buried in long posts, written after the fact, and found only by someone who already knows what to search for. A first-time exporter does not know that ``our forwarder will handle the bill of lading'' is the sentence to worry about.
+
+\section{What Sea Chart does}
+
+The user pastes what they have about a deal and gets a chart of where it can go wrong, the proof for each warning, and a reply that closes the gap. No account is needed.
+
+\begin{enumerate}
+\item \textbf{Paste the deal.} The buyer's email or WhatsApp thread, the proforma invoice, or the seller's own notes, in English or Chinese. Four sample deals are built in, labelled as hand-written: a Shenzhen speaker order to Dubai, a furniture order to Brazil written in Chinese, an email asking to change the bank account for a payment, and a well-protected repeat order from Germany.
+\item \textbf{See the chart.} The deal's route runs from inquiry through sampling, terms, production, shipping and arrival to payment. Each hazard is marked where the loss would land, with a line to the last point where it is still cheap to avoid. The boat shows where the deal is now.
+\item \textbf{See why.} The sentences in the user's own papers that raised each hazard are highlighted. A warning the seller cannot trace to their own words is not shown.
+\item \textbf{Read the precedents.} Each hazard lists the matching Zhihu posts: the author, upvotes, Zhihu's authority level, what happened, what was lost, the lesson, and a link to the original post.
+\item \textbf{See where veterans disagree.} For three contested questions (for example, whether to accept the buyer's forwarder) both camps are shown with links, rather than one rule presented as settled.
+\item \textbf{Send a safer reply.} The countermeasures become ordinary commercial terms in a draft reply, written in the language the buyer used.
+\item \textbf{Rehearse the push-back.} The user can practise the negotiation: the AI plays the buyer resisting the new terms, and a coach explains what each move usually means.
+\item \textbf{Ask Zhihu.} A tab sends a follow-up question to Zhihu Direct Answer (知乎直答) and shows the sourced reply.
+\end{enumerate}
+
+A well-protected deal produces an empty chart that says ``no matching posts'', never ``safe'': the system is not an alarm that always rings.
+
+\needspace{14cm}
+\section{How it works}
+
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw=quiet!70, rounded corners=3pt, minimum width=4.9cm, minimum height=1.55cm, text width=4.6cm, align=flush center, font=\small},
+  main/.style={box, draw=accent, line width=1pt, fill=accent!10},
+  arr/.style={-latex, draw=quiet!80, line width=0.6pt},
+  lane/.style={draw=rule, rounded corners=4pt, inner sep=8pt},
+  lanelabel/.style={font=\footnotesize\bfseries, text=quiet, anchor=north west},
+  node distance=0.7cm and 0.75cm]
+\node[box] (platform) {{\bfseries Zhihu open platform}\\[1pt]{\color{quiet}Zhihu search, web search, question answers}};
+\node[box, right=of platform] (saved) {{\bfseries Saved responses}\\[1pt]{\color{quiet}1,404 items, each pinned to the day first fetched}};
+\node[box, right=of saved] (cases) {{\bfseries Case base}\\[1pt]{\color{quiet}63 posts as signals, loss, lesson and link}};
+\node[box, below=1.6cm of platform] (papers) {{\bfseries Deal papers}\\[1pt]{\color{quiet}buyer email, invoice, seller notes}};
+\node[box, right=of papers] (readers) {{\bfseries Two readers}\\[1pt]{\color{quiet}rules + DeepSeek; each quote must match the papers}};
+\node[box, right=of readers] (matcher) {{\bfseries Precedent matcher}\\[1pt]{\color{quiet}deal signals vs.\ cases, weighted by rarity}};
+\node[box, below=of readers] (model) {{\bfseries DeepSeek}\\[1pt]{\color{quiet}names the hazards it sees in the deal}};
+\node[main, below=of matcher] (chart) {{\bfseries The chart}\\[1pt]hazards, Zhihu posts, countermeasures};
+\node[box, below=of model] (ask) {{\bfseries Ask Zhihu}\\[1pt]{\color{quiet}Direct Answer, live, only when asked}};
+\node[box, below=of chart] (reply) {{\bfseries Reply and rehearsal}\\[1pt]{\color{quiet}safer terms, drafted in the buyer's language}};
+\begin{scope}[on background layer]
+\node[lane, fit=(platform)(cases), inner ysep=14pt, yshift=6pt] (lane1) {};
+\node[lane, fit=(papers)(matcher)(reply), inner ysep=14pt, yshift=6pt] (lane2) {};
+\end{scope}
+\node[lanelabel] at ([xshift=4pt,yshift=-3pt]lane1.north west) {Built ahead of time (offline)};
+\node[lanelabel] at ([xshift=4pt,yshift=-3pt]lane2.north west) {For each deal (live)};
+\draw[arr] (platform) -- (saved);
+\draw[arr] (saved) -- (cases);
+\draw[arr] (cases) -- node[right, font=\footnotesize, text=quiet] {cases} (matcher);
+\draw[arr] (papers) -- (readers);
+\draw[arr] (readers) -- (matcher);
+\draw[arr] (papers.south) |- (model.west);
+\draw[arr] (model) -- (chart);
+\draw[arr] (matcher) -- (chart);
+\draw[arr] (chart) -- (reply);
+\draw[arr] ([xshift=-1.2cm]chart.south) |- ++(0,-0.35) -| (ask.north);
+\end{tikzpicture}
+\end{center}
+
+{\small\color{quiet}Every warning traces to the user's own words and a saved Zhihu case.}
+
+The case base is built ahead of time from saved Zhihu responses, so the core flow spends no live quota; for each deal, the model names the hazards and the matcher attaches the Zhihu cases that back them.
+
+\section{Zhihu open capabilities used}
+
+Zhihu content is the evidence layer of the product, and all of it comes through the open platform API; nothing is scraped.
+
+\begin{tabularx}{\linewidth}{@{}P{3.5cm}LP{3.1cm}@{}}
+\toprule
+Capability & Role in Sea Chart & When it is called \\
+\midrule
+Zhihu search (知乎搜索) & Finds exporters' first-hand accounts; the source of the 63-case base & Offline, every response saved \\
+Web-wide search (全网搜索) & Finds trade-loss stories on other websites, used only as the independent test set so it never overlaps the case base & Offline \\
+Question answers (问题回答) & Reads many answers under one question, to show where experienced exporters disagree & Offline, saved \\
+Direct Answer (知乎直答) & The Ask Zhihu tab: sourced answers to the user's follow-up questions & Only when the user asks \\
+Zhihu login (OAuth) & Optional sign-in, so users can keep their deals; not required to use the product & Planned (see Delivery status) \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Quota.} The account's free tier is 10 calls a day for each search interface and 2 for Direct Answer; paid calls are 20 yuan per 1,000 for Zhihu search and Direct Answer and 5 yuan per 1,000 for web-wide search. The core flow needs no live call: the case base is built ahead of time from saved responses, so any number of judges can chart deals without spending quota. The only live call is Direct Answer, made when a user asks a question; when quota runs out the app says so plainly and still shows four saved Direct Answer replies.
+
+\section{Evidence}
+
+On real stories cut just before the loss, Sea Chart with DeepSeek flagged the true hazard in 92\% of cases, and 95\% of the hazards the model got right came with a matching Zhihu post.
+
+\textbf{The test.} A deal in progress has no ending, so the test must not either. We took 24 trade-loss stories from websites other than Zhihu, none in the case base, and cut each by hand at the sentence where the loss is revealed. Each method read only what the seller knew at that point.
+
+\begin{tabularx}{\linewidth}{@{}LP{2.6cm}P{3.2cm}@{}}
+\toprule
+Method, 24 stories cut before the loss & True hazard flagged & Wrong extra flags per story \\
+\midrule
+Plain text similarity to the posts (baseline) & 21\% & 0.38 \\
+Sea Chart, rules reader only (no AI model) & 67\% & 0.33 \\
+DeepSeek alone, given only the list of hazard types & 83\% to 88\% & 0.21 to 0.29 \\
+\textbf{DeepSeek with Zhihu precedents (what the app does)} & \textbf{92\%} & 0.54 to 0.58 \\
+\bottomrule
+\end{tabularx}
+
+\textbf{What this shows.} A general model already spots most of these risks, and we say so. What it cannot do is show that the risk has hit real exporters. Sea Chart adds that proof: 95\% of the model's correct warnings were backed by at least one matching Zhihu post. When DeepSeek, given a fixed rubric, graded the posts shown, the first one was relevant for all 36 warnings; our own spot-check judged it a close match in about 6 of 10. Five ordinary, well-protected deals raised no alarm.
+
+\textbf{A fresh check.} The test set then grew to 42 cut stories. On the 18 newest, run once on 6 December 2026 with nothing tuned in between, the baseline found 17\%, the rules reader 56\%, DeepSeek alone 67\% (Pro) and 78\% (Flash), and DeepSeek with Zhihu precedents 83\% and 89\%, at the cost of about one more wrong flag per story. On these fresh stories 81\% to 92\% of the model's correct warnings were backed by a Zhihu post; the gaps are in hazards where the case base is still thin.
+
+\textbf{Limits, stated plainly.} One AI reader wrote the labels and cut points, and no person has checked them yet. The stories are public, so the model may have seen them in training, which would flatter it. The samples are small, and most stories come from one debt-collection firm's write-ups. The full method and every run are in the repository.
+
+\section{Technical implementation}
+
+\textbf{Stack.} Next.js 16 with React 19 and TypeScript for the app and its server routes; Python scripts for collecting and annotating Zhihu data; Vitest for the engine's tests. DeepSeek (V4 Flash in the app) is the language model; the app still works, more weakly, without it.
+
+\textbf{Signals, not text.} Every case and every deal is described by about 60 observable signals: facts a seller can see before anything goes wrong, such as who names the forwarder, when the balance is due, or who is paying. The vocabulary was written after reading the posts, in Chinese and English. Describing both sides in signals is what lets a deal with no ending be compared to stories that have one.
+
+\textbf{Two readers.} The rules reader is deterministic and free, and quotes the sentence each signal came from. The model reader adds signals, but each must carry a quote that appears word for word in the user's papers, or it is dropped. A model cannot invent a risk the papers do not support.
+
+\textbf{The precedent matcher.} A deal matches a case when they share two risk signals, or one signal that is a hallmark of that hazard. Rare and hazard-specific signals weigh more; the same market or industry raises the score slightly; the post's credibility (Zhihu authority level, upvotes) scales it; safe signals such as credit insurance lower it. Weights are computed from the case base, not set by hand, and the threshold was chosen on the case base and then frozen.
+
+\textbf{Combined mode.} The model names the hazards it sees; the matcher attaches the Zhihu precedents for each; hazards the precedents match strongly but the model missed are added; weaker ones are shown as ``watch''. Every warning records who raised it: the model, the precedents, or both.
+
+\textbf{Evaluation built in.} A backtest page in the app shows the results above, the baseline, and the limits, so judges can see how the numbers were made.
+
+\section{Boundaries}
+
+Sea Chart is a second pair of eyes, not an authority. What it does not claim:
+
+\begin{itemize}
+\item \textbf{Not a credit check.} It does not rate individual buyers or factories, and it does not know whether a particular buyer is honest. It recognises setups that have hurt other exporters.
+\item \textbf{Not a probability.} The percentage on each hazard is a matching score, labelled ``evidence'', not a chance of loss.
+\item \textbf{Not verified stories.} The posts are what exporters wrote. Sea Chart shows the author, badge, upvotes and Zhihu's authority level, quotes only the excerpt the API returns, and links to the original.
+\item \textbf{Not legal advice.} Country notes are as reported in posts. Draft replies are drafts for a person to review and send.
+\item \textbf{Not better detection than a general model.} Our own test shows a general model finds most hazards. The product's value is the proof and the countermeasures, not the detection alone.
+\item \textbf{No invented data shown as real.} The sample deals and control deals are hand-written and labelled so; every case links to a real Zhihu post.
+\end{itemize}
+
+\section{Fit and value}
+
+\textbf{The track.} AI × 出海 asks for tools for Greater Bay Area foreign trade, naming inquiry parsing, communication with overseas buyers, help with trade documents, and market intelligence among them. Sea Chart does all four in one flow: it reads the buyer's inquiry and the proforma terms, finds the payment and document traps in them, shows what other exporters met in that market, and drafts the reply in the buyer's language. The lead demo is a Shenzhen factory selling to Dubai; Hong Kong routes appear in the third-party-payment and re-export cases.
+
+\textbf{The Zhihu community.} Sea Chart treats Zhihu answers as what they are: the hard-won experience of practitioners. It brings that experience to the moment of a decision, credits the author, and sends the reader back to the post. Users never need a Zhihu account to benefit, and nobody needs to post anything; but every warning is a reason to read, follow and upvote the exporters who wrote it.
+
+\textbf{Value to users.} A first-time exporter gets, in about half a minute, what usually takes one lost container to learn: which of their terms are dangerous, who it happened to, what to change, and the wording to change it with. The countermeasures are ordinary commercial terms (deposit level, who controls the bill of lading, payment before release), so acting on them costs little.
+
+\textbf{Value to Zhihu.} It turns years of trade answers into a working tool, shows that Zhihu holds evidence no general model can cite, and gives the open platform a use where every call ends in a link back to a Zhihu post.
+
+\section{Delivery status}
+
+The product works today and is public. Submission closes on 7 December 2026 at 10:00.
+
+\textbf{Built and tested.} The deal desk with the chart, highlighted evidence, precedents, countermeasures, debates, reply drafting, rehearsal and the Ask Zhihu tab; English and Chinese; desktop and phone layouts; the case base, test set and backtest page; 9 automated checks on the data and engine.
+
+\textbf{Two versions.} The public demo is a static site on Netlify with no keys and makes no live calls, so it cannot run out of quota or balance while it is being judged: the four sample deals show DeepSeek results saved on 6 December 2026 and labelled as saved, and deals pasted in are read in the browser by the rules reader. The full version, with live DeepSeek reading, reply drafting, rehearsal and Zhihu Direct Answer, runs from the same code on any Node server, with the keys kept on the server.
+
+\textbf{Done for submission:}
+\begin{itemize}
+\done Public demo link and open repository, with the method and every evaluation run
+\done Model run on the 18 newest test stories, reported apart from the first 24 (Evidence section)
+\done Demo video
+\end{itemize}
+
+\textbf{Next:}
+\begin{itemize}
+\todo Show the precedents at once and let the model's hazards stream in (analysis takes about 22 seconds today)
+\todo Cache live Direct Answer replies by question
+\todo Have a person check a sample of the labels and cut points, and report the agreement
+\todo Add optional Zhihu login (OAuth)
+\todo Host the full version where it loads reliably from mainland China
+\end{itemize}
+
+\textbf{If time allows:} a Liu Kanshan (刘看山) guide character from the official asset pack, used only during the competition; and an ``export my lesson'' button that turns a finished deal into an anonymised note the user can choose to post on Zhihu themselves. Sea Chart never posts to Zhihu on the user's behalf.
+
+\section{Originality and sources}
+
+Sea Chart was conceived and built for this competition and has not been released or entered elsewhere. It uses open-source frameworks (Next.js, React, zod, Vitest), the DeepSeek API, and the Zhihu open platform. Zhihu content is used only through the official API, quoted as the excerpts the API returns, and always linked to the original post. The repository keeps the commit history, the raw API responses and the annotation files; the AI interaction records are kept separately and can be shared on request.
+
+\begin{itemize}
+\item \href{https://pcnsiq9mmnww.feishu.cn/wiki/W1DVwHiJSigXq1k6ys7cHTuOnBe}{S3 developer handbook} (rules, timeline, judging)
+\item \href{https://developer.zhihu.com/docs}{Zhihu open platform documentation} (interfaces, quota, pricing)
+\item \href{https://github.com/alfie-j/sea-chart}{Repository}, including the method and every evaluation run
+\end{itemize}
+
+\end{document}

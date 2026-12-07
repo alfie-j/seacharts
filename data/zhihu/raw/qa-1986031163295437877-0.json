@@ -1,0 +1,31 @@
+{
+ "request": {
+  "kind": "question_answers",
+  "url": "https://www.zhihu.com/question/1986031163295437877",
+  "offset": 0
+ },
+ "fetchedAt": 1794829145,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "Items": [
+    {
+     "ContentType": "answer",
+     "ContentToken": "2076308964795478394",
+     "Url": "https://www.zhihu.com/question/1986031163295437877/answer/2076308964795478394",
+     "Summary": "我主要说一些客户拖欠货款方面的坑吧盲信老客户，放宽账期，最后被拖欠 接受卖完货再结款，风险转移到自己身上很容易收不回款 客户以质量问题拒付尾款，明明货物早已签收，但是后期编造质量问题 客户逾期了还继续供货，窟窿越来越大，最后变成大额坏账 诸如此类，遇到这些问题可以先考虑非诉催收"
+    },
+    {
+     "ContentType": "answer",
+     "ContentToken": "1987482900589979561",
+     "Url": "https://www.zhihu.com/question/1986031163295437877/answer/1987482900589979561",
+     "Summary": "不懂行别入行"
+    }
+   ],
+   "Paging": {
+    "IsEnd": true
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "request": {
+  "kind": "question_answers",
+  "url": "https://www.zhihu.com/question/2098051230027216408",
+  "offset": 0
+ },
+ "fetchedAt": 1794829148,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "Items": [
+    {
+     "ContentType": "answer",
+     "ContentToken": "2098051356439340981",
+     "Url": "https://www.zhihu.com/question/2098051230027216408/answer/2098051356439340981",
+     "Summary": "尼日利亚贸易中，打着“政府项目”旗号的诈骗非常多，套路相对固定：租用高档写字楼、伪造项目文件、安排人员来华验厂，最后以履约保证金为借口骗取资金，已经有不少外贸企业蒙受大额损失。 但也不是所有政府相关采购都是假的，只是这类项目门槛高、流程特殊，不会简单直接要求供应商提前支付保证金。 防范上，第一，只要对方提出提前缴纳保证金、借款、清关打点费用，立刻暂停推进合作，启动风险核查；第二，不要仅凭对方提供的…"
+    }
+   ],
+   "Paging": {
+    "IsEnd": true
+   }
+  }
+ }
+}

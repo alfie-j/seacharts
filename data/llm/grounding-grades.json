@@ -1,0 +1,298 @@
+{
+ "web-8b4f1324|abandon_squeeze|zh-683010856": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer pays only a deposit, balance due against B/L copy, then stalls once cargo is at destination to pressure a discount."
+ },
+ "web-8b4f1324|open_account_default|zh-2020238060302902034": {
+  "grade": 2,
+  "reason": "Same bait pattern: a smooth first order followed by looser payment terms on a larger order, then the buyer vanishes and later demands customs money."
+ },
+ "web-8b4f1324|abandon_squeeze|zh-2081290516021375746": {
+  "grade": 2,
+  "reason": "Same 10% deposit and balance-against-BL setup, with buyer stalling after shipment."
+ },
+ "web-1bf08e4a|release_without_payment|zh-656842531": {
+  "grade": 2,
+  "reason": "Same setup: 30% deposit, balance against copy B/L, and a buyer-designated forwarder creating the same telex-release/no-original cargo-release risk."
+ },
+ "web-a0946711|release_without_payment|zh-660104490": {
+  "grade": 1,
+  "reason": "It shows the same broad risk of cargo being released without the original bill or full payment, but the Brazil sea-freight customs setup differs from this Italy air-plus-sea split shipment."
+ },
+ "web-a0946711|release_without_payment|zh-2092188790035051743": {
+  "grade": 1,
+  "reason": "Same broad hazard of goods being released without payment despite documents, but the precedent involves Brazilian sea cargo and original bills of lading, not an air-waybill split shipment."
+ },
+ "web-dd465f0f|release_without_payment|zh-498921548": {
+  "grade": 2,
+  "reason": "Both involve a buyer-named forwarder issuing a house bill that may not be a true document of title, enabling release without original B/L and non-payment."
+ },
+ "web-75523ca3|payment_diversion|zh-1953057556101587899": {
+  "grade": 2,
+  "reason": "Same mechanism: a compromised seller mailbox is used to send changed bank details, diverting buyer payment in an ongoing trade relationship."
+ },
+ "web-dd465f0f|release_without_payment|zh-656842531": {
+  "grade": 2,
+  "reason": "Both involve FOB buyer-designated forwarder and payment against B/L copy, with the same telex-release/no-original release risk leaving cargo unpaid."
+ },
+ "web-75523ca3|payment_diversion|zh-19839455668": {
+  "grade": 2,
+  "reason": "Both involve email-based diversion of trade payment through a sudden bank-account change request, so the seller would recognise the same mechanism."
+ },
+ "web-99089837|open_account_default|zh-2075329998202976151-b": {
+  "grade": 2,
+  "reason": "Same trust-building pattern: small orders paid promptly, then a large shipment on credit goes unpaid, matching the precedent's open-account default."
+ },
+ "web-99089837|balance_withheld|zh-2070815352234234896": {
+  "grade": 2,
+  "reason": "Same mechanism—buyer withholds the post-delivery balance by alleging quality defects after an initially smooth deposit/balance trade—and the setup closely matches this deal."
+ },
+ "web-99089837|balance_withheld|zh-2045833379082409315": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer withholds balance after receiving goods, using quality complaint as excuse; similar post-delivery balance payment setup."
+ },
+ "web-e159d395|open_account_default|zh-2020238060302902034": {
+  "grade": 2,
+  "reason": "Same 30% deposit/balance payment structure and repeat-customer pattern where an initially smooth order is followed by unpaid balances and customs excuses, closely matching the live deal’s credit risk."
+ },
+ "web-8b4f1324|open_account_default|zh-1965903402375544936": {
+  "grade": 1,
+  "reason": "Precedent involves a long-term customer gradually extending credit terms, while this deal is a new buyer with 10% deposit and balance against copy of B/L; both share the hazard of buyer failing to pay balance after shipment, but setup and payment mechanism differ."
+ },
+ "web-e159d395|release_without_payment|zh-2083140162738040959": {
+  "grade": 2,
+  "reason": "Same telex-release mechanism with a Dubai buyer paying T/T balance, so the seller would recognise the exact risk of releasing cargo before collecting the balance."
+ },
+ "web-49cfff63|open_account_default|zh-2075329998202976151-b": {
+  "grade": 2,
+  "reason": "Both involve an unsecured open-account (OA60/90) credit sale to a new buyer with no credit investigation, where an initial payment or two builds false confidence before the large balance goes unpaid."
+ },
+ "web-99089837|open_account_default|zh-2101624813274058957": {
+  "grade": 2,
+  "reason": "Both involve a buyer who paid reliably on earlier orders then placed a larger order on credit and never paid the balance, matching the trust-then-default mechanism."
+ },
+ "web-e159d395|release_without_payment|zh-2066266743799134091": {
+  "grade": 2,
+  "reason": "Both involve FOB export via buyer-controlled logistics and telex release/no original bill leading to goods released without payment, a situation the seller would recognise."
+ },
+ "web-e159d395|open_account_default|zh-2074596750762034498": {
+  "grade": 1,
+  "reason": "Same broad risk of a previously reliable Dubai customer failing to pay a balance, but the precedent involved an explicit 30-day credit term while this deal uses pre-delivery payment and telex release."
+ },
+ "web-c24ebdf3|open_account_default|zh-2065719125259851705": {
+  "grade": 2,
+  "reason": "Very similar setup: a long-standing Nigerian customer persuades the seller to release goods before full payment, exactly the same old-customer exception and credit-loss mechanism."
+ },
+ "web-49cfff63|open_account_default|zh-1919083826937848353": {
+  "grade": 1,
+  "reason": "Same broad hazard of unpaid OA credit sales, but the precedent turns on a discount dispute affecting insurance recovery rather than a suspicious new buyer never paying the balance."
+ },
+ "web-c24ebdf3|release_without_payment|zh-2099055772000859837": {
+  "grade": 2,
+  "reason": "Both involve releasing goods/title before the balance is paid, with the seller later chasing payment after trusting the buyer's excuse."
+ },
+ "web-9e1aec7e|release_without_payment|zh-2099055772000859837": {
+  "grade": 2,
+  "reason": "The precedent involves the same mechanism—telex release before the balance is paid—and the same setup as this deal, so the seller would recognise their own situation."
+ },
+ "web-c24ebdf3|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "Long-term customer shifts from prepayment to credit terms, then fails to pay—same mechanism and similar setup."
+ },
+ "web-c24ebdf3|release_without_payment|zh-2083140162738040959": {
+  "grade": 2,
+  "reason": "Precedent directly addresses releasing cargo before payment via telex release versus retaining the original bill, matching the hazard of losing leverage when goods are released without payment."
+ },
+ "web-c24ebdf3|balance_withheld|zh-2028493299535626744": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer withholds balance after delivery using quality complaints, with similar 30% deposit/70% post-delivery payment structure."
+ },
+ "web-c24ebdf3|balance_withheld|zh-2045833379082409315": {
+  "grade": 2,
+  "reason": "Both involve an export buyer who already has the goods and withholds the balance by raising quality/delay complaints, so the mechanism is the same."
+ },
+ "web-9e1aec7e|release_without_payment|zh-2083140162738040959": {
+  "grade": 2,
+  "reason": "The precedent directly addresses the same telex-release-before-balance mechanism, where the seller loses control of the cargo before payment."
+ },
+ "web-9e1aec7e|balance_withheld|zh-2028493299535626744": {
+  "grade": 2,
+  "reason": "Same 30/70 structure with the buyer taking goods before paying the balance and then using vague quality complaints to demand a discount, an identical post-delivery price-cutting mechanism the seller would recognise."
+ },
+ "web-9e1aec7e|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "Both involve a long-term customer asking for looser credit terms so goods are released before full payment, leading to non-payment."
+ },
+ "web-eec68318|open_account_default|zh-2020238060302902034": {
+  "grade": 2,
+  "reason": "Same trick: a previously reliable customer gets looser payment terms on a larger order, goods are delivered, and the balance never comes."
+ },
+ "web-9e1aec7e|balance_withheld|zh-2045833379082409315": {
+  "grade": 2,
+  "reason": "The precedent involves the same mechanism: the buyer already has the goods and uses quality/defect complaints to withhold the outstanding balance, which a seller in this deal would recognize."
+ },
+ "web-eec68318|open_account_default|zh-2075329998202976151-b": {
+  "grade": 2,
+  "reason": "The precedent describes a nearly identical shift from punctual small payments to a large 90-day credit sale that went unpaid, matching the D/A 90-day risk here."
+ },
+ "web-9e1aec7e|open_account_default|zh-2074596750762034498": {
+  "grade": 1,
+  "reason": "Same broad hazard of an old customer requesting deferred payment and not paying, but the precedent involves 30-day credit with goods stuck at port, not telex release before balance."
+ },
+ "web-e4cb757f|release_without_payment|zh-2083140162738040959": {
+  "grade": 2,
+  "reason": "The precedent's core lesson — releasing cargo (telex release) before the balance is paid leaves the seller with no leverage, exactly the trap this seller walked into by trusting the buyer's 'pay later' request."
+ },
+ "web-e4cb757f|release_without_payment|zh-2099055772000859837": {
+  "grade": 2,
+  "reason": "The precedent involves the same core trick—releasing goods before the balance is paid—and a seller who trusted the buyer, exactly matching this deal's risk."
+ },
+ "web-e4cb757f|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "Same mechanism of a long-standing customer gradually asking for looser payment terms, leading to unpaid balance after goods are released."
+ },
+ "web-eec68318|abandon_squeeze|zh-683010856": {
+  "grade": 1,
+  "reason": "Same broad hazard of a buyer using goods at destination to pressure for credit or a discount, but the live deal involves D/A 90 days and goods already released, unlike the unpaid bill-copy case."
+ },
+ "web-e4cb757f|open_account_default|zh-2065719125259851705": {
+  "grade": 2,
+  "reason": "Same mechanism: a long-time customer asks for release before paying the balance, and the seller gives in due to past good cooperation."
+ },
+ "web-e4cb757f|balance_withheld|zh-2045833379082409315": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer withholds balance after receiving goods by alleging quality defects, closely matching the live deal's hazard."
+ },
+ "web-e0515df4|open_account_default|zh-2075329998202976151-b": {
+  "grade": 2,
+  "reason": "Both involve a post-delivery credit balance where prior punctual payments may mask the risk of the final payment never arriving."
+ },
+ "web-e4cb757f|balance_withheld|zh-2028493299535626744": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer obtains goods then uses quality complaint to withhold balance; seller relinquished goods before full payment."
+ },
+ "web-e0515df4|open_account_default|zh-1919083826937848353": {
+  "grade": 1,
+  "reason": "Both involve unpaid credit-sale balances, but the precedent turns on a discount dispute under OA 120 days, not a 30% prepayment plus 30-day post-acceptance balance."
+ },
+ "web-a799c59d|open_account_default|zh-2074596750762034498": {
+  "grade": 2,
+  "reason": "Same mechanism and similar setup: a previously reliable UAE/Dubai customer gets shipped goods on credit terms and the balance is not paid, with port/storage exposure."
+ },
+ "web-e0515df4|balance_withheld|zh-2045833379082409315": {
+  "grade": 2,
+  "reason": "Both involve a buyer withholding a post-delivery balance by claiming defects after receiving the goods, so the precedent's defect-claim analysis is directly analogous."
+ },
+ "web-e0515df4|balance_withheld|zh-2028493299535626744": {
+  "grade": 2,
+  "reason": "Same 30/70 payment structure with post-delivery quality complaint used to withhold balance, as in the precedent."
+ },
+ "web-eec68318|abandon_squeeze|zh-2075329998202976151-a": {
+  "grade": 1,
+  "reason": "The precedent involves D/P port stalling, while the live deal is D/A with goods already taken; same broad hazard of buyer delay but different payment mechanism."
+ },
+ "web-b445e586|release_without_payment|zh-2083140162738040959": {
+  "grade": 2,
+  "reason": "The precedent directly addresses the same hazard: releasing cargo before payment via telex release or bill-of-lading control, exactly the risk in this deal."
+ },
+ "web-b445e586|release_without_payment|zh-2099055772000859837": {
+  "grade": 2,
+  "reason": "The precedent involves the same early release/telex release before balance payment, directly matching the deal's hazard of releasing cargo on trust before settlement."
+ },
+ "web-b445e586|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "Both involve a long-term customer suddenly requesting credit terms after years of reliable payment, leading to non-payment risk; the mechanism and setup are essentially the same."
+ },
+ "web-a799c59d|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "Both involve low prepayment and deferred balance, with the same risk of the buyer defaulting after shipment."
+ },
+ "web-b445e586|open_account_default|zh-2065719125259851705": {
+  "grade": 2,
+  "reason": "The precedent describes the exact same mechanism: a long-term customer requesting release of goods before full payment upon arrival, leading to non-payment, matching the deal's situation."
+ },
+ "web-b445e586|balance_withheld|zh-2045833379082409315": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer already has the goods and uses a quality/defect complaint to withhold the balance, matching the live deal's post-delivery payment risk."
+ },
+ "web-b445e586|balance_withheld|zh-2028493299535626744": {
+  "grade": 2,
+  "reason": "Same mechanism: buyer obtains goods before paying the 70% balance, then uses vague quality complaints to withhold or discount payment, matching the deal's agreed release-before-payment risk."
+ },
+ "web-b445e586|abandon_squeeze|zh-683010856": {
+  "grade": 2,
+  "reason": "Same 30/70 against bill copy, buyer stalls after cargo reaches port and asks for release/credit, so the seller would recognize this pressure tactic."
+ },
+ "web-55af4b26|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "The precedent involves a long-term customer progressively extending payment terms before defaulting, mirroring the deal's gradual lengthening of credit terms."
+ },
+ "web-699e2ec4|abandon_squeeze|zh-1947260657050297266": {
+  "grade": 2,
+  "reason": "Same mechanism: custom goods made, buyer refuses to pay balance to force a discount, with only 30% deposit."
+ },
+ "web-b445e586|abandon_squeeze|zh-2081290516021375746": {
+  "grade": 1,
+  "reason": "Both involve buyer delaying payment after shipment, but the precedent uses a low-deposit BL payment term with a new buyer, while this deal involves a long-term buyer and releasing goods before payment, a clearly different setup."
+ },
+ "web-a65af706|open_account_default|zh-1965903402375544936": {
+  "grade": 2,
+  "reason": "Both involve a long-term customer gradually loosening payment terms into post-delivery credit, creating the same default risk."
+ },
+ "web-55af4b26|open_account_default|zh-2074596750762034498": {
+  "grade": 2,
+  "reason": "Both involve a previously reliable customer whose payment terms were extended and then not honoured, matching the same credit-risk pattern."
+ },
+ "web-08067984|open_account_default|zh-2074596750762034498": {
+  "grade": 1,
+  "reason": "Same broad hazard of credit terms not honoured by a long-term customer, but different setup: one-off larger order with explicit 30-day term vs recurring partial unpaid balances."
+ },
+ "web-03cda406|tainted_funds|zh-1933822615664985416": {
+  "grade": 1,
+  "reason": "Same broad hazard of third-party payment triggering an account freeze, but the precedent involves a collect-and-pass-on money laundering trick, not payment for the seller's own export order."
+ },
+ "web-19f3e4f2|payment_diversion|zh-2241536970": {
+  "grade": 2,
+  "reason": "Same mechanism: a lookalike email domain impersonates the seller and instructs the customer to change the bank account, matching the deal's diversion tactic."
+ },
+ "web-a65af706|open_account_default|zh-2074596750762034498": {
+  "grade": 2,
+  "reason": "Both involve a long-standing reliable customer who was granted credit terms and then failed to pay the balance, matching the same payment-term mechanism."
+ },
+ "web-03cda406|tainted_funds|zh-343698585": {
+  "grade": 2,
+  "reason": "The precedent involves the same third-party/RMB payment mechanism to a personal account, creating the same frozen-funds risk that a seller using a foreign exchange company would recognize."
+ },
+ "web-41afd6a4|fake_payment|zh-1914638865135826099": {
+  "grade": 2,
+  "reason": "The precedent's fake bank-slip scam matches this deal's core mechanism—balance-payment slips sent to trigger shipment before funds actually clear—so a seller would recognise the situation."
+ },
+ "web-41afd6a4|fake_payment|zh-2059762210780582325": {
+  "grade": 2,
+  "reason": "Both involve a buyer using a purported bank transfer/receipt to push for release of goods or documents before funds are actually confirmed, with recall/fake-payment risk."
+ },
+ "web-19f3e4f2|payment_diversion|zh-2100877160504468502": {
+  "grade": 2,
+  "reason": "Same BEC trick: a spoofed email domain requests a bank-detail change and payment is sent without phone verification, only the impersonated party is reversed."
+ },
+ "web-87620b9c|fake_buyer|zh-684090932": {
+  "grade": 2,
+  "reason": "Same government-tender advance-fee scam: a seemingly legitimate buyer creates urgency and requires the supplier to pay upfront money before the deal can proceed."
+ },
+ "web-b445e586|release_without_payment|zh-2052402194360561703": {
+  "grade": 2,
+  "reason": "Same 30/70 against B/L setup with a trusted repeat buyer asking for release before payment, matching the exact cargo-release-without-payment hazard."
+ },
+ "web-e4cb757f|release_without_payment|zh-2052402194360561703": {
+  "grade": 2,
+  "reason": "Same 30% deposit + balance against B/L setup, buyer asks to release goods first citing cash flow after prior good orders, directly matching the release-without-payment risk."
+ },
+ "web-a799c59d|open_account_default|zh-2075329998202976151-b": {
+  "grade": 2,
+  "reason": "Both involve open account credit terms where the buyer pays after delivery, and the precedent's lesson about unsecured credit and default after punctual payments applies directly."
+ },
+ "web-9e1aec7e|open_account_default|zh-2075329998202976151-b": {
+  "grade": 2,
+  "reason": "Both involve releasing goods before payment based on buyer's promise and prior good relationship, creating unsecured credit exposure where the balance may never be paid."
+ }
+}

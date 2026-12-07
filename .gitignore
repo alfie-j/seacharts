@@ -1,0 +1,17 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+data/raw/*
+!data/raw/.gitkeep
+data/cache/
+
+# LaTeX build files
+docs/planbook/*.aux
+docs/planbook/*.log
+docs/planbook/*.out
+out/
+scripts/.api-aside/
+deploy/

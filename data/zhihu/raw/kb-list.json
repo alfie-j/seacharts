@@ -1,0 +1,13 @@
+{
+ "request": {
+  "kind": "kb_list"
+ },
+ "fetchedAt": 1794800391,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "Items": []
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "request": {
+  "kind": "hot_list"
+ },
+ "fetchedAt": 1794800266,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "Total": 30,
+   "Items": [
+    {
+     "Title": "美国又有近万架航班取消或延误，预计16日恢复正常，故障根源仍未查明，能按照预期恢复正常吗？",
+     "Url": "https://www.zhihu.com/question/2105279535771907717?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-dfa2c3d2ad185397384ff908c254b3ae.jpg",
+     "Summary": "美国航空运输预计16日全面恢复 政府呼吁国会追加拨款升级空管系统 航空运输预计16日全面恢复13日，美国联邦航空管理局因大规模通信故障发布全国航班停飞令，持续近五小时，影响持续至今。 美国交通部长肖恩·达菲15日接受媒体采访时表示，美国航空运输预计当天逐步恢复正常；由于停飞事件导致飞机和机组人员不在预定执勤位置，航空运输可能到16日才能全面恢复。 [图片] △当地时间11月13日，美国纽约拉瓜迪亚机场。达菲表示，目前没有…"
+    },
+    {
+     "Title": "中国平均每个家庭户人数降至2.52人，25年间减少近1人，背后有哪些社会变化？会带来哪些影响？",
+     "Url": "https://www.zhihu.com/question/2105340483975304106?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic4.zhimg.com/v2-1bd109e5cc8d071d37e65d44abe81b8b.jpg",
+     "Summary": "2025年，中国平均每个家庭只有不到三个人。 《中国统计年鉴2026》和此前公布的《2025年全国1%人口抽样调查主要数据公报》给出了同一组数字：全国共有家庭户约5.15亿户，家庭户人口约12.97亿人，平均每个家庭户2.52人。 把过去25年的数字放在一起，变化一目了然：2000年第五次全国人口普查时，平均每个家庭户3.44人；2010年的六普降到3.10人；2020年的七普是2.62人；直至2025年的2.52人。 25年间，平均每个家庭少了一个人。 这个…"
+    },
+    {
+     "Title": "如何看待2026年11月15日deepseek关于对话上限长度的调整？",
+     "Url": "https://www.zhihu.com/question/2105339969564827779?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic2.zhimg.com/v2-20f72c16b54f9253a6e341009c572681.jpg",
+     "Summary": "由于算力不足，DeepSeek 最多阅读前 20 页或 1 万 token"
+    },
+    {
+     "Title": "2026 APEC 深圳峰会即将举办，有哪些值得关注的看点？",
+     "Url": "https://www.zhihu.com/question/2102804303048086771?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic4.zhimg.com/v2-b11e573aadc564ae102dc9223a94d5b7.jpg",
+     "Summary": "2026年11月18日至11月19日，亚太经合组织（APEC）第三十三次领导人非正式会议将在深圳举行。这也是继2001年的APEC上海峰会和2014年的APEC北京峰会之后，中国第三次担任APEC东道主。 APEC是亚太地区层级最高、领域最广、最具影响力的经济合作机制，成立于1989年，现有21个成员及3个观察员。APEC主要讨论与全球和区域经济有关的议题，如贸易和投资自由化便利化、区域经济一体化、互联互通、多边贸易体制等。 引用来源： 前瞻｜APEC…"
+    },
+    {
+     "Title": "为啥网上很多人都在学山东人做饭？山东饮食算是营养均衡吗？",
+     "Url": "https://www.zhihu.com/question/2103854928741586539?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-68f9a85ce7f414bdeb8e2440ae2d4f54.jpg",
+     "Summary": "广东揭阳的的宝妈，刷到双胞胎认亲身高差的视频，决定给自家6岁的儿子连续吃一个月的山东家常饭。主食换成 了饺子、馒头、大包子，白菜炖粉条，等，不到半个月孩子的胃口明细变大，气色变好。 一个月后测量，长高1.3cm，体重长了2斤。这下各地的网友们纷纷来抄山东养娃食谱。"
+    },
+    {
+     "Title": "有哪些外行人看来很蠢的设计实际上却是精妙无比？",
+     "Url": "https://www.zhihu.com/question/32189846?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/ff4504299d7d715e79fcd6bf20c3bcd0.jpg",
+     "Summary": "镜像问题： 有哪些看似精妙无比却实际很蠢的设计？ - 产品 有哪些外行看上去很高大上，但在内行眼里low的不行的东西？ - 生活 有哪些看起来很蠢的设计实际上真的很蠢？"
+    },
+    {
+     "Title": "百万元 CAR-T 药物瑞基奥仑赛纳入医保，价格降至 30 万以内，怎样看待这一突破？这是一种什么药？",
+     "Url": "https://www.zhihu.com/question/2104912029937157214?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-24c587b3dd0f225d9e6fdc4307b3fbd8.jpg",
+     "Summary": "从2021年中国开始有CAR-T细胞药物获批上市以来，6年来，这类曾动辄百万元的疗法，终于成功纳入基本医保目录。 11月14日，国家医保局公布的《2026年国家基本医疗保险、生育保险和工伤保险药品目录》（即基本医保目录）中，药明巨诺的瑞基奥仑赛注射液，成功进入其中，成为首个且唯一一款纳入目录的CAR-T类药品，为淋巴瘤患者带来治愈希望。 这也是国内获批适应证最多的CAR-T药物，共有三项适应证获批上市：经二线及以上系统性治疗…"
+    },
+    {
+     "Title": "为什么一直以老练闻名的 Canyon 在 S16 总决赛上就「查无此人」了？",
+     "Url": "https://www.zhihu.com/question/2105205635084022710?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-6d3b56b62d59e7fbf51b0b916ec48d3c.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "最近四川在严查3C这些，听说很多商家都关门了，为什么会突然严查了？",
+     "Url": "https://www.zhihu.com/question/2102187852922733004?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-05e9b23a3ea01d38c8e6a9e4184649ce.jpg",
+     "Summary": "我朋友是做五金工具设备的，他最近给我说四川最近在严查3C、税务、假冒伪劣、社保这些，很多商家听到风声都关门了，为什么会突然严查了？听我朋友说，他在这个行业做了很久，很多卖得很好的国产品牌基本没有3C认证，还有很多卖高仿货的商家赚的盆满钵满的，而真正做原装货的却没有多少利润，还有很多商家一年销售额几百万，连一个个体工商户都没注册，你觉得行业应该被规范吗？"
+    },
+    {
+     "Title": "月球的背面终年看不见太阳会十分寒冷吗？",
+     "Url": "https://www.zhihu.com/question/1947038737952383155?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-3ceba8c1dc6ab4d190743dd4937e97a8.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "如何看待 BLG 夺冠，哔哩哔哩宣布免费送大会员7天？",
+     "Url": "https://www.zhihu.com/question/2105220031780844896?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-ef78bb1a7c0265ee8b354d0a743f04c8.jpg",
+     "Summary": "[图片]"
+    },
+    {
+     "Title": "国家卫健委表态称「我国严禁任何形式代孕，组织代孕属于违法犯罪行为」，哪些信息值得关注？",
+     "Url": "https://www.zhihu.com/question/2104601956727665492?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-3e4c5e5f5338511240ca714b835da844.jpg",
+     "Summary": "国家卫生健康委今天举行新闻发布会，介绍时令节气与健康有关情况。国家卫生健康委新闻发言人杨金瑞表示，近期，有媒体报道非法中介机构在无医疗条件的场所内开展“地下代孕”，由无资质的非专业人员实施，操作过程极不规范，风险极高。这些非法机构往往滥用促排卵药物，极易引发女性卵巢损伤，造成大出血和严重感染等，甚至危及生命；同时，胚胎培养和移植条件差，极易造成新生儿流产、早产、死胎死产和严重出生缺陷。 国家卫生…"
+    },
+    {
+     "Title": "如何看待网传北外教授薛庆国否认给文吉儿写过推荐语，称三万已超过自己一本书稿费了？为什么本人会不知情？",
+     "Url": "https://www.zhihu.com/question/2102887359347777590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-cd21653a14b90efc6a22779ad7ace8fe.jpg",
+     "Summary": "[图片] [图片]"
+    },
+    {
+     "Title": "如何评价《后会友期》第五期青稚和白小纯的相处状态？",
+     "Url": "https://www.zhihu.com/question/2104904789972801088?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic2.zhimg.com/v2-caaa8ad668ee08caab544854b5e96b51.jpg",
+     "Summary": "如题"
+    },
+    {
+     "Title": "山姆靠399元羽绒服、低价始祖鸟/加拿大鹅频频出圈，这类产品真的是市场稀缺品吗？山姆真正在「卖什么」？",
+     "Url": "https://www.zhihu.com/question/2104931349115228975?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-b22b6d5928ee61b765ce9e2bdf5a5710.jpg",
+     "Summary": "“山姆399元充绒量300克羽绒服断货”“山姆399元羽绒服戳破行业泡沫”……近日，多个与山姆羽绒服相关的话题登上微博热搜，受到了多方关注。 无独有偶。前段时间，“山姆多款始祖鸟、加拿大鹅被抢空”的话题同样登上了热搜。与品牌天猫官方旗舰店及官网相比，这些商品在山姆渠道的标价普遍低出几百元到几千元，为全球购进口商品。 《每日经济新闻》记者（以下简称每经记者）查看山姆App发现，这一款因充绒量大、定价实惠受到大量…"
+    },
+    {
+     "Title": "懂球帝发文称亚马尔社媒疑似转发歧视亚裔视频，是真的吗？怎么看待这一事件？",
+     "Url": "https://www.zhihu.com/question/2105538241323611501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-46eb404acb6b457ecc2a5903fa02e4f4.jpg",
+     "Summary": "北京时间11月16日，巴萨球员亚马尔在其社媒转发了一条歧视亚裔的内容，目前该视频已被取消转发。 [图片] 该视频原本是一部动画喜剧，经二创后添加了带有种族歧视的元素。疑似在嘲讽那些把亚洲文化混成一团、乱模仿的白人女孩。 视频中蹩脚的口音和多处歧视亚裔的元素，都带有种族歧视倾向。目前该视频已被亚马尔取消转发。 亚马尔社媒疑似转发歧视亚裔视频，目前该视频已被取消转发_懂球帝"
+    },
+    {
+     "Title": "你觉得BLG 的冠军皮肤会怎么选？",
+     "Url": "https://www.zhihu.com/question/2105210702776612858?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-0452bd495fa5f9dd3a7ee994bfbed870.jpg",
+     "Summary": "2026全球总决赛冠亚军决赛，BLG以3-1的比分战胜GEN，夺得2026全球总决赛冠军！ 赛后采访，BLG选手们冠军皮肤选择： Bin：还没有想好…… Xun：还没有想好； Knight：还在考虑，还没想好； Viper：还没想好，接下来继续想一下选什么皮肤； ON：璐璐或者妮蔻 [图片]"
+    },
+    {
+     "Title": "Riot 宣布《英雄联盟》即将全面升级为《英雄联盟:曙光》，你觉得此举对于这款游戏意味着什么？",
+     "Url": "https://www.zhihu.com/question/2105179283391866247?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic2.zhimg.com/v2-c55fb36909cd788dab0f877fa67d70d5.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "你会介意亲友经常给你三岁的孩子买各种糖和奶茶吗？",
+     "Url": "https://www.zhihu.com/question/1993159335287739575?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-07d29263bfe4cb6f942107b27e55049e.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "张飞有可能是死于政治暗杀吗？",
+     "Url": "https://www.zhihu.com/question/2023384545517381057?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-38419926eab28b7afcc6b9b9f946befa.jpg",
+     "Summary": "正史只说张飞被部下张达、范强刺杀，归因为不恤士卒、鞭挞左右。但所有时间太过巧合，逻辑对不上，更像本土士族为阻止伐吴策划的暗杀。张飞征战一生，鞭挞士卒早不是一天两天，偏偏就在刘备伐吴总动员、即将出兵前被杀。他是蜀汉三号人物、营帐防卫森严，两个部下能轻松刺杀、从容带首级顺江逃奔东吴，全程无人阻拦。如此重大的统帅遇刺案，蜀汉事后不深挖、不追幕后、不彻查同党，草草以性格取祸定性。刘备什么都清楚，但他不敢…"
+    },
+    {
+     "Title": "如何评价郑大圣导演、袁弘主演的电影《密档》？",
+     "Url": "https://www.zhihu.com/question/2076462459452405055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-c37ac8f36343c9290423bcb3594937b8.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "2026年冠军大逆袭会是中国足球超级联赛重新走回大众视野的标志吗？",
+     "Url": "https://www.zhihu.com/question/2102817422210241253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic4.zhimg.com/v2-8ea75f9f82bf116cf332b9f7aecd6c03.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "Knight 成为首位中国籍全球总决赛冠军中单，他能在中单选手中排进第几名？",
+     "Url": "https://www.zhihu.com/question/2105211418282833045?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic1.zhimg.com/v2-19a9a268c07f751c47d5e0a1f64cd8b4.png",
+     "Summary": ""
+    },
+    {
+     "Title": "职场上，你认为什么样的领导算真正的贵人领导？",
+     "Url": "https://www.zhihu.com/question/2058140634414948711?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "",
+     "Summary": "职场中，大多数人接触的权力层级就是自己的领导，所以领导对一个人的影响至关重要。 分享你的经历与故事，我们一起来探讨对于职场领导贵人应该如何判断？你有哪些经历或深刻的体验？"
+    },
+    {
+     "Title": "iPhoneDuo经45.7万次折叠后屏幕完好铰链松动，测试结果说明了啥？能在多大程度上反映手机寿命？",
+     "Url": "https://www.zhihu.com/question/2104970594072490759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic2.zhimg.com/v2-f17729d14f8e833a2d207e84e7ee4df1.jpg",
+     "Summary": "IT之家 11 月 14 日消息，科技媒体 CNET 昨日（11 月 13 日）结束第 15 天直播后， 苹果首款折叠 iPhone Duo 手机已经历 457,053 次折叠，目前仍能运行，屏幕未见裂纹，但铰链已出现明显磨损迹象。IT之家附上相关截图如下： [图片] 测试人员表示变化最早出现在约 39 万次折叠时，可以感觉到铰链变松。次数增至约 44.03 万次后，手机在机器下一次合拢前已来不及完全展开，距离完全展开还差 5 至 10 度，原先明显的开合到位感也不再出现…"
+    },
+    {
+     "Title": "挥泪斩马谡证明了刘备的眼光，他是从哪里看出马谡是水货的？",
+     "Url": "https://www.zhihu.com/question/14159482180?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-92c2baec4649b7b60490be1b48af6366.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "中甲试点「特有球员」政策可引入 U22 非门将外籍球员，这一设计合理性如何？",
+     "Url": "https://www.zhihu.com/question/2103581913030178285?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic4.zhimg.com/v2-8db577cbcd3253ebc867f5f3f63ce62f.jpg",
+     "Summary": "直播吧11月10日讯 中足联2027赛季新政解读新闻通气会上，竞赛部部长杨光宣布中甲将准许引进U22外援。杨光表示：第二是外籍球员的政策总体保持不变。中甲将试点特有球员政策，将原有的港澳台地区球员政策调整为特有球员政策。特有球员可以为港澳台地区球员，也可以为最后一次转会至中国时不满22周岁，但不能为守门员位置的外籍球员。引入这一政策主要是考虑到年轻外援的发展潜力。团队管理、文化融入、薪资标准等综合情况较为符合…"
+    },
+    {
+     "Title": "唐朝科举制度，真能让寒门子弟一举逆袭吗？",
+     "Url": "https://www.zhihu.com/question/1947627692259260226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic4.zhimg.com/v2-3f5e5c97677a6e8570a5522cbddd3633.jpg",
+     "Summary": "「朝为田舍郎，暮登天子堂」是许多人对唐朝科举的浪漫想象。确实有出身普通的学子通过科举改变命运，但也有人指出，唐朝前期门阀士族的势力依然强大，科举的选拔存在诸多限制和潜规则。那么，科举在多大程度上打破了原有的社会阶层固化？它是否真正为「寒门」敞开了大门？那些成功的案例，是普遍现象还是幸存者偏差？大家如何看待科举制度在唐朝社会中的真实作用？"
+    },
+    {
+     "Title": "糖尿病专家共识为何建议大多糖尿病人糖化控制在7以内，而不是5.8以内？",
+     "Url": "https://www.zhihu.com/question/12461491862?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-42eacf984cf0450c76f6b6f734472d0e.jpg",
+     "Summary": ""
+    },
+    {
+     "Title": "WTT 伊斯坦布尔站方博夺冠，回应称「我是不是人中龙凤，但我绝非等闲之辈」，怎么评价国乒老将的竞争力？",
+     "Url": "https://www.zhihu.com/question/2105410566965702774?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "ThumbnailUrl": "https://pic3.zhimg.com/v2-6bfb4c0f1e1561fb8620b18fb7ca06fa.jpg",
+     "Summary": "[图片] [视频]"
+    }
+   ]
+  }
+ }
+}

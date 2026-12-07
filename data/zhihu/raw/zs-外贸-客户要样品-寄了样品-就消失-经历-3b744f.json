@@ -1,0 +1,234 @@
+{
+ "request": {
+  "kind": "zhihu_search",
+  "query": "外贸 客户要样品 寄了样品 就消失 经历"
+ },
+ "fetchedAt": 1795975514,
+ "response": {
+  "Code": 0,
+  "Message": "success",
+  "Data": {
+   "HasMore": false,
+   "SearchHashId": "10d699f8e5704c6889ef83ba39af9c59",
+   "Items": [
+    {
+     "Title": "外贸客户收到样品后消失怎么办? - 知乎",
+     "Headline": "外贸从业者，探索 Ai 在外贸的应用",
+     "ContentType": "Answer",
+     "ContentID": "-7195617486948326474",
+     "AuthorSignature": "mastercaihao",
+     "ContentText": "如果你做外贸，尤其是做了几年，就一定遇到过这种情况：\n客户很积极要样品，寄了。收到样品确认签收了，也读了消息。然后……就消失了，既不回，也不拒绝，像人间蒸发一样。\n这种情况，其实比你想象的更常见，而且不是你的问题。\n今天就跟你聊聊：客户收了样品后消失，背后的真相是什么？你应该怎么应对？怎么避免下次白忙一场？\n一、客户收到样品后消失的常见原因\n1. 样品不符合预期，但不好意思说\n很多客户心里预期很高，但收到样品后感觉一般，不好直接跟你讲。尤其是欧美客户，讲究“礼貌性沉默”，不会直接说你差，只是选择不回复。\n2. 拿你样品比价，去找别的供应商了\n尤其是价格敏感型客户，有的拿到样品后，转身拿去和别家谈价了。甚至有些客户，明确就是要集样本、拿参数，然后找本地或者更低价供应商。\n3. 项目内部变动，采购计划搁置了\n比如客户公司资金紧张、预算调整、需求取消、采购人员更换等。这些变化和你无关，但你会被晾在一边。\n4. 样品丢了、海关扣了、客户没收到\n特别是寄EMS、邮政小包的，容易出现物流问题。客户实际没收到，但他也懒得告诉你，于是默认沉默。\n5. 本来就只是“顺便了解一下”，没那么大意向\n很多客户初期只是试探性收集信息，没有强采购计划。样品到手后，他们就把你归入“备选池”，短期不会主动联系。\n二、遇到这种情况，别焦虑，先做这几步动作\n第一步：温和确认收货 + 使用体验\n寄样后一周左右，可以发一封邮件或WhatsApp消息，内容简短：\n Dear [Name],\nHope you have received the samples safely.\nJust wanted to check if everything meets your expectations.\nAny feedback or further questions are warmly welcome!\n Best regards,\n[Your Name]\n要轻，要礼貌，别咄咄逼人。你的目的是确认“是否收到”，顺便探探口风。\n第二步：判断客户的沉默类型\n如果客户“已读但不回”，可能是失望型或者搁置型。如果客户“连已读都没有”，可能是样品没收到或者项目挂起。\n不同情况，用不同策略处理。\n第三步：发一次价值补充，不单靠样品等结果\n比如，发新品信息：“We just launched a new design last week, it might fit your market better.”",
+     "Url": "https://www.zhihu.com/question/1898321047243170590/answer/1900213659789170416?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 4,
+     "VoteUpCount": 41,
+     "AuthorName": "Master蔡浩",
+     "AuthorAvatar": "https://pic1.zhimg.com/50/v2-64ce6e9775dd8353207d6bc34e731c31_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1745826240,
+     "CreateTime": 1745826240,
+     "CommentInfoList": [
+      {
+       "Content": "分析的挺全面的。"
+      },
+      {
+       "Content": "写得很好 求资料包 感激"
+      }
+     ],
+     "AuthorityLevel": "4",
+     "RankingScore": 1.5254737
+    },
+    {
+     "Title": "样品寄出去,客户就没声音了?问题多半出在寄样之前 - 知乎",
+     "Headline": "www.saleskeys.com",
+     "ContentType": "Article",
+     "ContentID": "1956819750153469721",
+     "AuthorSignature": "blackrong-3",
+     "ContentText": "・Who will evaluate them, and what will they focus on?\n・What timeline do you expect for feedback?\n・If they pass, what would be the next step on your side? This helps me prepare the right documents together with the samples.\n最后一句很重要：它给了问这些问题一个合理理由——为了你方便，而不是为了逼单。\n三、样品寄出后的跟进节奏表\n时间点\t做什么\t示例要点\n发货当天\t发运单号 + 样品清单 + 规格资料\t让对方收件时手边就有参考\n签收后 1–2 天\t确认收到、外观无损\t顺便问：是否已交到评估人手里\n约定评估时间的一半\t提供一个有用信息\t比如测试注意事项、常见安装问题\n约定时间到\t询问反馈\t问具体问题，而不是”any update?”\n超时 1–2 周\t给一个容易回答的选择题\t见下方模板\n再无回应\t礼貌收尾，留门\t说明你会暂停跟进，需求变化随时联系\n四、问反馈时，别问”有消息吗”\n“Any feedback?” 对方很难回答，因为测试可能还没做完，他不想说”还没看”。换成具体问题，回复率会好很多：\n・“Did the size fit your existing packaging?”\n・“Was there anything in the test that didn’t meet your spec?”\n・“Is the evaluation still on schedule, or has the timeline changed?”\n超时后的选择题示例：\n Hi [Name], just checking where things stand with the samples. Which is closest? A) still testing B) need some changes C) project on hold A one-letter reply is totally fine.\n选择题降低了回复成本，哪怕对方回个”C”，你也知道该把精力放到别处了。\n五、几个容易忽略的细节\n・样品和大货要一致。样品做得太”精品”，后面大货跟不上，反而丢信任。\n・附上样品编号。每个样品贴编号，对应清单，客户反馈时不容易混。\n・记录每一次寄样。客户、样品型号、寄出日期、约定评估时间、下次跟进日——一张表就够。\n・样品费怎么收，事先说清楚。收或不收都可以，关键是双方提前知道，别让费用成为后面的心结。",
+     "Url": "https://zhuanlan.zhihu.com/p/2099250506359108487?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 0,
+     "VoteUpCount": 1,
+     "AuthorName": "Saleskeys",
+     "AuthorAvatar": "https://picx.zhimg.com/50/v2-5035a7e46f0a897191fbe8ff7010c533_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1793280552,
+     "CreateTime": 1793280551,
+     "AuthorityLevel": "3",
+     "RankingScore": 1.5042802
+    },
+    {
+     "Title": "内销转外贸的工厂,遇到海外客户索要样品 - 知乎",
+     "Headline": "广东小家电工厂外贸人\n日常记录 FB、WA、谷歌独立站\n分享一路走来的踩坑经历\n个人真实经验，交流随缘",
+     "ContentType": "Article",
+     "ContentID": "-1240638140412174148",
+     "AuthorSignature": "wang-xian-dao-74",
+     "ContentText": "内销不好弄了，现在转到外贸的多，最近跟不少做工厂的朋友聊天，聊到外贸接单，大家最常卡壳的一个环节就是：样品单到底怎么弄？样品费到底要怎么收才好？\n我想起之前做灯带的工厂的朋友，他是从国内内销转做外贸的，好不容易从网站上接到一个一个询盘\n老外一开口要样品，这位老板特别实在，直接免费给，连发到国外的运费也自己包了，想着赶紧把样品寄过去打打样，好早点成单。 结果呢？老外收到样品说这个型号挺不错，紧接着又要新的样品；可一转眼两三个月过去了，除了要样品，没有一个实际的订单下来\n这事儿在刚转外贸的工厂里太常见了！\n很多老板做外贸，样品费收不收、运费谁出、后面下了大货怎么算，这些东西如果不提前在寄样前讲清楚，后面麻烦一大堆，得不偿失",
+     "Url": "https://zhuanlan.zhihu.com/p/2106683153142247478?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 0,
+     "VoteUpCount": 0,
+     "AuthorName": "外贸王工",
+     "AuthorAvatar": "https://pica.zhimg.com/50/v2-66dea1988c49ef74e184be4e1efe4273_l.jpg?source=bbf6831d",
+     "AuthorBadge": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+     "AuthorBadgeText": "互联网行业 法定代表人",
+     "EditTime": 1795052491,
+     "CreateTime": 1795052491,
+     "AuthorityLevel": "2",
+     "RankingScore": 1.4794563
+    },
+    {
+     "Title": "客户要了样品,为什么寄了样品客户就不回复了? - 知乎",
+     "Headline": "做对俄结算、1039 市场采购、VTB 开户",
+     "ContentType": "Answer",
+     "ContentID": "-9142881807777629360",
+     "ContentText": "寄样之后没动静，八成不是样品本身的问题。\n客户手上同时比着三家，你那份到的时候，他正在看另外两份。这时候决定他回不回你的，不是零件做得多好，是他打开箱子以后，能不能不问你一句话就往下走。\n我吃过这个亏。前年冬天给一个德国客户做铝件，六个规格，图纸他给得很细，公差标到小数点后两位。我照着做，顺丰国际发出去，第五天签收。\n第七天我发邮件问收到没有，没回。第十一天再问，回两个字：收到。然后就没了。\n我当时以为价格高了。那年九月在汉诺威的展会上碰到他同事，才知道那批活给了意大利一家厂。不是便宜，人家寄样的时候箱子里多了一张第三方材质报告，还有一张写了到港时间和装柜数量的纸。我们那个箱子打开就是一个塑料袋，六个零件，连标签都没贴。\n回来我改了三个地方，之后客户收样后彻底不吭声的比例，从我手上大概七成降到三成。剩下那三成是真没单，改什么都救不回来。\n第一个改动放在寄之前。\n先问一句：这批货你打算几月走。这话问出来不冒犯，正常的采购都答得上来。他说下个月，这单是活的；他说还在看，那你这份样品就是陪标的，别天天追，追了也白追。\n同一个问题还能问出第二件事：他跟几家在比。",
+     "Url": "https://www.zhihu.com/question/300425154/answer/2110464022634030612?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 0,
+     "VoteUpCount": 0,
+     "AuthorName": "俄罗斯结汇vtb",
+     "AuthorAvatar": "https://picx.zhimg.com/50/v2-09a964388f5172820d33d42feabf12cc_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1795953833,
+     "CreateTime": 1795953833,
+     "AuthorityLevel": "2",
+     "RankingScore": 1.4430712
+    },
+    {
+     "Title": "外贸客户收到样品后消失怎么办? - 知乎",
+     "Headline": "做对俄结算、1039 市场采购、VTB 开户",
+     "ContentType": "Answer",
+     "ContentID": "-3145704071128789857",
+     "ContentText": "前年一个德国客户，要一套铝件，六个规格。图纸他给得很细，我照着做，顺丰国际，五天签收。\n第七天我发邮件问收到没有，不回。第十一天再问，回两个字：收到。然后没了。\n我当时以为是价格。年底在展会上碰到他同事才知道，那批单子给了意大利一家，不是因为便宜，是因为人家寄样的时候包裹里多了一张材质检测报告和一份到港时间表。我们的样品是裸的，纸箱里只有零件本身，连个规格标签都没贴。\n那之后我改了三个动作，客户收样后彻底消失的比例，从大概七成降到三成。剩下那三成是真没单，改什么都救不回来。\n寄之前先问一句，他什么时候下单。\n这句话听着冒犯，其实很自然，就问：这批货你计划几月走？他要是说下个月，这单是活的；他要是说在看，那你的样品就是陪标的，别指望回复，也别追。\n同一个问题还能顺出来一件事：他跟几家在比。愿意说的会说三家，不愿意说的就不说，但你能从他的语气里听出来。三家以上，你的样品就别做得太满，做个能看的最低配，省下的钱留给后面的正单。\n包裹里一定要放东西，不能只有样品。\n我现在固定放三样：一张规格确认单，把他图纸上的公差和材质一条条抄下来，末尾留一行让他签字确认；一份材质或检测报告，没有第三方报告就放自己厂里的检验记录，盖上章；一张纸写包装方式、装柜数量、下单后多少天能出货。\n这三张纸的作用不是证明你专业，是让他不用问你就能往下走。\n外贸客户一天要看十几个供应商，谁的资料齐，谁就先被拿去报价。\n样品只是让他知道你能做，纸是让他知道怎么跟你做。",
+     "Url": "https://www.zhihu.com/question/1898321047243170590/answer/2108442295347561282?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 0,
+     "VoteUpCount": 0,
+     "AuthorName": "俄罗斯结汇vtb",
+     "AuthorAvatar": "https://pic1.zhimg.com/50/v2-09a964388f5172820d33d42feabf12cc_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1795471816,
+     "CreateTime": 1795471816,
+     "AuthorityLevel": "1",
+     "RankingScore": 1.3877032
+    },
+    {
+     "Title": "外贸合作避坑:如何识别“客户杀手” - 知乎",
+     "Headline": "分享最实用的外贸经验方法",
+     "ContentType": "Article",
+     "ContentID": "5210792793056844745",
+     "AuthorSignature": "huang_wumei",
+     "ContentText": "你听说过“客户杀手”吗？\n你应该没听说过，因为这是我赠予给我之前的合作伙伴的荣誉称号。\n最近我又遇到了一个潜力型“客户杀手”，和之前的那位高度相似：只要有问题，都是别人的原因。\n先说清楚，这不是骂人。\n客户杀手不是骗子。\n骗子是有目的的。\n他要你的钱，要你的定金，要你的货。\n目的达成，他就消失。\n客户杀手不消失。\n他一直在你身边。\n他很努力，很勤奋，能跟你从晚上八点聊到凌晨两点，聊产品、聊专利、聊婚姻、聊《寒窑赋》，聊到你觉得这个人可以交。\n客户杀手也不是能力差。\n能力差的人，你教他，他认，他会补。\n他会说这句我确实不会，你教我怎么弄。\n客户杀手不会说这句话。\n因为他不认为自己有问题。\n所以他没有需要补的地方。\n这就是为什么他能把客户一个一个做死，晚上还睡得着。\n我第一次见到这种人的实体，是2016 年到 2018 年做无人机无刷电机的时候。\n那位是老板，厂是他的，技术不差，说话也实在，见面就搂搂抱抱。\n合作了一段时间，我发现一件怪事：客户来了，谈得很好，样品也寄了，然后就没了。\n一个两个，是运气。\n连着五六个，就不是运气了。\n后来我才看明白，问题从来不出在产品上，也不出在价格上。\n出在每一次“出问题”的那一刻。\n货期拖了，是上游配件厂的原因。\n参数不对，是客户自己没说清楚。\n样品寄丢了，是快递的问题。\n客户投诉了，是客户太挑。\n他永远在场，但他永远不在事故现场。\n最后一件事让我彻底醒了：他把我也告了。\n顺手，把他从老家带出来的主力工程师也告了。\n一个能同时告掉合作伙伴和自己人的老板，你还跟他做什么生意？\n我撤了。\n后来我给他起了个名字：客户杀手。\n不是他杀客户。\n是他身边的每一个客户，最后都会被他杀死。\n而这个“杀”，不是主动的，是被动的，是他那套归因方式带来的必然结果。\n这些年我一直以为这种人不多。\n直到这个月，我碰上第二个。\n2026 年 10 月 21 日晚上，一个做雪融机的老板加我，我们从晚上八点聊到凌晨两点。\n二十个专利，产品确实做得不错，人也真诚，聊技术能聊到兴奋。\n我当时想，这回可能对了。\n10 月 28 日上午，合作结束。\n七天。\n原因很简单：我问他产品目录做好了没。\n他说，我没有办法，我也是求着老三干活。\n他还说，我在弱小的时候，我也决定不了事情走向，请理解。\n你看，这句话是不是很熟。\n七天里，他做了很多事：注册商标、注册域名、做网站、跑电路板厂、申请新专利。\n唯独没做的，是我唯一需要他做的那件事。\n而那件事没做，不是他的问题。\n是老三的问题，是二股东不懂电脑，是三股东只有2% 的股份，是本地人高傲说不得，是模具厂技术不行，是深圳那个亚马逊压价太恶心。",
+     "Url": "https://zhuanlan.zhihu.com/p/2098796470501634736?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 2,
+     "VoteUpCount": 1,
+     "AuthorName": "黄无浼",
+     "AuthorAvatar": "https://pic1.zhimg.com/50/v2-0f613c86dbc7e587b0d847120577eabf_l.jpg?source=bbf6831d",
+     "AuthorBadge": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+     "AuthorBadgeText": "通用设备制造业 外贸运营经理",
+     "EditTime": 1793172184,
+     "CreateTime": 1793172183,
+     "CommentInfoList": [
+      {
+       "Content": "@知乎直答 评价一下"
+      }
+     ],
+     "AuthorityLevel": "3",
+     "RankingScore": 1.3617915
+    },
+    {
+     "Title": "有没有让人眼前一亮的外贸推销邮件? - 知乎",
+     "Headline": "外贸从业者，探索 Ai 在外贸的应用",
+     "ContentType": "Answer",
+     "ContentID": "-8009233676057878230",
+     "AuthorSignature": "mastercaihao",
+     "ContentText": "1.大写REPLY\n2.用Free samples来增加开发信的回复率\n3.使用FOC（Free of Charge）来避免出现free等垃圾邮件敏感词，从而提到开发信的到达率。\n4.使用带有明确目的祈使句结尾，而不是泛泛的客户话。\n以下一个一个要点的说。\n大写REPLY\n全大写的目的已经讲过，不再复核。\n另外，不管是在web端、邮箱客户端、手机端，回复邮件都是“Reply”，而不是其他词汇。基本上，不建议用其他近义词来替换这个词。比如：\nRESPONSE my email to get E-catalog & FOC samples!\n虽然表达了一个意思，但没法让客户与“回复邮件”这个动作产生条件反射式的联想。\n用Free Samples来增加开发信的回复率\n如果你的产品单价低，那建议采用这个建议。如果单价太高，不能提供free sample，那也请考虑提供材料的样板。比如，做沙发的，虽然不能提供免费沙发，但可以提供沙发皮、面料的free sample给客户。\n在使用free sample时，有个度一定要把握好，那就是——样品免费，运费不免（客户自付），坚决不免运费。在实际操作中，当客户选要什么样品后，让他给出快递公司的账号，我们发到付即可。\n从表面上看，免费样品可能吸引一些爱贪便宜的客户，但我们用“运费自理”可将贪几十元，百把十元的客户给挡在门外，因为国际快递费几十元，百把十元起步。\n更深层次里，样品免费其实在传送着我们的自信——我们经常与大公司合作，有有免费样品的政策可使用。\n其实，有与国际知名品牌、大买家做过生意的外贸人知道，真正的大客户在拿货值不高的样品时，哪里会跟你谈百把十元的样品。要么是给你快递账号叫你发到付，要么就告诉你样品费在订金里一起打过来。\n写到这里，自然就回答了“要不要使用免费样品”和“免费样品会不会带来大量垃圾客户”的疑问。\n顺便吐槽一下，我在论坛里，还真看到了“千万不要使用免费样品，这样会吸引很多贪小便宜的顾客”的言论，真的是误人子弟。\n最后，我用一个反面例子来结束关于free sample的论述：\n曾经，有个开发信得来的香港客户，对着我的业务员C（就是之前提到的top sales）死缠烂打，不仅要免费样品，还要求运费也免了。C一开始是不同意的，因为她明白“样品免费，运费自理”这个度的深层意味。\n这个香港女客户隔几天一个邮件，一通电话的，反反复复纠缠了C一个多月。\n最后，C觉得烦了，就把免费样品通过我司的顺丰月结账号寄给了她（运费是我司支付的）。",
+     "Url": "https://www.zhihu.com/question/454475868/answer/2401558281?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 40,
+     "VoteUpCount": 623,
+     "AuthorName": "Master蔡浩",
+     "AuthorAvatar": "https://picx.zhimg.com/50/v2-64ce6e9775dd8353207d6bc34e731c31_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1756714824,
+     "CreateTime": 1647930186,
+     "CommentInfoList": [
+      {
+       "Content": "感觉你的口气有点自负，自负对于业务员来说不是很好的心态。"
+      },
+      {
+       "Content": "误人子弟"
+      },
+      {
+       "Content": "2015或2016年，应该是最后的黄金时期"
+      }
+     ],
+     "AuthorityLevel": "4",
+     "RankingScore": 1.3287978
+    },
+    {
+     "Title": "外贸寄样后客户已读不回?老业务员绝不免费打样的防白嫖与逼单闭环手册 - 知乎",
+     "Headline": "外贸运营大手子，职场老人",
+     "ContentType": "Article",
+     "ContentID": "4127870530508286323",
+     "AuthorSignature": "yxy-gg",
+     "ContentText": "前天下午，公司一个刚入行不到一年的业务小妹在工位上抹眼泪。\n我过去问怎么回事，她递给我一份寄件单和聊天记录：\n一个自称来自美国加州的大买手，开局就甩来一张 3 个 40 尺高柜的意向采购单，信誓旦旦说只要样品质量过关，下个月立马打定金。\n小妹为了讨好对方，自掏腰包垫付了近千块的顺丰国际运费，还求着车间师傅连夜免费赶制了 4 款定制样品。\n结果呢？DHL 显示物流周一上午签收，小妹周二发邮件问感受，未读；周三发 WhatsApp，已读不回；周四直接被对方拉黑了。\n老板路过不仅没安慰，还在例会上把她当反面教材通报批评，扣了当月的绩效。\n在很多外贸新人的潜意识里，总觉得：“客户愿意要样品，就代表马上要下单了；只要我服务态度好、免费把样品奉上，客户就会被我的诚意感动。”\n如果你也是这么想的，我劝你趁早把这个念头掐死。\n 在海外职业买手的世界里，“诚意”是最廉价的筹码，而“免费”往往是灾难的开端。\n真实的外贸博弈里，客户索要样品，通常只有 4 种动机：\n1.纯骗方案与打样：拿你的免费样品去给他们的本地研发团队反向测绘、抄外观；\n2.拿去跟原供应商压价：拿着你的样品和检测报告，转头甩给老供应商：“隔壁做成这样才这个价，你降不降？”；\n3.随手广撒网收集备胎：群发了 50 家工厂，谁给免费就收谁的，堆在仓库角落落灰；\n4.真正的试水采购：确实有真实订单，但在严谨评估供应商的专业门槛与配合度。\n如果你连对方是人是鬼都分不清，一味倒贴送样品，你不仅是在亏公司的运费和打样费，更是在透支自己的职业寿命。\n做外贸第十年，我经手过上千次寄样流程，从最初被白嫖到怀疑人生，到现在哪怕收昂贵的打样费，客户依然排队等我排期。\n今天不讲教科书上的空洞理论，我把我这套踩过无数血坑总结出来的“样品防白嫖与全链路锁单闭环”，毫无保留地摊开给你看。\n照着做，你能直接避开 90% 的无效损耗。\n1. 别一听大单就上头，先用三把尺子把白嫖党筛出去\n收到客户一句“Please send me samples, we have big order coming”，千万别手抖着立马跑去车间。\n越是把“Big Order”挂在嘴边的客户，99% 越是没实力的二道贩子或皮包中介。\n真实的大买手每天忙于核算供应链周期、合规认证和资金周转，根本不会在第一轮接触时拿空头支票诱惑你。\n在回复任何样品申请之前，先在后台做这三步“脱水筛查”：\n评估维度\t虚假白嫖型买家（果断设防）\t真实高价值买家（重点跟进）\n",
+     "Url": "https://zhuanlan.zhihu.com/p/2106799020505043031?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 0,
+     "VoteUpCount": 0,
+     "AuthorName": "果果",
+     "AuthorAvatar": "https://picx.zhimg.com/50/v2-1e16dec1c13ac6bf1c1902aa0734be82_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1795080038,
+     "CreateTime": 1795080038,
+     "AuthorityLevel": "2",
+     "RankingScore": 1.31465
+    },
+    {
+     "Title": "外贸人寄完样品,不回复,如同消失了一样怎么做? - 知乎",
+     "Headline": "外贸轻创业教练+外贸就业指导+分享外贸实战15年加",
+     "ContentType": "Answer",
+     "ContentID": "-7684941897092744833",
+     "AuthorSignature": "tulip-67",
+     "ContentText": "再正常不过了，不要太care，该跟进的邮件给到了，就要放下他，赶快去开发其他客户，没有说寄了样品就一定能成为你的客户的。\n你给喜欢的女孩送了一支或一束玫瑰，她就一定要嫁给你吗？\n明显不是啊。\n找更多这个类型的女孩，释放这种“赠人玫瑰手有余香”的美好，总有有回应的，有的直接拒收，有的收到后不搭理你，有的把花直接丢入垃圾桶了，有的回应是发好人卡，有的回应可以换来一起喝个咖啡或吃饭聊聊天的机会～从这些有正向反馈里女孩，发展几个聊的来的朋友，选中少数促进成交🤝。\n我这是举例子哈，真实感情中是不能朝三暮四的哈，但是相互筛选的逻辑是大同小异的。\n当然，我们在寄出样品前是可以有所感悟的，1.他不需要你却硬塞，2.他可能需要而你顺带寄，3.他正想要所以你专程寄。",
+     "Url": "https://www.zhihu.com/question/5179537925/answer/2034270528802911098?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 0,
+     "VoteUpCount": 2,
+     "AuthorName": "Tulip外贸笔记",
+     "AuthorAvatar": "https://pica.zhimg.com/50/v2-d098400302c330c137ea8d80e772f123_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1777787888,
+     "CreateTime": 1777787888,
+     "AuthorityLevel": "3",
+     "RankingScore": 1.2331358
+    },
+    {
+     "Title": "外贸客户收到样品后消失怎么办? - 知乎",
+     "Headline": "如果我的更新停了，那一定是找到了更适合种树的地方。",
+     "ContentType": "Answer",
+     "ContentID": "-7539670360695156852",
+     "AuthorSignature": "danly-45-70",
+     "ContentText": "本来就是“顺便了解一下”。 有些客户只是初期收集信息，根本没那么强的采购意向。样品到手了，就把你放进“备选池”，短期内根本不会主动联系。这就像一句老话说的：“Not all who wander are lost, but not all who inquire will buy.”\n收到样品后，如何优雅地“唤醒”客户？\n明白了客户“消失”的原因，咱们就知道不能干等着，也不能一味地催。得用点儿“心机”去跟进。\n首先，温和确认，礼貌探口风。 样品寄出去大概一周左右，你就可以发一封邮件或者WhatsApp消息了，语气一定要轻柔，别显得咄咄逼人。比如，你可以说：“Hey [客户名字], 希望你已经顺利收到样品了。不知道你对样品满意吗？或者有什么初步的反馈，都欢迎告诉我哦。” 重点是确认他收到了，顺便探探口风。\n接着，判断客户的“沉默类型”，然后对症下药。 如果你发现客户“已读不回”，那可能是对样品有点失望，或者项目搁置了。这时候，咱们可以发一次价值补充邮件。这可不是让你去催他，而是给他一个新的理由来跟你联系。比如，你可以告诉他：“我们最近刚推出了一款新品，设计上可能更符合你们市场的流行趋势，要不要看看？” 或者，“我们这个月刚好有针对小订单的促销活动，说不定能帮你省点儿钱。” 甚至可以分享一下其他客户的成功案例，告诉他：“我们美国的一个客户最近用了这款，销量特别好！” 这么做，不是追着他要反馈，而是给他“新鲜感”和“附加价值”，让他觉得跟你联系有好处。\n如果客户还是没动静，怎么体面地“收尾”？\n如果经过前面两轮跟进，客户还是没反应，那就别再频繁打扰了。咱们得学会及时止损，把精力放到更有潜力的客户身上。\n你可以给自己设个时间点，比如寄样后30到45天，如果还没回复，就发一封“关门信”。这封信的目的，不是要他立刻回复，而是保持尊重，给自己一个心理上的了断，同时为未来留个“后门”。你可以这么写：“我们很感谢之前给你寄送样品的机会。如果未来你们有任何新的需求或者反馈，随时都可以联系我们。祝你项目顺利！” 这封信发出去，你就把他归档到“长期跟进列表”里。沉默不客户不代表“死掉”了，有些客户采购周期就是长，或者半年后有新的需求，你的关门信和后续的定期问候，说不定哪天就派上用场了。\n预防“白忙一场”的妙招\n与其等客户消失了再抓狂，不如从一开始就做足功课，减少“寄样白忙一场”的概率。\n样品寄出前，最好能收点“费用”。",
+     "Url": "https://www.zhihu.com/question/1898321047243170590/answer/1910642606104350898?utm_medium=openapi_platform&utm_source=b38f6831b176",
+     "CommentCount": 1,
+     "VoteUpCount": 2,
+     "AuthorName": "Danly贸屿",
+     "AuthorAvatar": "https://picx.zhimg.com/50/v2-0ec1cad56e8813c1b24755641495b5eb_l.jpg?source=bbf6831d",
+     "AuthorBadge": "",
+     "AuthorBadgeText": "",
+     "EditTime": 1748312780,
+     "CreateTime": 1748312695,
+     "CommentInfoList": [
+      {
+       "Content": "没办法，平台会压缩图片[发呆]"
+      }
+     ],
+     "AuthorityLevel": "4",
+     "RankingScore": 1.2046133
+    }
+   ]
+  }
+ }
+}

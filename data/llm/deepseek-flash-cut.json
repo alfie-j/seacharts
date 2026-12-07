@@ -1,0 +1,2760 @@
+{
+ "web-99089837": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "五金、灯具、箱包、餐具、饰品、袜子等小商品",
+   "industry": "electronics",
+   "quantity": "单笔金额超17万元",
+   "market": "JO",
+   "incoterm": null,
+   "payment": "10%订金,货到后结清尾款",
+   "depositPct": 10,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "他突然下了一笔大单,单笔金额超17万元,品类覆盖五金、灯具、箱包、餐具、饰品、袜子等小商品",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "每笔都爽快付10%订金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到后很快结清尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "下了三五笔小单,每笔都爽快付10%订金,货到后很快结清尾款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "因为之前合作顺利,不少老板没多想,直接安排发货",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-dd465f0f": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "木质家具",
+   "industry": "furniture",
+   "quantity": null,
+   "market": "KR",
+   "incoterm": "FOB",
+   "payment": "凭提单复印件向买家主张货款",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "balance_against_copy",
+     "evidence": "凭提单复印件向买家主张货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "依据买家指示向青岛货代A订舱并交货",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "house_bl",
+     "evidence": "卖家备齐货后依据买家指示向青岛货代A订舱并交货,货代A向卖家交付全套正本提单,提单签发人为B公司",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-1bf08e4a": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "套筒扳手、棘轮工具",
+   "industry": "hardware",
+   "quantity": "一个高柜工具",
+   "market": "AE",
+   "incoterm": null,
+   "payment": "30%定金,70%见提单副本七天内付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "balance_against_copy",
+     "evidence": "70%见提单副本七天内付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到付款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "订的货代是客户指定的一家宁波小 货代",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "originals_held",
+     "evidence": "提单还在我手上",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-c24ebdf3": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "建材",
+   "industry": null,
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": "30%预付+70%见装柜视频后付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "先放货吧,解冻立马付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付+70%见装柜视频后付清",
+     "quoted": false,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "前期合作特别顺,一直是「30%预付+70%见装柜视频后付清」",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "先放货吧,解冻立马付",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-8b4f1324": {
+  "model": "deepseek-flash",
+  "plain": [
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": "10%定金,见提单副本付款,凭提单正本提货",
+   "depositPct": 10,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "对方抛出72万美金大额订单,相当于公司在非洲半年的营收",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "fee_upfront",
+     "evidence": "尤其是尼日利亚这类 关税 政策 复杂的市场, “高关税 骗局 ” 易让企业陷入两难",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "预付10%定金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "虽付款条件比湖南公司“30%预付”的常规要求宽松,但看着对方“实力证明”,湖南公司最终还是同意了10%的定金",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "verified_buyer",
+     "evidence": "今天,我们通过湖南某公司的经历,看看一份 信用报告 如何打破僵局,守住货款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Nigeria",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "first_order",
+     "evidence": "2024年初,公司通过某国际论坛结识尼日利亚某公司",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "付款条件比湖南公司“30%预付”的常规要求宽松",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "见 提单 副本付款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-75523ca3": {
+  "model": "deepseek-flash",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": "电子",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "ES",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "account_change",
+     "evidence": "并称收款银行更改为境外某银行,要求根据所附账户支付货款。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "cert_not_mentioned",
+     "evidence": "Spain requires CE",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.6
+    },
+    {
+     "id": "old_customer",
+     "evidence": "收货人西班牙S公司与科技公司之间存有长期货物出口销售贸易业务往来。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "originals_held",
+     "evidence": "一式三份全套正本提单由科技公司持有。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a0946711": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "IT",
+   "incoterm": null,
+   "payment": "30%订金,70%发货前付清;后改为见空运提单COPY件付清所有余款",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "balance_against_copy",
+     "evidence": "见空运提单COPY件后付清所有余款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "straight_bl",
+     "evidence": "空运提单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%订金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "空运提单这是某客户外贸生涯的第一坑客户是意大利的,前期谈判都很顺利,付款方式也蛮好:30%订金,70%发货前付清",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "客户以急需货为由让我们先发部分空运,剩下的走海运,见空运提单COPY件后付清所有余款,我们再安排海运。",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-49cfff63": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": "小额预付款 + OA60天赊销",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "剩余大额 尾款 按照 OA60 天的赊销方式支付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "first_order",
+     "evidence": "结识了一家由 印度 裔股东设立的阿联酋 A 公司",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "A 公司主动提出支付小额预 付款",
+     "quoted": true,
+     "confidence": 0.65,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "厦门企业就凭着线上沟通的信任,开始分批向 A 公司出货",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-9e1aec7e": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "工程机械专用橡胶密封套件",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "30%预付款T/T，剩余70%尾款凭海运提单副本电汇支付",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "在未收到尾款的情况下操作电放",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30% 预 付款 T/T",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "剩余 70% 尾款 凭 海运 提单 副本电汇 支付",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "请求先安排电放 提货 ,承诺货物入库 30 日内结清 72450 欧元尾款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "承诺货物入库 30 日内结清 72450 欧元尾款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "承诺货物入库 30 日内结清 72450 欧元尾款",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e159d395": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": "3批(2个20呎GP,1个40呎GP)",
+   "market": "AE",
+   "incoterm": "FOB Shanghai",
+   "payment": "T/T 30% as production deposit,T/T balance payment before delivery; 前两批见提单付清(压5000美元定金)",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "前两个批次的货款见提单付清(压5000美元定金),货物在目的港做了电放",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付定金,70%尾款在交货前付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "no_contract",
+     "evidence": "迪拜客户共回签4份PI(形式发票)",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "old_customer",
+     "evidence": "2024年起,迪拜客户共回签4份PI(形式发票),总金额约十五万美元",
+     "quoted": true,
+     "confidence": 0.65,
+     "by": "llm"
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "前两个批次的货款见提单付清(压5000美元定金)",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "前两个批次的货款见提单付清(压5000美元定金)",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-8588d979": {
+  "model": "deepseek-flash",
+  "plain": [],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "inquiry",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "双方交易多次,一直各负其责,十分愉快。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e0515df4": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "小型挖掘机+配套工具",
+   "industry": "hardware",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "预付30%，尾款70%收货调试后30天内付清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "deposit_30",
+     "evidence": "约定预付30%",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "open_account",
+     "evidence": "尾款70%收货调试后30天内付清",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "尾款70%收货调试后30天内付清",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-e4cb757f": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment",
+   "open_account_default",
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": "铝合金型材",
+   "industry": null,
+   "quantity": null,
+   "market": "EG",
+   "incoterm": null,
+   "payment": "30% deposit; balance before arrival",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "先放货后 付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Egypt",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Egypt",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "鉴于过去数次良好的合作",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "收到三成定金",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "请求先放货后 付款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "请求先放货后 付款",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-55af4b26": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "电子产品",
+   "industry": "electronics",
+   "quantity": null,
+   "market": "IN",
+   "incoterm": null,
+   "payment": "60 天月结逐步延长至一年",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "60 天月结",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "cert_not_mentioned",
+     "evidence": "India requires BIS",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.6
+    },
+    {
+     "id": "old_customer",
+     "evidence": "前期履约回款正常",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "付款 周期持续拉长, 60 天月结逐步延长至一年",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-b445e586": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "MY",
+   "incoterm": null,
+   "payment": "30%定金+70%见提单付尾款",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "对方突然说\"资金紧张,先放货,11月底一定结\"",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "对方突然说\"资金紧张,先放货,11月底一定结\"",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "一直都是30%定金+70%见提单付 尾款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "old_customer",
+     "evidence": "东莞公司跟马来西亚客户合作好多年",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "70%见提单付",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "资金紧张,先放货,11月底一定结",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "先放货,11月底一定结",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-08067984": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "PVC 发泡板",
+   "industry": null,
+   "quantity": null,
+   "market": "IN",
+   "incoterm": null,
+   "payment": "尾款未支付",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "balance_overdue",
+     "evidence": "每次货物交付后,对方都会留一部分 尾款 未支付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "对方是长期合作的大客户",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-699e2ec4": {
+  "model": "deepseek-flash",
+  "plain": [
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": "定制瓷砖",
+   "industry": null,
+   "quantity": "一批",
+   "market": null,
+   "incoterm": null,
+   "payment": "30%预付款+70%发货前电汇(T/T)",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "production",
+   "signals": [
+    {
+     "id": "custom_goods",
+     "evidence": "一批符合其特定规格、花色的定制瓷砖",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "结清尾款后山东公司方可安排发货",
+     "quoted": true,
+     "confidence": 0.98,
+     "by": "llm"
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "合同 签订后",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a799c59d": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "电梯",
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": "15% prepayment; remaining 85% within 45 days after ex-factory shipment",
+   "depositPct": 15,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "low_deposit",
+     "evidence": "只收取15%的预付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 1
+    },
+    {
+     "id": "big_order_bait",
+     "evidence": "为获得后续更多的订单",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "为获得后续更多的订单,临沂公司破例 只收取15%的预付款",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "阿联酋公司应在电梯出厂 发货 日起的45天内支付剩余85%的尾款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-19f3e4f2": {
+  "model": "deepseek-flash",
+  "plain": [
+   "payment_diversion"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "old_customer",
+     "evidence": "长期合作的老客户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "account_change",
+     "evidence": "声称原收款账户变更,要求客户将货款转至新账户",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "lookalike_email",
+     "evidence": "使用一个高度仿冒其公司的邮箱联系客户",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "no_contract",
+     "evidence": "形式发票(PI)",
+     "quoted": true,
+     "confidence": 0.5,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-03cda406": {
+  "model": "deepseek-flash",
+  "plain": [
+   "tainted_funds"
+  ],
+  "deal": {
+   "product": "不锈钢锅",
+   "industry": null,
+   "quantity": "6500只",
+   "market": "TH",
+   "incoterm": null,
+   "payment": "全额货款通过外汇公司支付",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "third_party_payer",
+     "evidence": "客户通过外汇公司支付了全额货款",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "客户通过外汇公司支付了全额货款,黄先生随后准备发货。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-eec68318": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "面料",
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "D/A 90天（原为30%预付款+70%尾款见提单副本）",
+   "depositPct": 100,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "随着越南成衣订单回流, 越南公司 接到来自 欧洲 品牌 的大单,遂向 浙江公司 下了一笔总价值48万美元的面料采购订单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "cheque_payment",
+     "evidence": "浙江公司 收到预付款后 按约生产 发货 , 越南公司 承兑汇票后顺利提走全部货物",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "恳请将尾款支付方式从“见提单副本 付款 ”改为“D/A 90天”",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "鉴于此次单量较大, 越南公司 以资金周转和抢占生产窗口期为由,恳请将尾款支付方式从“见提单副本 付款 ”改为“D/A 90天”,并出示了所谓的终端品牌订单佐证",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "dp_da",
+     "evidence": "D/A 90天",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "Deposit 100%",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "双方 有超过两年的合作历史。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "累计下了约8笔小额 订单 ,总金额未超过15万美元,回款一直较为准时,双方建立了初步信任。\n随着越南成衣订单回流, 越南公司 接到来自 欧洲 品牌 的大单,遂向 浙江公司 下了一笔总价值48万美元的面料采购订单。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a65af706": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "自行车",
+   "industry": null,
+   "quantity": null,
+   "market": "KR",
+   "incoterm": null,
+   "payment": "前期出货前全款结清；后改为收货后支付上一笔订单部分货款",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "balance_after_arrival",
+     "evidence": "收货后支付上一笔 订单 部分货款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "本案交易双方为 深圳 贸易企业与 韩国 本土 自行车 贸易商, 9 年稳定合作周期内,前期交易风控规范,严格执行预付全款模式,账款流转健康",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "9 年稳定合作周期内",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "将 “ 出货前全款结清 ” 调整为 “ 收货后支付上一笔 订单 部分货款 ”",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-87620b9c": {
+  "model": "deepseek-flash",
+  "plain": [
+   "fake_buyer"
+  ],
+  "deal": {
+   "product": "小家电",
+   "industry": null,
+   "quantity": null,
+   "market": "NG",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "fee_upfront",
+     "evidence": "以政府项目中标需要缴纳履约保证金为由,要求支付 12 万美金",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "visit_staging",
+     "evidence": "采购方专门派遣人员来华实地 验厂",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "big_order_bait",
+     "evidence": "州政府保障房小家电采购意向书",
+     "quoted": true,
+     "confidence": 0.6,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-41afd6a4": {
+  "model": "deepseek-flash",
+  "plain": [
+   "fake_payment"
+  ],
+  "deal": {
+   "product": "LED显示屏",
+   "industry": "electronics",
+   "quantity": "一批",
+   "market": null,
+   "incoterm": null,
+   "payment": "50% deposit; balance before shipment",
+   "depositPct": 50,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "deposit_30",
+     "evidence": "3月7日,印尼的买方向该厂汇出货款的一半作为定金。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "印尼方表示货款已经汇出，但电子厂并未如期收到付款回执，所以推迟了发货。",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "印尼方表示货款已经汇出，但电子厂并未如期收到付款回执，所以推迟了发货。",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-8cb9e448": {
+  "model": "deepseek-flash",
+  "plain": [
+   "lc_refusal"
+  ],
+  "deal": {
+   "product": "食品加工设备",
+   "industry": "machinery",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "30% advance, 70% irrevocable sight LC",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "deposit_30",
+     "evidence": "约定预付三成",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-618a68a3": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment",
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": "聚乙烯蜡",
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "D/P at sight(即期付款交单)",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "collect_and_forward",
+     "evidence": "青岛公司考虑到乌干达市场存在买方凭 提单 副本违规 提货 、之后恶意压价或拒付的风险,明确拒绝了乌方提出的‘凭提单副本付款’要求,坚持款到代收行交单后方可放货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "凭提单副本付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "dp_da",
+     "evidence": "D/P at sight",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "双方约定交易方式为 D/P at sight(即期 付款 交单),并由青岛公司指定其合作的 货代 承运",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "discount_demand",
+     "evidence": "青岛公司考虑到乌干达市场存在买方凭 提单 副本违规 提货 、之后恶意压价或拒付的风险,明确拒绝了乌方提出的‘凭提单副本付款’要求,坚持款到代收行交单后方可放货",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-85b98af5": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "罐头货物",
+   "industry": null,
+   "quantity": null,
+   "market": "IT",
+   "incoterm": null,
+   "payment": "D/P at sight",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "dp_da",
+     "evidence": "双方约定 结算 方式为 D/P at sight 即期付款交单。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-c49c895e": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "食品",
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "OA120 天",
+   "depositPct": 100,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "同时提出 OA120 天的长账期要求",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.98
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "初期合作堪称 “ 教科书级别 ” :先后 3 笔小订单总计约 8 万美元,全部 100% 预付、零逾期",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "初期合作堪称 “ 教科书级别 ” :先后 3 笔小订单总计约 8 万美元,全部 100% 预付、零逾期",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "Deposit 100%",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "先后 3 笔小订单总计约 8 万美元,全部 100% 预付、零逾期",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "先后 3 笔小订单总计约 8 万美元,全部 100% 预付、零逾期。这份顺畅的合作记录,让企业团队渐渐放下了戒心。\n没过多久, D 公司突然抛出价值 150 万美元的大额食品订单,同时提出 OA120 天的长账期要求",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "先后 3 笔小订单总计约 8 万美元,全部 100% 预付、零逾期。这份顺畅的合作记录,让企业团队渐渐放下了戒心。\n没过多久, D 公司突然抛出价值 150 万美元的大额食品订单,同时提出 OA120 天的长账期要求",
+     "quoted": true,
+     "confidence": 0.92,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-a7a7094a": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "SG",
+   "incoterm": null,
+   "payment": "账期延至货到港后 30 天",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "账期延至货到港后 30 天",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.93
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "订单量增加、资金周转紧张,希望账期延至货到港后 30 天",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "初期合作堪称 “ 完美范本 ” :半年内完成 5 笔订单,全部按时 付款 ,零逾期",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "半年内完成 5 笔订单,全部按时 付款 ,零逾期。",
+     "quoted": true,
+     "confidence": 0.92,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货到港后 30 天",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-8c7bcae3": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "制动系统零部件",
+   "industry": null,
+   "quantity": null,
+   "market": "TR",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Turkey",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "给土耳其贸易商供制动系统零部件好几年,之前 付款 都挺爽快。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-cc80d558": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default",
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "光伏组件 (solar PV modules)",
+   "industry": null,
+   "quantity": null,
+   "market": "AE",
+   "incoterm": null,
+   "payment": "赊销后付 (open account, payment after delivery)",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "买方坚持赊销后付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "big_order_bait",
+     "evidence": "采购货值近百万元的光伏组件",
+     "quoted": true,
+     "confidence": 0.55,
+     "by": "llm"
+    },
+    {
+     "id": "first_order",
+     "evidence": "国内一家光伏组件出口商收到跨境 询盘",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    },
+    {
+     "id": "low_deposit",
+     "evidence": "当企业提出预 付款 或者 信用证 结算 时,买方坚持赊销后付",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "delivery_address_mismatch",
+     "evidence": "实际收货人是毫无关联的本地空壳公司",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "正式采购合同,签字公章齐全",
+     "quoted": true,
+     "confidence": 0.4,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-c73fa7fc": {
+  "model": "deepseek-flash",
+  "plain": [
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": "2个货柜",
+   "market": "DE",
+   "incoterm": null,
+   "payment": "货物到港并收到货款后电放提单",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "根据 合同 约定,绍兴公司应在货物到港,收到德国公司支付的货款后,电放提单",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "绍兴公司应在货物到港,收到德国公司支付的货款后,电放提单",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-313a38a6": {
+  "model": "deepseek-flash",
+  "plain": [
+   "fake_buyer",
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "US",
+   "incoterm": null,
+   "payment": null,
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "下达 80 万 美元 采购 订单",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-6a215fbd": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "电器配件",
+   "industry": null,
+   "quantity": null,
+   "market": "IT",
+   "incoterm": null,
+   "payment": "常规 30% 预付, 尾款 凭 提单 副本支付; 本次变更: 支付 50% 货款后电放提单, 剩余 50% 货款延期 60 天结清",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "支付 50% 货款后电放提单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30% 预付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "old_customer",
+     "evidence": "与意大利 采购商 长期合作",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "常规 结算 条款为 30% 预付, 尾款 凭 提单 副本支付。本次出运后,买方以现金流承压为由,申请变更结算方式:支付 50% 货款后电放提单,剩余 50% 货款延期 60 天结清。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "剩余 50% 货款延期 60 天结清",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-12f4a5ca": {
+  "model": "deepseek-flash",
+  "plain": [
+   "abandon_squeeze",
+   "fake_payment"
+  ],
+  "deal": {
+   "product": "汽配",
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "30%预付、70% 尾款 见 提单 副本支付",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "payment",
+   "signals": [
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "originals_held",
+     "evidence": "正本提单仍牢牢握在 供应商 手中",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.9
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "首次试单 8 万美元付款极为爽快,很快便下了第二笔41万美元的 订单",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_against_copy",
+     "evidence": "70% 尾款 见 提单 副本支付",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "并不断发来“正在排队购汇”的银行小票截图",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "开始以“银行美元头寸紧张,正在走流程”为由拖延支付尾款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "银行美元头寸紧张,正在走流程",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-6eef088b": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment",
+   "abandon_squeeze"
+  ],
+  "deal": {
+   "product": "汽车零部件",
+   "industry": "machinery",
+   "quantity": "一批",
+   "market": "BR",
+   "incoterm": "FOB",
+   "payment": "D/P (即期付款提单)",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "dp_da",
+     "evidence": "付款 方式为 D/P (即期付款提单)",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "no_obl_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: Brazil",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "nominated_forwarder",
+     "evidence": "由巴西买家指定承运人",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-9b590e7d": {
+  "model": "deepseek-flash",
+  "plain": [],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "80% advance payment",
+   "depositPct": 80,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "deposit_30",
+     "evidence": "在收到80%预 付款 后",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-78a1d978": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default",
+   "balance_withheld"
+  ],
+  "deal": {
+   "product": "瓷砖、金属紧固件",
+   "industry": null,
+   "quantity": null,
+   "market": "PH",
+   "incoterm": null,
+   "payment": "30%预付款，尾款提货后30天支付",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "terms",
+   "signals": [
+    {
+     "id": "quality_claim",
+     "evidence": "应菲律宾买方申请,结算条款变更为 提货 后 30 天支付 尾款 ,同时约定买方需在提货 7 日内以书面形式提出质量异议",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "结算条款变更为 提货 后 30 天支付 尾款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "提货 后 30 天支付 尾款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "提货 后 30 天支付 尾款",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30% 预 付款",
+     "quoted": true,
+     "confidence": 0.8,
+     "by": "llm"
+    },
+    {
+     "id": "signed_contract",
+     "evidence": "同时约定买方需在提货 7 日内以书面形式提出质量异议",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-f0ce645c": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment"
+  ],
+  "deal": {
+   "product": "建筑五金及机电产品",
+   "industry": "machinery",
+   "quantity": null,
+   "market": "SA",
+   "incoterm": null,
+   "payment": "30%预付款，70%尾款到港后凭正本提单付款赎单",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "balance_after_arrival",
+     "evidence": "货物到港后凭正本 提单 付款赎单,付清70% 尾款 后 提货",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "telex_early",
+     "evidence": "反复催促广州公司先电放提单",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "balance_overdue",
+     "evidence": "在尾款未到账的情况下直接电放货物",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "first_order",
+     "evidence": "接到利雅得买家 询盘 后",
+     "quoted": true,
+     "confidence": 0.75,
+     "by": "llm"
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "仅收取30%预 付款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "slip_before_funds",
+     "evidence": "款已报财务,放货后一周内到账",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "反复催促广州公司先电放提单",
+     "quoted": true,
+     "confidence": 0.65,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-16c50475": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "化工原料",
+   "industry": null,
+   "quantity": "2 个柜",
+   "market": "IN",
+   "incoterm": null,
+   "payment": "OA45 天赊销",
+   "depositPct": null,
+   "hasBattery": false,
+   "stage": "shipping",
+   "signals": [
+    {
+     "id": "open_account",
+     "evidence": "OA45 天赊销",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "return_consent_destination",
+     "evidence": "Destination: India",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "big_order_bait",
+     "evidence": "买方立刻追加 2 个柜订单,声称需求量稳定、合作前景可观",
+     "quoted": true,
+     "confidence": 0.78,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-227de6b6": {
+  "model": "deepseek-flash",
+  "plain": [
+   "release_without_payment",
+   "balance_withheld",
+   "open_account_default"
+  ],
+  "deal": {
+   "product": "电动工具",
+   "industry": "hardware",
+   "quantity": null,
+   "market": null,
+   "incoterm": null,
+   "payment": "此前5笔订单按30%预付+70%出货前付清；本批货物到港后要求先放货，30天内核对后支付尾款",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "telex_early",
+     "evidence": "客户在货物到港后,突然要求先放货 清关 ,理由是“需实物核对 CE认证 文件”,并承诺30天内完成核对、确认无误后即支付 尾款 。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.85
+    },
+    {
+     "id": "goods_at_port_unpaid",
+     "evidence": "宁波公司为避免高额滞港费及退运成本,同意放货。",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "30%预付+70%出货前付清",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.8
+    },
+    {
+     "id": "cert_ready",
+     "evidence": "但2025年8月的一批电动工具订单,客户在货物到港后,突然要求先放货 清关 ,理由是“需实物核对 CE认证 文件”,并承诺30天内完成核对、确认无误后即支付 尾款",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "old_customer",
+     "evidence": "双方合作两年,此前5笔 订单 均按30%预付+70%出货前付清执行。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "但2025年8月的一批电动工具订单,客户在货物到港后,突然要求先放货 清关 ,理由是“需实物核对 CE认证 文件”,并承诺30天内完成核对、确认无误后即支付 尾款 。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "客户在货物到港后,突然要求先放货 清关 ,理由是“需实物核对 CE认证 文件”,并承诺30天内完成核对、确认无误后即支付 尾款 。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "open_account",
+     "evidence": "并承诺30天内完成核对、确认无误后即支付 尾款 。",
+     "quoted": true,
+     "confidence": 0.85,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Destination country",
+     "zh": "目的国"
+    },
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ },
+ "web-aa361794": {
+  "model": "deepseek-flash",
+  "plain": [
+   "open_account_default"
+  ],
+  "deal": {
+   "product": null,
+   "industry": null,
+   "quantity": null,
+   "market": "PK",
+   "incoterm": null,
+   "payment": "30%预付款, 70%尾款待货物到港提货后支付",
+   "depositPct": 30,
+   "hasBattery": false,
+   "stage": "arrival",
+   "signals": [
+    {
+     "id": "big_order_bait",
+     "evidence": "不久后,巴方客户突然下了一个大单, 合同 金额高达 78450 美元",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "balance_after_arrival",
+     "evidence": "剩余70% 尾款 待货物到港 提货 后再支付",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "market_excuse",
+     "evidence": "对方给出的理由是“大额资金 外汇 审批麻烦,货到后通过当地银行操作更便捷”,而中间人也在一旁帮腔,称“巴基斯坦外汇管制严,这样操作是为了帮你们省事”",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "deposit_30",
+     "evidence": "支付30%预付款",
+     "quoted": true,
+     "by": "llm",
+     "confidence": 0.95
+    },
+    {
+     "id": "full_before_shipment",
+     "evidence": "由于金额小,巴方客户均爽快地在 发货 前付清了全款,几单做下来,老张觉得对方信誉不错,也逐渐放下了戒备",
+     "quoted": true,
+     "by": "rules",
+     "confidence": 0.45
+    },
+    {
+     "id": "fx_risk_destination",
+     "evidence": "Destination: Pakistan",
+     "quoted": false,
+     "by": "derived",
+     "confidence": 0.9
+    },
+    {
+     "id": "old_customer",
+     "evidence": "先后完成了三笔小额 订单 (总额约5000美元)。由于金额小,巴方客户均爽快地在 发货 前付清了全款",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "bait_small_orders",
+     "evidence": "先后完成了三笔小额 订单 (总额约5000美元)。由于金额小,巴方客户均爽快地在 发货 前付清了全款,几单做下来,老张觉得对方信誉不错,也逐渐放下了戒备。\n不久后,巴方客户突然下了一个大单, 合同 金额高达 78450 美元。但这次对方提出了新的 付款 条件:支付30%预付款,剩余70% 尾款 待货物到港 提货 后再支付。",
+     "quoted": true,
+     "confidence": 0.9,
+     "by": "llm"
+    },
+    {
+     "id": "terms_loosened",
+     "evidence": "但这次对方提出了新的 付款 条件:支付30%预付款,剩余70% 尾款 待货物到港 提货 后再支付。",
+     "quoted": true,
+     "confidence": 0.95,
+     "by": "llm"
+    },
+    {
+     "id": "telex_early",
+     "evidence": "货物到港后,巴方客户凭正本 提单 顺利提货。",
+     "quoted": true,
+     "confidence": 0.7,
+     "by": "llm"
+    }
+   ],
+   "missing": [
+    {
+     "en": "Payment terms",
+     "zh": "付款方式"
+    },
+    {
+     "en": "Delivery term (FOB, CIF…)",
+     "zh": "贸易术语（FOB、CIF等）"
+    },
+    {
+     "en": "Quantity",
+     "zh": "数量"
+    }
+   ],
+   "extractor": "llm+rules"
+  }
+ }
+}
