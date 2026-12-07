@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 // NEXT_PUBLIC_STATIC=1 builds the public demo as plain files for GitHub Pages: no server,
 // no keys, no live model or Zhihu calls (see src/lib/client/api.ts). NEXT_PUBLIC_BASE_PATH
-// is the sub-path the site is served under, e.g. "/sea-chart" for <user>.github.io/sea-chart.
+// is the sub-path the site is served under, e.g. "/seacharts" for <user>.github.io/seacharts.
 const isStatic = process.env.NEXT_PUBLIC_STATIC === "1";
 
 const config: NextConfig = {

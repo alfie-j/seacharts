@@ -1,4 +1,4 @@
-// Usage: serve the static build (npm run build:static) under /sea-chart/ on port 8090 (or set CLIP_BASE), then
+// Usage: serve the static build (npm run build:static) under /seacharts/ on port 8090 (or set CLIP_BASE), then
 //   node scripts/record-video-clips.cjs <output-dir> [clip-name]
 // Records the app scenes for the video: Chinese interface, 1920x1080, visible cursor.
 // Frames come from the Chrome screencast (sharp JPEGs); ffmpeg turns them into constant-rate MP4s.
@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-const BASE = process.env.CLIP_BASE || 'http://localhost:8090/sea-chart/';
+const BASE = process.env.CLIP_BASE || 'http://localhost:8090/seacharts/';
 const OUT = process.argv[2];
 const only = process.argv[3];
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));

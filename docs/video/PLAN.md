@@ -210,7 +210,7 @@ Times are from this plan; after recording the voice, follow the voice. "AI" shot
 3. **2:36–2:43** One large figure:
    - **约九成 · About 9 in 10**
    - 模型判断正确的风险，有知乎帖子作证 · of the risks the model gets right are backed by a Zhihu post
-   - Footnote, small: 另测 18 篇新故事：83–89% · 标注尚未经人工核对 · 详见 github.com/alfie-j/sea-chart
+   - Footnote, small: 另测 18 篇新故事：83–89% · 标注尚未经人工核对 · 详见 github.com/alfie-j/seacharts
 
 The footnote is not optional: it keeps the claim honest.
 
